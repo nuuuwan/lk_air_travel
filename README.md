@@ -1,6 +1,6 @@
 # Air Travel in 🇱🇰 Sri Lanka (lk_air_travel)
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--11--29_23:38:14-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--11--30_00:03:46-green)
 
 ![Flight Map](images/flight_map.png)
 
@@ -25,7 +25,7 @@ Each flight record includes:
   "flight_no": "UL232",
   "airline": "Srilankan Airlines",
   "aircraft_type": "A32A",
-  "arrival_time": "2026-11-29 23:50",
+  "arrival_time": "2026-12-06 23:50",
   "airport_name": "Dubai",
   "country_name": "United Arab Emirates"
 }
@@ -33,7 +33,7 @@ Each flight record includes:
 
 ## Summary Statistics
 
-**Scheduled flights for the week: 2026-11-23 to 2026-11-29**
+**Scheduled flights for the week: 2026-11-30 to 2026-12-06**
 
 - **642** total flights
 - **48** origins

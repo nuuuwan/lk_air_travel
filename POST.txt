@@ -1,6 +1,6 @@
 1/ Air Travel Data for Sri Lanka 🇱🇰
 
-Tracking inbound flights to Colombo (CMB) for 2026-11-23 to 2026-11-29
+Tracking inbound flights to Colombo (CMB) for 2026-11-30 to 2026-12-06
 
 • 642 total flights
 • 27 countries

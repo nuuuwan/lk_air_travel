@@ -1,6 +1,6 @@
 # Air Travel in 🇱🇰 Sri Lanka (lk_air_travel)
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--01_23:42:39-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--02_00:12:31-green)
 
 ![Flight Map](images/flight_map.png)
 

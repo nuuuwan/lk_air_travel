@@ -2,10 +2,10 @@
 
 Tracking inbound flights to Colombo (CMB) for 2026-11-30 to 2026-12-06
 
-• 642 total flights
-• 27 countries
-• 48 origin airports
-• 32 airlines
+• 675 total flights
+• 29 countries
+• 49 origin airports
+• 34 airlines
 
 Sri Lanka's aviation landscape reveals patterns about its economy, tourism, diaspora connections, and strategic location on global routes.
 
@@ -19,14 +19,14 @@ GitHub: https://github.com/nuuuwan/lk_air_travel
 
 2/ Top Airlines by Weekly Flights
 
-1. Srilankan Airlines: 258 flights/week
+1. Srilankan Airlines: 251 flights/week
 2. Indigo Airlines: 61 flights/week
-3. Fly Dubai: 28 flights/week
-4. Qatar Airways: 28 flights/week
-5. Air India: 28 flights/week
-6. Etihad Airways: 27 flights/week
-7. Fits Air: 23 flights/week
-8. Emirates: 21 flights/week
+3. Qatar Airways: 35 flights/week
+4. Fits Air: 31 flights/week
+5. Fly Dubai: 28 flights/week
+6. Air India: 28 flights/week
+7. Emirates: 28 flights/week
+8. Etihad Airways: 27 flights/week
 9. Air Arabia: 20 flights/week
 10. Air Asia Berhad: 14 flights/week
 
@@ -36,15 +36,15 @@ GitHub: https://github.com/nuuuwan/lk_air_travel
 
 3/ Top Countries by Connectivity
 
-1. 🇮🇳 India: 182 flights (10 destinations)
-2. 🇦🇪 United Arab Emirates: 101 flights (3 destinations)
-3. 🇲🇻 Maldives: 56 flights (2 destinations)
-4. 🇲🇾 Malaysia: 42 flights (1 destinations)
-5. 🇶🇦 Qatar: 35 flights (1 destinations)
+1. 🇮🇳 India: 189 flights (10 destinations)
+2. 🇦🇪 United Arab Emirates: 107 flights (3 destinations)
+3. 🇲🇻 Maldives: 63 flights (2 destinations)
+4. 🇶🇦 Qatar: 42 flights (1 destinations)
+5. 🇲🇾 Malaysia: 40 flights (1 destinations)
 6. 🇹🇭 Thailand: 28 flights (1 destinations)
-7. 🇨🇳 China: 27 flights (5 destinations)
-8. 🇰🇼 Kuwait: 22 flights (1 destinations)
-9. 🇸🇬 Singapore: 21 flights (1 destinations)
+7. 🇰🇼 Kuwait: 25 flights (1 destinations)
+8. 🇨🇳 China: 24 flights (5 destinations)
+9. 🇸🇬 Singapore: 18 flights (1 destinations)
 10. 🇦🇺 Australia: 17 flights (2 destinations)
 
 #GlobalConnectivity #IndianOcean
@@ -53,16 +53,16 @@ GitHub: https://github.com/nuuuwan/lk_air_travel
 
 4/ Top Inbound Locations
 
-1. 🇲🇻 Male: 54 flights/week
-2. 🇦🇪 Dubai: 49 flights/week
-3. 🇮🇳 Chennai: 48 flights/week
-4. 🇮🇳 Delhi: 42 flights/week
-5. 🇲🇾 Kuala Lumpur: 42 flights/week
-6. 🇶🇦 Doha: 35 flights/week
+1. 🇲🇻 Male: 60 flights/week
+2. 🇦🇪 Dubai: 55 flights/week
+3. 🇮🇳 Chennai: 55 flights/week
+4. 🇶🇦 Doha: 42 flights/week
+5. 🇮🇳 Delhi: 42 flights/week
+6. 🇲🇾 Kuala Lumpur: 40 flights/week
 7. 🇦🇪 Abu Dhabi: 32 flights/week
 8. 🇹🇭 Bangkok: 28 flights/week
 9. 🇮🇳 Mumbai: 28 flights/week
-10. 🇮🇳 Bangalore: 24 flights/week
+10. 🇰🇼 Kuwait: 25 flights/week
 
 #TravelRoutes #AirportData
 

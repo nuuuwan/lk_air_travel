@@ -1,5 +1,5 @@
 {
-  "id": "52212",
+  "id": "53500",
   "airline": "China Eastern",
   "flight_no": "MU6017",
   "aircraft_type": "A333",
@@ -10,5 +10,5 @@
     31.1443,
     121.8083
   ],
-  "notes": "(CANCELLED ON 02 & 09 NOV)"
+  "notes": "-"
 }

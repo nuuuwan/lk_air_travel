@@ -1,14 +1,14 @@
 {
-  "id": "52428",
+  "id": "53725",
   "airline": "Srilankan Airlines",
   "flight_no": "UL501",
   "aircraft_type": "A333",
   "ut_arrival_time": 1796256900,
-  "airport_name": "Frankfurt",
+  "airport_name": "Frankfurt Airport",
   "country_name": "Germany",
   "airport_latlng": [
     50.0379,
     8.5622
   ],
-  "notes": "(CANCELLED ON 29 OCT & 12 NOV)"
+  "notes": "(ONLY ON 03 DEC)"
 }

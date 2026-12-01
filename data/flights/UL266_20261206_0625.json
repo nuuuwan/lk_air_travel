@@ -1,8 +1,8 @@
 {
-  "id": "52712",
+  "id": "54026",
   "airline": "Srilankan Airlines",
   "flight_no": "UL266",
-  "aircraft_type": "A32A",
+  "aircraft_type": "A32B",
   "ut_arrival_time": 1796518500,
   "airport_name": "Riyadh",
   "country_name": "Saudi Arabia",
@@ -10,5 +10,5 @@
     24.9577,
     46.6989
   ],
-  "notes": "(FM 08 NOV)"
+  "notes": "(CNL ON 06 DEC)"
 }

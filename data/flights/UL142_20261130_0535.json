@@ -1,5 +1,5 @@
 {
-  "id": "52158",
+  "id": "53440",
   "airline": "Srilankan Airlines",
   "flight_no": "UL142",
   "aircraft_type": "A320",
@@ -10,5 +10,5 @@
     19.0896,
     72.8656
   ],
-  "notes": "(A333 ON 09 NOV)"
+  "notes": "-"
 }

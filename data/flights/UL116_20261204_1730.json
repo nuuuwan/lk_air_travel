@@ -1,8 +1,8 @@
 {
-  "id": "52572",
+  "id": "53880",
   "airline": "Srilankan Airlines",
   "flight_no": "UL116",
-  "aircraft_type": "A32A",
+  "aircraft_type": "A320",
   "ut_arrival_time": 1796385600,
   "airport_name": "Male",
   "country_name": "Maldives",
@@ -10,5 +10,5 @@
     4.1917,
     73.529
   ],
-  "notes": "-"
+  "notes": "(A333 ON 04 DEC)"
 }

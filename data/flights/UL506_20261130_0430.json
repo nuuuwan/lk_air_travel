@@ -1,5 +1,5 @@
 {
-  "id": "52155",
+  "id": "53437",
   "airline": "Srilankan Airlines",
   "flight_no": "UL506",
   "aircraft_type": "A333",
@@ -10,5 +10,5 @@
     51.47,
     -0.4543
   ],
-  "notes": "(CANCELLED ON 23 NOV)"
+  "notes": "-"
 }

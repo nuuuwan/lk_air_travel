@@ -1,8 +1,8 @@
 {
-  "id": "52476",
+  "id": "53779",
   "airline": "Srilankan Airlines",
   "flight_no": "UL134",
-  "aircraft_type": "A32B",
+  "aircraft_type": "A320",
   "ut_arrival_time": 1796298000,
   "airport_name": "Tiruchchirapalli",
   "country_name": "India",
@@ -10,5 +10,5 @@
     10.7654,
     78.7097
   ],
-  "notes": "(FM 05 NOV)"
+  "notes": "(CNL ON 17 DEC)"
 }

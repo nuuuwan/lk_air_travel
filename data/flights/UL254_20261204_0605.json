@@ -1,8 +1,8 @@
 {
-  "id": "52526",
+  "id": "53832",
   "airline": "Srilankan Airlines",
   "flight_no": "UL254",
-  "aircraft_type": "A32A",
+  "aircraft_type": "A32B",
   "ut_arrival_time": 1796344500,
   "airport_name": "Dammam",
   "country_name": "Saudi Arabia",
@@ -10,5 +10,5 @@
     26.4715,
     49.7979
   ],
-  "notes": "(FM 06 NOV)"
+  "notes": "(CNL ON 04 DEC)"
 }

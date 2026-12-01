@@ -1,6 +1,6 @@
 [
   {
-    "id": "52139",
+    "id": "53422",
     "airline": "Thai Airways",
     "flight_no": "TG307",
     "aircraft_type": "A320",
@@ -14,7 +14,7 @@
     "notes": "-"
   },
   {
-    "id": "52140",
+    "id": "53423",
     "airline": "Fits Air",
     "flight_no": "8D822",
     "aircraft_type": "A320",
@@ -25,10 +25,10 @@
       25.2532,
       55.3657
     ],
-    "notes": "(ONLY ON 23 & 30 NOV)"
+    "notes": "(CNL ON 07 DEC)"
   },
   {
-    "id": "52141",
+    "id": "53424",
     "airline": "Vietnam Airlines",
     "flight_no": "VN671",
     "aircraft_type": "A321",
@@ -42,7 +42,7 @@
     "notes": "-"
   },
   {
-    "id": "52142",
+    "id": "53425",
     "airline": "Fly Dubai",
     "flight_no": "FZ569",
     "aircraft_type": "B737",
@@ -56,7 +56,7 @@
     "notes": "-"
   },
   {
-    "id": "52143",
+    "id": "53426",
     "airline": "Air Arabia",
     "flight_no": "G9587",
     "aircraft_type": "A320",
@@ -70,7 +70,7 @@
     "notes": "-"
   },
   {
-    "id": "52144",
+    "id": "53427",
     "airline": "Kuwait Airways",
     "flight_no": "KU363",
     "aircraft_type": "A32N",
@@ -81,10 +81,10 @@
       29.2266,
       47.9689
     ],
-    "notes": "(ONLY ON 26 OCT)"
+    "notes": "(ONLY ON 07 DEC)"
   },
   {
-    "id": "52145",
+    "id": "53428",
     "airline": "Qatar Airways",
     "flight_no": "QR658",
     "aircraft_type": "B788",
@@ -98,7 +98,7 @@
     "notes": "-"
   },
   {
-    "id": "52146",
+    "id": "53429",
     "airline": "Indigo Airlines",
     "flight_no": "6E1171",
     "aircraft_type": "A320",
@@ -112,7 +112,7 @@
     "notes": "-"
   },
   {
-    "id": "52147",
+    "id": "53430",
     "airline": "Qatar Airways",
     "flight_no": "QR662",
     "aircraft_type": "B788",
@@ -126,7 +126,7 @@
     "notes": "-"
   },
   {
-    "id": "52148",
+    "id": "53431",
     "airline": "Etihad Airways",
     "flight_no": "EY394",
     "aircraft_type": "A320",
@@ -140,21 +140,7 @@
     "notes": "-"
   },
   {
-    "id": "52149",
-    "airline": "Fits Air",
-    "flight_no": "8D932",
-    "aircraft_type": "A320",
-    "ut_arrival_time": 1795988100,
-    "airport_name": "Dhaka",
-    "country_name": "Bangladesh",
-    "airport_latlng": [
-      23.8434,
-      90.3978
-    ],
-    "notes": "(CANCELLED ON 23 & 30 NOV)"
-  },
-  {
-    "id": "52150",
+    "id": "53432",
     "airline": "Jazeera Airways",
     "flight_no": "J9551",
     "aircraft_type": "A320",
@@ -168,7 +154,7 @@
     "notes": "-"
   },
   {
-    "id": "52151",
+    "id": "53433",
     "airline": "Salam Air",
     "flight_no": "OV437",
     "aircraft_type": "A320",
@@ -182,7 +168,7 @@
     "notes": "-"
   },
   {
-    "id": "52152",
+    "id": "53434",
     "airline": "Air Seychelles",
     "flight_no": "HM262",
     "aircraft_type": "A320",
@@ -196,7 +182,7 @@
     "notes": "-"
   },
   {
-    "id": "52153",
+    "id": "53435",
     "airline": "Air India",
     "flight_no": "AI277",
     "aircraft_type": "A321",
@@ -210,7 +196,7 @@
     "notes": "-"
   },
   {
-    "id": "52154",
+    "id": "53436",
     "airline": "Air Arabia",
     "flight_no": "G9502",
     "aircraft_type": "A320",
@@ -224,7 +210,7 @@
     "notes": "-"
   },
   {
-    "id": "52155",
+    "id": "53437",
     "airline": "Srilankan Airlines",
     "flight_no": "UL506",
     "aircraft_type": "A333",
@@ -235,10 +221,10 @@
       51.47,
       -0.4543
     ],
-    "notes": "(CANCELLED ON 23 NOV)"
+    "notes": "-"
   },
   {
-    "id": "52156",
+    "id": "53438",
     "airline": "Srilankan Airlines",
     "flight_no": "UL226",
     "aircraft_type": "A332",
@@ -252,7 +238,7 @@
     "notes": "-"
   },
   {
-    "id": "52157",
+    "id": "53439",
     "airline": "Srilankan Airlines",
     "flight_no": "UL564",
     "aircraft_type": "A333",
@@ -263,10 +249,10 @@
       49.0097,
       2.5479
     ],
-    "notes": "(ONLY ON 02 NOV)"
+    "notes": "-"
   },
   {
-    "id": "52158",
+    "id": "53440",
     "airline": "Srilankan Airlines",
     "flight_no": "UL142",
     "aircraft_type": "A320",
@@ -277,10 +263,10 @@
       19.0896,
       72.8656
     ],
-    "notes": "(A333 ON 09 NOV)"
+    "notes": "-"
   },
   {
-    "id": "52159",
+    "id": "53441",
     "airline": "Srilankan Airlines",
     "flight_no": "UL558",
     "aircraft_type": "A332",
@@ -291,10 +277,10 @@
       50.0379,
       8.5622
     ],
-    "notes": "(ONLY ON 02 NOV)"
+    "notes": "-"
   },
   {
-    "id": "52160",
+    "id": "53442",
     "airline": "Fits Air",
     "flight_no": "8D962",
     "aircraft_type": "A320",
@@ -308,21 +294,7 @@
     "notes": "-"
   },
   {
-    "id": "52161",
-    "airline": "Srilankan Airlines",
-    "flight_no": "UL501",
-    "aircraft_type": "A333",
-    "ut_arrival_time": 1795997700,
-    "airport_name": "Frankfurt",
-    "country_name": "Germany",
-    "airport_latlng": [
-      50.0379,
-      8.5622
-    ],
-    "notes": "(CANCELLED ON 02 NOV)"
-  },
-  {
-    "id": "52162",
+    "id": "53443",
     "airline": "Srilankan Airlines",
     "flight_no": "UL218",
     "aircraft_type": "A32B",
@@ -336,7 +308,7 @@
     "notes": "-"
   },
   {
-    "id": "52163",
+    "id": "53444",
     "airline": "Turkish Airlines",
     "flight_no": "TK730",
     "aircraft_type": "A333",
@@ -350,7 +322,7 @@
     "notes": "-"
   },
   {
-    "id": "52164",
+    "id": "53445",
     "airline": "Srilankan Airlines",
     "flight_no": "UL254",
     "aircraft_type": "A32B",
@@ -361,10 +333,24 @@
       26.4715,
       49.7979
     ],
-    "notes": "(FM 09 NOV)"
+    "notes": "-"
   },
   {
-    "id": "52165",
+    "id": "53446",
+    "airline": "Srilankan Airlines",
+    "flight_no": "UL230",
+    "aircraft_type": "A32B",
+    "ut_arrival_time": 1795999500,
+    "airport_name": "Kuwait",
+    "country_name": "Kuwait",
+    "airport_latlng": [
+      29.2266,
+      47.9689
+    ],
+    "notes": "-"
+  },
+  {
+    "id": "53447",
     "airline": "Srilankan Airlines",
     "flight_no": "UL266",
     "aircraft_type": "A32B",
@@ -375,10 +361,35 @@
       24.9577,
       46.6989
     ],
-    "notes": "(FM 09 NOV)"
+    "notes": "(CNL ON 07 DEC)"
   },
   {
-    "id": "52166",
+    "id": "53448",
+    "airline": "Kuwait Airways",
+    "flight_no": "KU361",
+    "aircraft_type": "A32N",
+    "ut_arrival_time": 1796003400,
+    "airport_name": "Kuwait",
+    "country_name": "Kuwait",
+    "airport_latlng": [
+      29.2266,
+      47.9689
+    ],
+    "notes": "(CNL ON 07 DEC)"
+  },
+  {
+    "id": "53449",
+    "airline": "Enter Air",
+    "flight_no": "E47947",
+    "aircraft_type": "B738",
+    "ut_arrival_time": 1796004900,
+    "airport_name": "Heydar Aliyev Intl Airport",
+    "country_name": "Unknown",
+    "airport_latlng": null,
+    "notes": "-"
+  },
+  {
+    "id": "53450",
     "airline": "Etihad Airways",
     "flight_no": "EY392",
     "aircraft_type": "A320",
@@ -392,7 +403,7 @@
     "notes": "-"
   },
   {
-    "id": "52167",
+    "id": "53451",
     "airline": "Indigo Airlines",
     "flight_no": "6E1185",
     "aircraft_type": "A320",
@@ -406,7 +417,7 @@
     "notes": "-"
   },
   {
-    "id": "52168",
+    "id": "53452",
     "airline": "Fly Dubai",
     "flight_no": "FZ579",
     "aircraft_type": "B737",
@@ -420,7 +431,7 @@
     "notes": "-"
   },
   {
-    "id": "52169",
+    "id": "53453",
     "airline": "Emirates",
     "flight_no": "EK650",
     "aircraft_type": "B77W",
@@ -434,21 +445,18 @@
     "notes": "-"
   },
   {
-    "id": "52170",
-    "airline": "Kuwait Airways",
-    "flight_no": "KU361",
-    "aircraft_type": "A32N",
-    "ut_arrival_time": 1796007000,
-    "airport_name": "Kuwait",
-    "country_name": "Kuwait",
-    "airport_latlng": [
-      29.2266,
-      47.9689
-    ],
-    "notes": "(ONLY ON NOV 02)"
+    "id": "53454",
+    "airline": "Enter Air",
+    "flight_no": "E41921",
+    "aircraft_type": "B738",
+    "ut_arrival_time": 1796007600,
+    "airport_name": "Heydar Aliyev Intl Airport",
+    "country_name": "Unknown",
+    "airport_latlng": null,
+    "notes": "-"
   },
   {
-    "id": "52171",
+    "id": "53455",
     "airline": "Qatar Airways",
     "flight_no": "QR664",
     "aircraft_type": "B789",
@@ -462,7 +470,7 @@
     "notes": "-"
   },
   {
-    "id": "52172",
+    "id": "53456",
     "airline": "Srilankan Airlines",
     "flight_no": "UL192",
     "aircraft_type": "A320",
@@ -476,7 +484,7 @@
     "notes": "-"
   },
   {
-    "id": "52173",
+    "id": "53457",
     "airline": "Air Asia Berhad",
     "flight_no": "AK45",
     "aircraft_type": "A320",
@@ -487,10 +495,10 @@
       2.7456,
       101.7098
     ],
-    "notes": "(FM 02 NOV)"
+    "notes": "(ONLY ON 07 & 14 DEC)"
   },
   {
-    "id": "52174",
+    "id": "53458",
     "airline": "Gulf Air",
     "flight_no": "GF144",
     "aircraft_type": "A32N",
@@ -504,7 +512,21 @@
     "notes": "-"
   },
   {
-    "id": "52175",
+    "id": "53459",
+    "airline": "Qatar Airways",
+    "flight_no": "QR660",
+    "aircraft_type": "B789",
+    "ut_arrival_time": 1796012100,
+    "airport_name": "Doha",
+    "country_name": "Qatar",
+    "airport_latlng": [
+      25.2731,
+      51.608
+    ],
+    "notes": "-"
+  },
+  {
+    "id": "53460",
     "airline": "Srilankan Airlines",
     "flight_no": "UL319",
     "aircraft_type": "A320",
@@ -515,10 +537,10 @@
       2.7456,
       101.7098
     ],
-    "notes": "(FM 02 NOV)"
+    "notes": "-"
   },
   {
-    "id": "52176",
+    "id": "53461",
     "airline": "Srilankan Airlines",
     "flight_no": "UL403",
     "aircraft_type": "A320",
@@ -532,7 +554,7 @@
     "notes": "-"
   },
   {
-    "id": "52177",
+    "id": "53462",
     "airline": "Fly Dubai",
     "flight_no": "FZ1025",
     "aircraft_type": "B737",
@@ -546,7 +568,32 @@
     "notes": "-"
   },
   {
-    "id": "52178",
+    "id": "53463",
+    "airline": "Gulf Air",
+    "flight_no": "GF146",
+    "aircraft_type": "A32N",
+    "ut_arrival_time": 1796013900,
+    "airport_name": "Male",
+    "country_name": "Maldives",
+    "airport_latlng": [
+      4.1917,
+      73.529
+    ],
+    "notes": "(ONLY ON 28 DEC)"
+  },
+  {
+    "id": "53464",
+    "airline": "Enter Air",
+    "flight_no": "E41177",
+    "aircraft_type": "B738",
+    "ut_arrival_time": 1796014800,
+    "airport_name": "Heydar Aliyev Intl Airport",
+    "country_name": "Unknown",
+    "airport_latlng": null,
+    "notes": "-"
+  },
+  {
+    "id": "53465",
     "airline": "Srilankan Airlines",
     "flight_no": "UL152",
     "aircraft_type": "A320",
@@ -560,7 +607,7 @@
     "notes": "-"
   },
   {
-    "id": "52179",
+    "id": "53466",
     "airline": "Air India",
     "flight_no": "AI283",
     "aircraft_type": "A321",
@@ -574,35 +621,7 @@
     "notes": "-"
   },
   {
-    "id": "52180",
-    "airline": "Srilankan Airlines",
-    "flight_no": "UL154",
-    "aircraft_type": "A332",
-    "ut_arrival_time": 1796016300,
-    "airport_name": "Lahore",
-    "country_name": "Pakistan",
-    "airport_latlng": [
-      31.5216,
-      74.4036
-    ],
-    "notes": "-"
-  },
-  {
-    "id": "52181",
-    "airline": "Srilankan Airlines",
-    "flight_no": "UL307",
-    "aircraft_type": "A320",
-    "ut_arrival_time": 1796016600,
-    "airport_name": "Singapore",
-    "country_name": "Singapore",
-    "airport_latlng": [
-      1.3644,
-      103.9915
-    ],
-    "notes": "(CANCELLED ON 26 OCT & 30 NOV)"
-  },
-  {
-    "id": "52182",
+    "id": "53467",
     "airline": "Fits Air",
     "flight_no": "8D922",
     "aircraft_type": "A320",
@@ -616,7 +635,7 @@
     "notes": "-"
   },
   {
-    "id": "52183",
+    "id": "53468",
     "airline": "Srilankan Airlines",
     "flight_no": "UL122",
     "aircraft_type": "A320",
@@ -630,7 +649,7 @@
     "notes": "-"
   },
   {
-    "id": "52184",
+    "id": "53469",
     "airline": "Srilankan Airlines",
     "flight_no": "UL162",
     "aircraft_type": "A320",
@@ -644,7 +663,7 @@
     "notes": "-"
   },
   {
-    "id": "52185",
+    "id": "53470",
     "airline": "Srilankan Airlines",
     "flight_no": "UL102",
     "aircraft_type": "A333",
@@ -658,7 +677,7 @@
     "notes": "-"
   },
   {
-    "id": "52186",
+    "id": "53471",
     "airline": "Indigo Airlines",
     "flight_no": "6E1175",
     "aircraft_type": "A320",
@@ -672,7 +691,7 @@
     "notes": "-"
   },
   {
-    "id": "52187",
+    "id": "53472",
     "airline": "Srilankan Airlines",
     "flight_no": "UL609",
     "aircraft_type": "A333",
@@ -683,10 +702,10 @@
       -37.669,
       144.841
     ],
-    "notes": "(FM 16 NOV)"
+    "notes": "-"
   },
   {
-    "id": "52188",
+    "id": "53473",
     "airline": "Indigo Airlines",
     "flight_no": "6E1167",
     "aircraft_type": "A321",
@@ -700,7 +719,7 @@
     "notes": "-"
   },
   {
-    "id": "52189",
+    "id": "53474",
     "airline": "Srilankan Airlines",
     "flight_no": "UL504",
     "aircraft_type": "A333",
@@ -714,7 +733,7 @@
     "notes": "-"
   },
   {
-    "id": "52190",
+    "id": "53475",
     "airline": "Indigo Airlines",
     "flight_no": "6E1181",
     "aircraft_type": "A320",
@@ -728,7 +747,7 @@
     "notes": "-"
   },
   {
-    "id": "52191",
+    "id": "53476",
     "airline": "Air Arabia",
     "flight_no": "G9508",
     "aircraft_type": "A320",
@@ -742,7 +761,21 @@
     "notes": "-"
   },
   {
-    "id": "52192",
+    "id": "53477",
+    "airline": "Air Astana",
+    "flight_no": "KC167",
+    "aircraft_type": "A321",
+    "ut_arrival_time": 1796028600,
+    "airport_name": "Almaty International Airport",
+    "country_name": "Kazakhstan",
+    "airport_latlng": [
+      43.3521,
+      77.0405
+    ],
+    "notes": "(ONLY ON 28 DEC)"
+  },
+  {
+    "id": "53478",
     "airline": "Etihad Airways",
     "flight_no": "EY390",
     "aircraft_type": "A320",
@@ -756,11 +789,11 @@
     "notes": "-"
   },
   {
-    "id": "52193",
+    "id": "53479",
     "airline": "Air India",
     "flight_no": "AI2276",
     "aircraft_type": "A321",
-    "ut_arrival_time": 1796031000,
+    "ut_arrival_time": 1796031900,
     "airport_name": "Mumbai",
     "country_name": "India",
     "airport_latlng": [
@@ -770,7 +803,21 @@
     "notes": "-"
   },
   {
-    "id": "52194",
+    "id": "53480",
+    "airline": "Fits Air",
+    "flight_no": "8D944",
+    "aircraft_type": "A320",
+    "ut_arrival_time": 1796032800,
+    "airport_name": "Chennai",
+    "country_name": "India",
+    "airport_latlng": [
+      12.9902,
+      80.1693
+    ],
+    "notes": "(CNL ON 07 & 14 DEC)"
+  },
+  {
+    "id": "53481",
     "airline": "Emirates",
     "flight_no": "EK654",
     "aircraft_type": "A359",
@@ -784,7 +831,7 @@
     "notes": "-"
   },
   {
-    "id": "52195",
+    "id": "53482",
     "airline": "Srilankan Airlines",
     "flight_no": "UL190",
     "aircraft_type": "A333",
@@ -798,7 +845,7 @@
     "notes": "-"
   },
   {
-    "id": "52196",
+    "id": "53483",
     "airline": "Srilankan Airlines",
     "flight_no": "UL315",
     "aircraft_type": "A32A",
@@ -812,9 +859,9 @@
     "notes": "-"
   },
   {
-    "id": "52197",
+    "id": "53484",
     "airline": "Srilankan Airlines",
-    "flight_no": "UL405",
+    "flight_no": "UL407",
     "aircraft_type": "A32B",
     "ut_arrival_time": 1796034300,
     "airport_name": "Bangkok",
@@ -826,7 +873,7 @@
     "notes": "-"
   },
   {
-    "id": "52198",
+    "id": "53485",
     "airline": "Air India",
     "flight_no": "AI281",
     "aircraft_type": "A321",
@@ -840,7 +887,7 @@
     "notes": "-"
   },
   {
-    "id": "52199",
+    "id": "53486",
     "airline": "Srilankan Airlines",
     "flight_no": "UL182",
     "aircraft_type": "A32A",
@@ -854,7 +901,7 @@
     "notes": "-"
   },
   {
-    "id": "52200",
+    "id": "53487",
     "airline": "Indigo Airlines",
     "flight_no": "6E1179",
     "aircraft_type": "A320",
@@ -868,7 +915,7 @@
     "notes": "-"
   },
   {
-    "id": "52201",
+    "id": "53488",
     "airline": "Fly Dubai",
     "flight_no": "FZ549",
     "aircraft_type": "B737",
@@ -882,7 +929,7 @@
     "notes": "-"
   },
   {
-    "id": "52202",
+    "id": "53489",
     "airline": "Qatar Airways",
     "flight_no": "QR654",
     "aircraft_type": "B789",
@@ -896,7 +943,7 @@
     "notes": "-"
   },
   {
-    "id": "52203",
+    "id": "53490",
     "airline": "Srilankan Airlines",
     "flight_no": "UL140",
     "aircraft_type": "A320",
@@ -907,13 +954,13 @@
       9.8345,
       78.0934
     ],
-    "notes": "-"
+    "notes": "(CNL ON 07 DEC)"
   },
   {
-    "id": "52204",
+    "id": "53491",
     "airline": "Srilankan Airlines",
     "flight_no": "UL471",
-    "aircraft_type": "A333",
+    "aircraft_type": "A332",
     "ut_arrival_time": 1796037300,
     "airport_name": "Incheon",
     "country_name": "South Korea",
@@ -924,7 +971,21 @@
     "notes": "-"
   },
   {
-    "id": "52205",
+    "id": "53492",
+    "airline": "Srilankan Airlines",
+    "flight_no": "UL154",
+    "aircraft_type": "A332",
+    "ut_arrival_time": 1796038200,
+    "airport_name": "Lahore",
+    "country_name": "Pakistan",
+    "airport_latlng": [
+      31.5216,
+      74.4036
+    ],
+    "notes": "-"
+  },
+  {
+    "id": "53493",
     "airline": "Srilankan Airlines",
     "flight_no": "UL134",
     "aircraft_type": "A320",
@@ -938,7 +999,7 @@
     "notes": "-"
   },
   {
-    "id": "52206",
+    "id": "53494",
     "airline": "Srilankan Airlines",
     "flight_no": "UL128",
     "aircraft_type": "A320",
@@ -952,7 +1013,7 @@
     "notes": "-"
   },
   {
-    "id": "52207",
+    "id": "53495",
     "airline": "Srilankan Airlines",
     "flight_no": "UL168",
     "aircraft_type": "A320",
@@ -966,10 +1027,10 @@
     "notes": "-"
   },
   {
-    "id": "52208",
+    "id": "53496",
     "airline": "Srilankan Airlines",
     "flight_no": "UL116",
-    "aircraft_type": "A332",
+    "aircraft_type": "A333",
     "ut_arrival_time": 1796040000,
     "airport_name": "Male",
     "country_name": "Maldives",
@@ -980,7 +1041,7 @@
     "notes": "-"
   },
   {
-    "id": "52209",
+    "id": "53497",
     "airline": "Srilankan Airlines",
     "flight_no": "UL365",
     "aircraft_type": "A32B",
@@ -991,10 +1052,10 @@
       -6.1256,
       106.6559
     ],
-    "notes": "-"
+    "notes": "(CNL ON 28 DEC)"
   },
   {
-    "id": "52210",
+    "id": "53498",
     "airline": "Emirates",
     "flight_no": "EK652",
     "aircraft_type": "B77W",
@@ -1008,7 +1069,7 @@
     "notes": "-"
   },
   {
-    "id": "52211",
+    "id": "53499",
     "airline": "Indigo Airlines",
     "flight_no": "6E1169",
     "aircraft_type": "A320",
@@ -1022,7 +1083,7 @@
     "notes": "-"
   },
   {
-    "id": "52212",
+    "id": "53500",
     "airline": "China Eastern",
     "flight_no": "MU6017",
     "aircraft_type": "A333",
@@ -1033,10 +1094,10 @@
       31.1443,
       121.8083
     ],
-    "notes": "(CANCELLED ON 02 & 09 NOV)"
+    "notes": "-"
   },
   {
-    "id": "52213",
+    "id": "53501",
     "airline": "Etihad Airways",
     "flight_no": "EY396",
     "aircraft_type": "A320",
@@ -1050,7 +1111,7 @@
     "notes": "-"
   },
   {
-    "id": "52214",
+    "id": "53502",
     "airline": "Batik Air",
     "flight_no": "OD297",
     "aircraft_type": "B738",
@@ -1064,7 +1125,7 @@
     "notes": "-"
   },
   {
-    "id": "52215",
+    "id": "53503",
     "airline": "Indigo Airlines",
     "flight_no": "6E1183",
     "aircraft_type": "A320",
@@ -1078,7 +1139,7 @@
     "notes": "-"
   },
   {
-    "id": "52216",
+    "id": "53504",
     "airline": "Air China",
     "flight_no": "CA425",
     "aircraft_type": "A320",
@@ -1092,7 +1153,7 @@
     "notes": "-"
   },
   {
-    "id": "52217",
+    "id": "53505",
     "airline": "Srilankan Airlines",
     "flight_no": "UL309",
     "aircraft_type": "A320",
@@ -1106,21 +1167,7 @@
     "notes": "-"
   },
   {
-    "id": "52218",
-    "airline": "China Eastern",
-    "flight_no": "MU713",
-    "aircraft_type": "B737",
-    "ut_arrival_time": 1796054700,
-    "airport_name": "Kunming",
-    "country_name": "China",
-    "airport_latlng": [
-      25.1019,
-      102.9292
-    ],
-    "notes": "-"
-  },
-  {
-    "id": "52219",
+    "id": "53506",
     "airline": "Air Asia Berhad",
     "flight_no": "AK47",
     "aircraft_type": "A320",
@@ -1134,7 +1181,21 @@
     "notes": "-"
   },
   {
-    "id": "52220",
+    "id": "53507",
+    "airline": "Emirates",
+    "flight_no": "EK648",
+    "aircraft_type": "A359",
+    "ut_arrival_time": 1796055900,
+    "airport_name": "Dubai",
+    "country_name": "United Arab Emirates",
+    "airport_latlng": [
+      25.2532,
+      55.3657
+    ],
+    "notes": "-"
+  },
+  {
+    "id": "53508",
     "airline": "THAI AIR ASIA",
     "flight_no": "FD140",
     "aircraft_type": "A321",
@@ -1148,7 +1209,21 @@
     "notes": "-"
   },
   {
-    "id": "52221",
+    "id": "53509",
+    "airline": "Viet Jet",
+    "flight_no": "VJ1875",
+    "aircraft_type": "A320",
+    "ut_arrival_time": 1796056500,
+    "airport_name": "Ho Chi Minh Intl",
+    "country_name": "Vietnam",
+    "airport_latlng": [
+      10.8188,
+      106.652
+    ],
+    "notes": "-"
+  },
+  {
+    "id": "53510",
     "airline": "Indigo Airlines",
     "flight_no": "6E1173",
     "aircraft_type": "A320",
@@ -1162,7 +1237,7 @@
     "notes": "-"
   },
   {
-    "id": "52222",
+    "id": "53511",
     "airline": "Srilankan Airlines",
     "flight_no": "UL124",
     "aircraft_type": "A320",
@@ -1176,7 +1251,7 @@
     "notes": "-"
   },
   {
-    "id": "52223",
+    "id": "53512",
     "airline": "Srilankan Airlines",
     "flight_no": "UL196",
     "aircraft_type": "A320",
@@ -1190,7 +1265,7 @@
     "notes": "-"
   },
   {
-    "id": "52224",
+    "id": "53513",
     "airline": "Srilankan Airlines",
     "flight_no": "UL605",
     "aircraft_type": "A333",
@@ -1204,7 +1279,7 @@
     "notes": "-"
   },
   {
-    "id": "52225",
+    "id": "53514",
     "airline": "Srilankan Airlines",
     "flight_no": "UL176",
     "aircraft_type": "A320",
@@ -1218,7 +1293,7 @@
     "notes": "-"
   },
   {
-    "id": "52226",
+    "id": "53515",
     "airline": "Srilankan Airlines",
     "flight_no": "UL104",
     "aircraft_type": "A333",
@@ -1229,10 +1304,10 @@
       4.1917,
       73.529
     ],
-    "notes": "(A320 ON 02 & 23 NOV)"
+    "notes": "-"
   },
   {
-    "id": "52227",
+    "id": "53516",
     "airline": "Srilankan Airlines",
     "flight_no": "UL172",
     "aircraft_type": "A320",
@@ -1246,10 +1321,10 @@
     "notes": "-"
   },
   {
-    "id": "52228",
+    "id": "53517",
     "airline": "Srilankan Airlines",
     "flight_no": "UL144",
-    "aircraft_type": "A32A",
+    "aircraft_type": "A320",
     "ut_arrival_time": 1796061000,
     "airport_name": "Mumbai",
     "country_name": "India",
@@ -1260,7 +1335,7 @@
     "notes": "-"
   },
   {
-    "id": "52229",
+    "id": "53518",
     "airline": "Cathay Pacific",
     "flight_no": "CX611",
     "aircraft_type": "A333",
@@ -1274,7 +1349,7 @@
     "notes": "-"
   },
   {
-    "id": "52230",
+    "id": "53519",
     "airline": "Singapore Airlines",
     "flight_no": "SQ468",
     "aircraft_type": "B787",
@@ -1288,7 +1363,7 @@
     "notes": "-"
   },
   {
-    "id": "52231",
+    "id": "53520",
     "airline": "Malaysia Airlines",
     "flight_no": "MH179",
     "aircraft_type": "B737",
@@ -1302,7 +1377,7 @@
     "notes": "-"
   },
   {
-    "id": "52232",
+    "id": "53521",
     "airline": "Thai Airways",
     "flight_no": "TG307",
     "aircraft_type": "A320",
@@ -1316,7 +1391,21 @@
     "notes": "-"
   },
   {
-    "id": "52233",
+    "id": "53522",
+    "airline": "Fits Air",
+    "flight_no": "8D822",
+    "aircraft_type": "A320",
+    "ut_arrival_time": 1796063700,
+    "airport_name": "Dubai",
+    "country_name": "United Arab Emirates",
+    "airport_latlng": [
+      25.2532,
+      55.3657
+    ],
+    "notes": "(CNL ON 01 & 08 DEC)"
+  },
+  {
+    "id": "53523",
     "airline": "Fly Dubai",
     "flight_no": "FZ569",
     "aircraft_type": "B737",
@@ -1330,7 +1419,7 @@
     "notes": "-"
   },
   {
-    "id": "52234",
+    "id": "53524",
     "airline": "Air Arabia",
     "flight_no": "G9587",
     "aircraft_type": "A320",
@@ -1344,7 +1433,7 @@
     "notes": "-"
   },
   {
-    "id": "52235",
+    "id": "53525",
     "airline": "Kuwait Airways",
     "flight_no": "KU363",
     "aircraft_type": "A32N",
@@ -1355,10 +1444,10 @@
       29.2266,
       47.9689
     ],
-    "notes": "(CANCELLED ON 03 NOV)"
+    "notes": "(ONLY ON 01 & 08 DEC)"
   },
   {
-    "id": "52236",
+    "id": "53526",
     "airline": "Qatar Airways",
     "flight_no": "QR658",
     "aircraft_type": "B788",
@@ -1372,7 +1461,7 @@
     "notes": "-"
   },
   {
-    "id": "52237",
+    "id": "53527",
     "airline": "Indigo Airlines",
     "flight_no": "6E1171",
     "aircraft_type": "A320",
@@ -1386,7 +1475,7 @@
     "notes": "-"
   },
   {
-    "id": "52238",
+    "id": "53528",
     "airline": "Qatar Airways",
     "flight_no": "QR662",
     "aircraft_type": "B788",
@@ -1400,7 +1489,7 @@
     "notes": "-"
   },
   {
-    "id": "52239",
+    "id": "53529",
     "airline": "Etihad Airways",
     "flight_no": "EY394",
     "aircraft_type": "A320",
@@ -1414,7 +1503,7 @@
     "notes": "-"
   },
   {
-    "id": "52240",
+    "id": "53530",
     "airline": "Fits Air",
     "flight_no": "8D932",
     "aircraft_type": "A320",
@@ -1428,7 +1517,7 @@
     "notes": "-"
   },
   {
-    "id": "52241",
+    "id": "53531",
     "airline": "Jazeera Airways",
     "flight_no": "J9551",
     "aircraft_type": "A320",
@@ -1442,7 +1531,7 @@
     "notes": "-"
   },
   {
-    "id": "52242",
+    "id": "53532",
     "airline": "Salam Air",
     "flight_no": "OV439",
     "aircraft_type": "A320",
@@ -1453,10 +1542,10 @@
       23.5933,
       58.2844
     ],
-    "notes": "(ETA 0525 ON 27 OCT)"
+    "notes": "-"
   },
   {
-    "id": "52243",
+    "id": "53533",
     "airline": "Air India",
     "flight_no": "AI277",
     "aircraft_type": "A321",
@@ -1470,7 +1559,7 @@
     "notes": "-"
   },
   {
-    "id": "52244",
+    "id": "53534",
     "airline": "Air Arabia",
     "flight_no": "G9502",
     "aircraft_type": "A320",
@@ -1484,7 +1573,7 @@
     "notes": "-"
   },
   {
-    "id": "52245",
+    "id": "53535",
     "airline": "Srilankan Airlines",
     "flight_no": "UL226",
     "aircraft_type": "A333",
@@ -1498,7 +1587,7 @@
     "notes": "-"
   },
   {
-    "id": "52246",
+    "id": "53536",
     "airline": "Srilankan Airlines",
     "flight_no": "UL174",
     "aircraft_type": "A320",
@@ -1512,7 +1601,7 @@
     "notes": "-"
   },
   {
-    "id": "52247",
+    "id": "53537",
     "airline": "Srilankan Airlines",
     "flight_no": "UL881",
     "aircraft_type": "A333",
@@ -1526,7 +1615,7 @@
     "notes": "-"
   },
   {
-    "id": "52248",
+    "id": "53538",
     "airline": "Srilankan Airlines",
     "flight_no": "UL142",
     "aircraft_type": "A320",
@@ -1540,7 +1629,7 @@
     "notes": "-"
   },
   {
-    "id": "52249",
+    "id": "53539",
     "airline": "Srilankan Airlines",
     "flight_no": "UL218",
     "aircraft_type": "A32A",
@@ -1554,7 +1643,7 @@
     "notes": "-"
   },
   {
-    "id": "52250",
+    "id": "53540",
     "airline": "Turkish Airlines",
     "flight_no": "TK730",
     "aircraft_type": "A333",
@@ -1568,7 +1657,7 @@
     "notes": "-"
   },
   {
-    "id": "52251",
+    "id": "53541",
     "airline": "Srilankan Airlines",
     "flight_no": "UL254",
     "aircraft_type": "A32B",
@@ -1579,10 +1668,10 @@
       26.4715,
       49.7979
     ],
-    "notes": "(FM 03 NOV)"
+    "notes": "(CNL ON 01 DEC)"
   },
   {
-    "id": "52252",
+    "id": "53542",
     "airline": "Srilankan Airlines",
     "flight_no": "UL230",
     "aircraft_type": "A32B",
@@ -1596,7 +1685,7 @@
     "notes": "-"
   },
   {
-    "id": "52253",
+    "id": "53543",
     "airline": "Srilankan Airlines",
     "flight_no": "UL266",
     "aircraft_type": "A332",
@@ -1607,10 +1696,24 @@
       24.9577,
       46.6989
     ],
-    "notes": "(FM 03 NOV)"
+    "notes": "(CNL ON 01 DEC)"
   },
   {
-    "id": "52254",
+    "id": "53544",
+    "airline": "Kuwait Airways",
+    "flight_no": "KU361",
+    "aircraft_type": "A32N",
+    "ut_arrival_time": 1796089800,
+    "airport_name": "Kuwait",
+    "country_name": "Kuwait",
+    "airport_latlng": [
+      29.2266,
+      47.9689
+    ],
+    "notes": "(CNL ON 01 & 08 DEC)"
+  },
+  {
+    "id": "53545",
     "airline": "Turkish Airlines",
     "flight_no": "TK1130",
     "aircraft_type": "A320",
@@ -1624,7 +1727,7 @@
     "notes": "-"
   },
   {
-    "id": "52255",
+    "id": "53546",
     "airline": "Edelweiss Air",
     "flight_no": "WK64",
     "aircraft_type": "A343",
@@ -1638,7 +1741,7 @@
     "notes": "-"
   },
   {
-    "id": "52256",
+    "id": "53547",
     "airline": "Etihad Airways",
     "flight_no": "EY392",
     "aircraft_type": "A320",
@@ -1652,7 +1755,7 @@
     "notes": "-"
   },
   {
-    "id": "52257",
+    "id": "53548",
     "airline": "Indigo Airlines",
     "flight_no": "6E1185",
     "aircraft_type": "A320",
@@ -1666,7 +1769,7 @@
     "notes": "-"
   },
   {
-    "id": "52258",
+    "id": "53549",
     "airline": "Fly Dubai",
     "flight_no": "FZ579",
     "aircraft_type": "B737",
@@ -1680,7 +1783,7 @@
     "notes": "-"
   },
   {
-    "id": "52259",
+    "id": "53550",
     "airline": "Emirates",
     "flight_no": "EK650",
     "aircraft_type": "B77W",
@@ -1694,7 +1797,7 @@
     "notes": "-"
   },
   {
-    "id": "52260",
+    "id": "53551",
     "airline": "British Airways",
     "flight_no": "BA2045",
     "aircraft_type": "B772",
@@ -1708,7 +1811,7 @@
     "notes": "-"
   },
   {
-    "id": "52261",
+    "id": "53552",
     "airline": "Qatar Airways",
     "flight_no": "QR664",
     "aircraft_type": "B789",
@@ -1722,10 +1825,10 @@
     "notes": "-"
   },
   {
-    "id": "52262",
+    "id": "53553",
     "airline": "Srilankan Airlines",
     "flight_no": "UL192",
-    "aircraft_type": "A32A",
+    "aircraft_type": "A320",
     "ut_arrival_time": 1796095200,
     "airport_name": "Delhi",
     "country_name": "India",
@@ -1736,7 +1839,7 @@
     "notes": "-"
   },
   {
-    "id": "52263",
+    "id": "53554",
     "airline": "Air Asia Berhad",
     "flight_no": "AK45",
     "aircraft_type": "A320",
@@ -1747,10 +1850,10 @@
       2.7456,
       101.7098
     ],
-    "notes": "(FM 03 NOV)"
+    "notes": "-"
   },
   {
-    "id": "52264",
+    "id": "53555",
     "airline": "Gulf Air",
     "flight_no": "GF144",
     "aircraft_type": "A32N",
@@ -1764,7 +1867,21 @@
     "notes": "-"
   },
   {
-    "id": "52265",
+    "id": "53556",
+    "airline": "Qatar Airways",
+    "flight_no": "QR660",
+    "aircraft_type": "B789",
+    "ut_arrival_time": 1796098500,
+    "airport_name": "Doha",
+    "country_name": "Qatar",
+    "airport_latlng": [
+      25.2731,
+      51.608
+    ],
+    "notes": "(CNL ON 01 DEC)"
+  },
+  {
+    "id": "53557",
     "airline": "Srilankan Airlines",
     "flight_no": "UL319",
     "aircraft_type": "A320",
@@ -1775,10 +1892,10 @@
       2.7456,
       101.7098
     ],
-    "notes": "(FM 03 NOV)"
+    "notes": "-"
   },
   {
-    "id": "52266",
+    "id": "53558",
     "airline": "Srilankan Airlines",
     "flight_no": "UL403",
     "aircraft_type": "A320",
@@ -1792,7 +1909,7 @@
     "notes": "-"
   },
   {
-    "id": "52267",
+    "id": "53559",
     "airline": "Fly Dubai",
     "flight_no": "FZ1025",
     "aircraft_type": "B737",
@@ -1806,7 +1923,21 @@
     "notes": "-"
   },
   {
-    "id": "52268",
+    "id": "53560",
+    "airline": "Viet Jet",
+    "flight_no": "VJ1815",
+    "aircraft_type": "A320",
+    "ut_arrival_time": 1796102400,
+    "airport_name": "Ho Chi Minh Intl",
+    "country_name": "Vietnam",
+    "airport_latlng": [
+      10.8188,
+      106.652
+    ],
+    "notes": "(CNL ON 01 DEC)"
+  },
+  {
+    "id": "53561",
     "airline": "Air India",
     "flight_no": "AI283",
     "aircraft_type": "A321",
@@ -1820,21 +1951,7 @@
     "notes": "-"
   },
   {
-    "id": "52269",
-    "airline": "Srilankan Airlines",
-    "flight_no": "UL307",
-    "aircraft_type": "A320",
-    "ut_arrival_time": 1796103000,
-    "airport_name": "Singapore",
-    "country_name": "Singapore",
-    "airport_latlng": [
-      1.3644,
-      103.9915
-    ],
-    "notes": "(CANCELLED ON 27 OCT & 24 NOV)"
-  },
-  {
-    "id": "52270",
+    "id": "53562",
     "airline": "Fits Air",
     "flight_no": "8D922",
     "aircraft_type": "A320",
@@ -1848,7 +1965,7 @@
     "notes": "-"
   },
   {
-    "id": "52271",
+    "id": "53563",
     "airline": "Srilankan Airlines",
     "flight_no": "UL122",
     "aircraft_type": "A333",
@@ -1862,10 +1979,10 @@
     "notes": "-"
   },
   {
-    "id": "52272",
+    "id": "53564",
     "airline": "Srilankan Airlines",
     "flight_no": "UL138",
-    "aircraft_type": "A32A",
+    "aircraft_type": "A320",
     "ut_arrival_time": 1796103600,
     "airport_name": "Madurai",
     "country_name": "India",
@@ -1876,7 +1993,7 @@
     "notes": "-"
   },
   {
-    "id": "52273",
+    "id": "53565",
     "airline": "Srilankan Airlines",
     "flight_no": "UL132",
     "aircraft_type": "A320",
@@ -1890,10 +2007,10 @@
     "notes": "-"
   },
   {
-    "id": "52274",
+    "id": "53566",
     "airline": "Srilankan Airlines",
     "flight_no": "UL162",
-    "aircraft_type": "A32A",
+    "aircraft_type": "A32B",
     "ut_arrival_time": 1796103900,
     "airport_name": "Trivandrum",
     "country_name": "India",
@@ -1904,10 +2021,24 @@
     "notes": "-"
   },
   {
-    "id": "52275",
+    "id": "53567",
+    "airline": "Indigo Airlines",
+    "flight_no": "6E1175",
+    "aircraft_type": "A320",
+    "ut_arrival_time": 1796104200,
+    "airport_name": "Chennai",
+    "country_name": "India",
+    "airport_latlng": [
+      12.9902,
+      80.1693
+    ],
+    "notes": "-"
+  },
+  {
+    "id": "53568",
     "airline": "Srilankan Airlines",
     "flight_no": "UL102",
-    "aircraft_type": "A333",
+    "aircraft_type": "A332",
     "ut_arrival_time": 1796104200,
     "airport_name": "Male",
     "country_name": "Maldives",
@@ -1918,7 +2049,7 @@
     "notes": "-"
   },
   {
-    "id": "52276",
+    "id": "53569",
     "airline": "Srilankan Airlines",
     "flight_no": "UL166",
     "aircraft_type": "A320",
@@ -1932,9 +2063,9 @@
     "notes": "-"
   },
   {
-    "id": "52277",
-    "airline": "Indigo Airlines",
-    "flight_no": "6E1175",
+    "id": "53570",
+    "airline": "Fits Air",
+    "flight_no": "8D942",
     "aircraft_type": "A320",
     "ut_arrival_time": 1796104800,
     "airport_name": "Chennai",
@@ -1943,10 +2074,10 @@
       12.9902,
       80.1693
     ],
-    "notes": "-"
+    "notes": "(CNL ON 01 & 08 DEC)"
   },
   {
-    "id": "52278",
+    "id": "53571",
     "airline": "Indigo Airlines",
     "flight_no": "6E1167",
     "aircraft_type": "A321",
@@ -1960,7 +2091,7 @@
     "notes": "-"
   },
   {
-    "id": "52279",
+    "id": "53572",
     "airline": "Srilankan Airlines",
     "flight_no": "UL504",
     "aircraft_type": "A333",
@@ -1974,7 +2105,7 @@
     "notes": "-"
   },
   {
-    "id": "52280",
+    "id": "53573",
     "airline": "Indigo Airlines",
     "flight_no": "6E1181",
     "aircraft_type": "A320",
@@ -1988,7 +2119,7 @@
     "notes": "-"
   },
   {
-    "id": "52281",
+    "id": "53574",
     "airline": "Air Arabia",
     "flight_no": "G9508",
     "aircraft_type": "A320",
@@ -2002,7 +2133,7 @@
     "notes": "-"
   },
   {
-    "id": "52282",
+    "id": "53575",
     "airline": "Etihad Airways",
     "flight_no": "EY390",
     "aircraft_type": "A320",
@@ -2016,11 +2147,11 @@
     "notes": "-"
   },
   {
-    "id": "52283",
+    "id": "53576",
     "airline": "Air India",
     "flight_no": "AI2276",
     "aircraft_type": "A321",
-    "ut_arrival_time": 1796117400,
+    "ut_arrival_time": 1796118300,
     "airport_name": "Mumbai",
     "country_name": "India",
     "airport_latlng": [
@@ -2030,7 +2161,7 @@
     "notes": "-"
   },
   {
-    "id": "52284",
+    "id": "53577",
     "airline": "Chongqing Airlines",
     "flight_no": "OQ2393",
     "aircraft_type": "A320",
@@ -2041,10 +2172,10 @@
       29.7193,
       106.6419
     ],
-    "notes": "-"
+    "notes": "(ONLY ON 01 & 08 DEC)"
   },
   {
-    "id": "52285",
+    "id": "53578",
     "airline": "Emirates",
     "flight_no": "EK654",
     "aircraft_type": "A359",
@@ -2058,7 +2189,7 @@
     "notes": "-"
   },
   {
-    "id": "52286",
+    "id": "53579",
     "airline": "Srilankan Airlines",
     "flight_no": "UL190",
     "aircraft_type": "A332",
@@ -2069,13 +2200,13 @@
       23.8434,
       90.3978
     ],
-    "notes": "(A32B ON 27 OCT)"
+    "notes": "-"
   },
   {
-    "id": "52287",
+    "id": "53580",
     "airline": "Srilankan Airlines",
     "flight_no": "UL315",
-    "aircraft_type": "A320",
+    "aircraft_type": "A32B",
     "ut_arrival_time": 1796120700,
     "airport_name": "Kuala Lumpur",
     "country_name": "Malaysia",
@@ -2086,9 +2217,9 @@
     "notes": "-"
   },
   {
-    "id": "52288",
+    "id": "53581",
     "airline": "Srilankan Airlines",
-    "flight_no": "UL405",
+    "flight_no": "UL407",
     "aircraft_type": "A32B",
     "ut_arrival_time": 1796120700,
     "airport_name": "Bangkok",
@@ -2100,7 +2231,7 @@
     "notes": "-"
   },
   {
-    "id": "52289",
+    "id": "53582",
     "airline": "Air India",
     "flight_no": "AI281",
     "aircraft_type": "A321",
@@ -2114,7 +2245,21 @@
     "notes": "-"
   },
   {
-    "id": "52290",
+    "id": "53583",
+    "airline": "Viet Jet",
+    "flight_no": "VJ1816",
+    "aircraft_type": "A320",
+    "ut_arrival_time": 1796121300,
+    "airport_name": "Male",
+    "country_name": "Maldives",
+    "airport_latlng": [
+      4.1917,
+      73.529
+    ],
+    "notes": "(CNL ON 01 DEC)"
+  },
+  {
+    "id": "53584",
     "airline": "Indigo Airlines",
     "flight_no": "6E1179",
     "aircraft_type": "A320",
@@ -2128,7 +2273,7 @@
     "notes": "-"
   },
   {
-    "id": "52291",
+    "id": "53585",
     "airline": "Fly Dubai",
     "flight_no": "FZ549",
     "aircraft_type": "B737",
@@ -2142,7 +2287,7 @@
     "notes": "-"
   },
   {
-    "id": "52292",
+    "id": "53586",
     "airline": "Qatar Airways",
     "flight_no": "QR654",
     "aircraft_type": "B789",
@@ -2156,7 +2301,7 @@
     "notes": "-"
   },
   {
-    "id": "52293",
+    "id": "53587",
     "airline": "Srilankan Airlines",
     "flight_no": "UL120",
     "aircraft_type": "A320",
@@ -2170,10 +2315,10 @@
     "notes": "-"
   },
   {
-    "id": "52294",
+    "id": "53588",
     "airline": "Srilankan Airlines",
     "flight_no": "UL128",
-    "aircraft_type": "A320",
+    "aircraft_type": "A32B",
     "ut_arrival_time": 1796125800,
     "airport_name": "Chennai",
     "country_name": "India",
@@ -2181,13 +2326,13 @@
       12.9902,
       80.1693
     ],
-    "notes": "(FM 03 NOV)"
+    "notes": "-"
   },
   {
-    "id": "52295",
+    "id": "53589",
     "airline": "Srilankan Airlines",
     "flight_no": "UL116",
-    "aircraft_type": "A333",
+    "aircraft_type": "A332",
     "ut_arrival_time": 1796126400,
     "airport_name": "Male",
     "country_name": "Maldives",
@@ -2198,7 +2343,7 @@
     "notes": "-"
   },
   {
-    "id": "52296",
+    "id": "53590",
     "airline": "Srilankan Airlines",
     "flight_no": "UL365",
     "aircraft_type": "A32B",
@@ -2209,13 +2354,13 @@
       -6.1256,
       106.6559
     ],
-    "notes": "(FM 03 NOV)"
+    "notes": "(ONLY ON  08 & 29 DEC)"
   },
   {
-    "id": "52297",
+    "id": "53591",
     "airline": "Srilankan Airlines",
     "flight_no": "UL455",
-    "aircraft_type": "A332",
+    "aircraft_type": "A333",
     "ut_arrival_time": 1796126400,
     "airport_name": "Narita",
     "country_name": "Japan",
@@ -2226,8 +2371,8 @@
     "notes": "-"
   },
   {
-    "id": "52298",
-    "airline": "Jetstar Airways",
+    "id": "53592",
+    "airline": "Jet Star Asia",
     "flight_no": "JQ5",
     "aircraft_type": "B788",
     "ut_arrival_time": 1796127600,
@@ -2240,7 +2385,7 @@
     "notes": "-"
   },
   {
-    "id": "52299",
+    "id": "53593",
     "airline": "Fits Air",
     "flight_no": "8D924",
     "aircraft_type": "A320",
@@ -2254,7 +2399,7 @@
     "notes": "-"
   },
   {
-    "id": "52300",
+    "id": "53594",
     "airline": "Emirates",
     "flight_no": "EK652",
     "aircraft_type": "B77W",
@@ -2268,7 +2413,7 @@
     "notes": "-"
   },
   {
-    "id": "52301",
+    "id": "53595",
     "airline": "Indigo Airlines",
     "flight_no": "6E1169",
     "aircraft_type": "A320",
@@ -2282,7 +2427,7 @@
     "notes": "-"
   },
   {
-    "id": "52302",
+    "id": "53596",
     "airline": "China Eastern",
     "flight_no": "MU6017",
     "aircraft_type": "A333",
@@ -2296,7 +2441,7 @@
     "notes": "-"
   },
   {
-    "id": "52303",
+    "id": "53597",
     "airline": "Etihad Airways",
     "flight_no": "EY396",
     "aircraft_type": "A320",
@@ -2310,7 +2455,7 @@
     "notes": "-"
   },
   {
-    "id": "52304",
+    "id": "53598",
     "airline": "Air Arabia Abu Dhabi",
     "flight_no": "3L708",
     "aircraft_type": "A320",
@@ -2324,7 +2469,7 @@
     "notes": "-"
   },
   {
-    "id": "52305",
+    "id": "53599",
     "airline": "Indigo Airlines",
     "flight_no": "6E1183",
     "aircraft_type": "A320",
@@ -2338,7 +2483,7 @@
     "notes": "-"
   },
   {
-    "id": "52306",
+    "id": "53600",
     "airline": "Chongqing Airlines",
     "flight_no": "OQ2394",
     "aircraft_type": "A320",
@@ -2349,10 +2494,10 @@
       4.1917,
       73.529
     ],
-    "notes": "-"
+    "notes": "(ONLY ON 01 & 08 DEC)"
   },
   {
-    "id": "52307",
+    "id": "53601",
     "airline": "Air China",
     "flight_no": "CA425",
     "aircraft_type": "A320",
@@ -2363,10 +2508,10 @@
       30.3089,
       104.4419
     ],
-    "notes": "-"
+    "notes": "(CNL ON 08 DEC)"
   },
   {
-    "id": "52308",
+    "id": "53602",
     "airline": "Srilankan Airlines",
     "flight_no": "UL309",
     "aircraft_type": "A320",
@@ -2380,7 +2525,7 @@
     "notes": "-"
   },
   {
-    "id": "52309",
+    "id": "53603",
     "airline": "Srilankan Airlines",
     "flight_no": "UL184",
     "aircraft_type": "A320",
@@ -2394,7 +2539,7 @@
     "notes": "-"
   },
   {
-    "id": "52310",
+    "id": "53604",
     "airline": "China Eastern",
     "flight_no": "MU713",
     "aircraft_type": "B737",
@@ -2408,7 +2553,7 @@
     "notes": "-"
   },
   {
-    "id": "52311",
+    "id": "53605",
     "airline": "Air Asia Berhad",
     "flight_no": "AK47",
     "aircraft_type": "A320",
@@ -2422,7 +2567,21 @@
     "notes": "-"
   },
   {
-    "id": "52312",
+    "id": "53606",
+    "airline": "Emirates",
+    "flight_no": "EK648",
+    "aircraft_type": "A359",
+    "ut_arrival_time": 1796142300,
+    "airport_name": "Dubai",
+    "country_name": "United Arab Emirates",
+    "airport_latlng": [
+      25.2532,
+      55.3657
+    ],
+    "notes": "-"
+  },
+  {
+    "id": "53607",
     "airline": "THAI AIR ASIA",
     "flight_no": "FD140",
     "aircraft_type": "A321",
@@ -2436,7 +2595,7 @@
     "notes": "-"
   },
   {
-    "id": "52313",
+    "id": "53608",
     "airline": "Viet Jet",
     "flight_no": "VJ1875",
     "aircraft_type": "A320",
@@ -2447,10 +2606,10 @@
       10.8188,
       106.652
     ],
-    "notes": "-"
+    "notes": "(ONLY ON 01 DEC)"
   },
   {
-    "id": "52314",
+    "id": "53609",
     "airline": "Indigo Airlines",
     "flight_no": "6E1173",
     "aircraft_type": "A320",
@@ -2464,7 +2623,7 @@
     "notes": "-"
   },
   {
-    "id": "52315",
+    "id": "53610",
     "airline": "Srilankan Airlines",
     "flight_no": "UL124",
     "aircraft_type": "A320",
@@ -2475,10 +2634,10 @@
       12.9902,
       80.1693
     ],
-    "notes": "-"
+    "notes": "(CNL ON 01 DEC)"
   },
   {
-    "id": "52316",
+    "id": "53611",
     "airline": "Srilankan Airlines",
     "flight_no": "UL186",
     "aircraft_type": "A320",
@@ -2492,10 +2651,10 @@
     "notes": "-"
   },
   {
-    "id": "52317",
+    "id": "53612",
     "airline": "Srilankan Airlines",
     "flight_no": "UL196",
-    "aircraft_type": "A32A",
+    "aircraft_type": "A320",
     "ut_arrival_time": 1796143500,
     "airport_name": "Delhi",
     "country_name": "India",
@@ -2506,10 +2665,10 @@
     "notes": "-"
   },
   {
-    "id": "52318",
+    "id": "53613",
     "airline": "Srilankan Airlines",
     "flight_no": "UL605",
-    "aircraft_type": "A332",
+    "aircraft_type": "A333",
     "ut_arrival_time": 1796144400,
     "airport_name": "Melbourne",
     "country_name": "Australia",
@@ -2520,7 +2679,7 @@
     "notes": "-"
   },
   {
-    "id": "52319",
+    "id": "53614",
     "airline": "Srilankan Airlines",
     "flight_no": "UL104",
     "aircraft_type": "A320",
@@ -2531,10 +2690,10 @@
       4.1917,
       73.529
     ],
-    "notes": "-"
+    "notes": "(A332 ON 08 DEC)"
   },
   {
-    "id": "52320",
+    "id": "53615",
     "airline": "Srilankan Airlines",
     "flight_no": "UL607",
     "aircraft_type": "A333",
@@ -2548,7 +2707,7 @@
     "notes": "-"
   },
   {
-    "id": "52321",
+    "id": "53616",
     "airline": "Srilankan Airlines",
     "flight_no": "UL144",
     "aircraft_type": "A320",
@@ -2562,7 +2721,7 @@
     "notes": "-"
   },
   {
-    "id": "52322",
+    "id": "53617",
     "airline": "Cathay Pacific",
     "flight_no": "CX611",
     "aircraft_type": "A333",
@@ -2576,7 +2735,7 @@
     "notes": "-"
   },
   {
-    "id": "52323",
+    "id": "53618",
     "airline": "Singapore Airlines",
     "flight_no": "SQ468",
     "aircraft_type": "B787",
@@ -2590,7 +2749,7 @@
     "notes": "-"
   },
   {
-    "id": "52324",
+    "id": "53619",
     "airline": "Malaysia Airlines",
     "flight_no": "MH179",
     "aircraft_type": "B737",
@@ -2604,7 +2763,7 @@
     "notes": "-"
   },
   {
-    "id": "52325",
+    "id": "53620",
     "airline": "Thai Airways",
     "flight_no": "TG307",
     "aircraft_type": "A320",
@@ -2618,7 +2777,7 @@
     "notes": "-"
   },
   {
-    "id": "52326",
+    "id": "53621",
     "airline": "Fly Dubai",
     "flight_no": "FZ569",
     "aircraft_type": "B737",
@@ -2632,7 +2791,7 @@
     "notes": "-"
   },
   {
-    "id": "52327",
+    "id": "53622",
     "airline": "Air Arabia",
     "flight_no": "G9587",
     "aircraft_type": "A320",
@@ -2646,7 +2805,7 @@
     "notes": "-"
   },
   {
-    "id": "52328",
+    "id": "53623",
     "airline": "Kuwait Airways",
     "flight_no": "KU363",
     "aircraft_type": "A32N",
@@ -2657,10 +2816,10 @@
       29.2266,
       47.9689
     ],
-    "notes": "(CANCELLED ON 04 NOV)"
+    "notes": "-"
   },
   {
-    "id": "52329",
+    "id": "53624",
     "airline": "Qatar Airways",
     "flight_no": "QR658",
     "aircraft_type": "B788",
@@ -2674,7 +2833,7 @@
     "notes": "-"
   },
   {
-    "id": "52330",
+    "id": "53625",
     "airline": "Indigo Airlines",
     "flight_no": "6E1171",
     "aircraft_type": "A320",
@@ -2688,7 +2847,7 @@
     "notes": "-"
   },
   {
-    "id": "52331",
+    "id": "53626",
     "airline": "Qatar Airways",
     "flight_no": "QR662",
     "aircraft_type": "B788",
@@ -2702,7 +2861,7 @@
     "notes": "-"
   },
   {
-    "id": "52332",
+    "id": "53627",
     "airline": "Etihad Airways",
     "flight_no": "EY394",
     "aircraft_type": "A320",
@@ -2716,7 +2875,7 @@
     "notes": "-"
   },
   {
-    "id": "52333",
+    "id": "53628",
     "airline": "Fits Air",
     "flight_no": "8D932",
     "aircraft_type": "A320",
@@ -2730,7 +2889,7 @@
     "notes": "-"
   },
   {
-    "id": "52334",
+    "id": "53629",
     "airline": "Jazeera Airways",
     "flight_no": "J9551",
     "aircraft_type": "A320",
@@ -2744,7 +2903,7 @@
     "notes": "-"
   },
   {
-    "id": "52335",
+    "id": "53630",
     "airline": "Salam Air",
     "flight_no": "OV437",
     "aircraft_type": "A320",
@@ -2758,7 +2917,7 @@
     "notes": "-"
   },
   {
-    "id": "52336",
+    "id": "53631",
     "airline": "Air India",
     "flight_no": "AI277",
     "aircraft_type": "A321",
@@ -2772,7 +2931,7 @@
     "notes": "-"
   },
   {
-    "id": "52337",
+    "id": "53632",
     "airline": "Air Arabia",
     "flight_no": "G9502",
     "aircraft_type": "A320",
@@ -2786,10 +2945,10 @@
     "notes": "-"
   },
   {
-    "id": "52338",
+    "id": "53633",
     "airline": "Srilankan Airlines",
     "flight_no": "UL226",
-    "aircraft_type": "A332",
+    "aircraft_type": "A333",
     "ut_arrival_time": 1796167800,
     "airport_name": "Dubai",
     "country_name": "United Arab Emirates",
@@ -2800,7 +2959,7 @@
     "notes": "-"
   },
   {
-    "id": "52339",
+    "id": "53634",
     "airline": "Srilankan Airlines",
     "flight_no": "UL174",
     "aircraft_type": "A320",
@@ -2814,7 +2973,7 @@
     "notes": "-"
   },
   {
-    "id": "52340",
+    "id": "53635",
     "airline": "Srilankan Airlines",
     "flight_no": "UL881",
     "aircraft_type": "A32A",
@@ -2825,10 +2984,10 @@
       23.3924,
       113.2988
     ],
-    "notes": "-"
+    "notes": "(CNL ON 02 DEC)"
   },
   {
-    "id": "52341",
+    "id": "53636",
     "airline": "Srilankan Airlines",
     "flight_no": "UL142",
     "aircraft_type": "A332",
@@ -2839,10 +2998,10 @@
       19.0896,
       72.8656
     ],
-    "notes": "-"
+    "notes": "(A320 ON 02 DEC)"
   },
   {
-    "id": "52342",
+    "id": "53637",
     "airline": "Fits Air",
     "flight_no": "8D962",
     "aircraft_type": "A320",
@@ -2856,10 +3015,10 @@
     "notes": "-"
   },
   {
-    "id": "52343",
+    "id": "53638",
     "airline": "Srilankan Airlines",
     "flight_no": "UL218",
-    "aircraft_type": "A32B",
+    "aircraft_type": "A32A",
     "ut_arrival_time": 1796170800,
     "airport_name": "Doha",
     "country_name": "Qatar",
@@ -2870,7 +3029,7 @@
     "notes": "-"
   },
   {
-    "id": "52344",
+    "id": "53639",
     "airline": "Turkish Airlines",
     "flight_no": "TK730",
     "aircraft_type": "A333",
@@ -2884,7 +3043,7 @@
     "notes": "-"
   },
   {
-    "id": "52345",
+    "id": "53640",
     "airline": "Srilankan Airlines",
     "flight_no": "UL254",
     "aircraft_type": "A32B",
@@ -2895,13 +3054,27 @@
       26.4715,
       49.7979
     ],
-    "notes": "(FM 04 NOV)"
+    "notes": "(ONLY ON 09 & 16 DEC)"
   },
   {
-    "id": "52346",
+    "id": "53641",
+    "airline": "Srilankan Airlines",
+    "flight_no": "UL230",
+    "aircraft_type": "A32B",
+    "ut_arrival_time": 1796172300,
+    "airport_name": "Kuwait",
+    "country_name": "Kuwait",
+    "airport_latlng": [
+      29.2266,
+      47.9689
+    ],
+    "notes": "-"
+  },
+  {
+    "id": "53642",
     "airline": "Srilankan Airlines",
     "flight_no": "UL266",
-    "aircraft_type": "A333",
+    "aircraft_type": "A332",
     "ut_arrival_time": 1796172900,
     "airport_name": "Riyadh",
     "country_name": "Saudi Arabia",
@@ -2909,10 +3082,10 @@
       24.9577,
       46.6989
     ],
-    "notes": "(FM 04 NOV)"
+    "notes": "(CNL ON 02 DEC)"
   },
   {
-    "id": "52347",
+    "id": "53643",
     "airline": "Turkish Airlines",
     "flight_no": "TK1130",
     "aircraft_type": "A320",
@@ -2926,7 +3099,7 @@
     "notes": "-"
   },
   {
-    "id": "52348",
+    "id": "53644",
     "airline": "Etihad Airways",
     "flight_no": "EY392",
     "aircraft_type": "A320",
@@ -2940,7 +3113,7 @@
     "notes": "-"
   },
   {
-    "id": "52349",
+    "id": "53645",
     "airline": "Indigo Airlines",
     "flight_no": "6E1185",
     "aircraft_type": "A320",
@@ -2954,7 +3127,7 @@
     "notes": "-"
   },
   {
-    "id": "52350",
+    "id": "53646",
     "airline": "Fly Dubai",
     "flight_no": "FZ579",
     "aircraft_type": "B737",
@@ -2968,7 +3141,7 @@
     "notes": "-"
   },
   {
-    "id": "52351",
+    "id": "53647",
     "airline": "Emirates",
     "flight_no": "EK650",
     "aircraft_type": "B77W",
@@ -2982,7 +3155,7 @@
     "notes": "-"
   },
   {
-    "id": "52352",
+    "id": "53648",
     "airline": "Air India",
     "flight_no": "AI2276",
     "aircraft_type": "A321",
@@ -2996,7 +3169,7 @@
     "notes": "-"
   },
   {
-    "id": "52353",
+    "id": "53649",
     "airline": "Qatar Airways",
     "flight_no": "QR664",
     "aircraft_type": "B789",
@@ -3010,10 +3183,10 @@
     "notes": "-"
   },
   {
-    "id": "52354",
+    "id": "53650",
     "airline": "Srilankan Airlines",
     "flight_no": "UL192",
-    "aircraft_type": "A32A",
+    "aircraft_type": "A320",
     "ut_arrival_time": 1796181600,
     "airport_name": "Delhi",
     "country_name": "India",
@@ -3024,7 +3197,7 @@
     "notes": "-"
   },
   {
-    "id": "52355",
+    "id": "53651",
     "airline": "Air Asia Berhad",
     "flight_no": "AK45",
     "aircraft_type": "A320",
@@ -3035,10 +3208,10 @@
       2.7456,
       101.7098
     ],
-    "notes": "(FM 04 NOV)"
+    "notes": "(CNL ON 23 & 30 DEC)"
   },
   {
-    "id": "52356",
+    "id": "53652",
     "airline": "Gulf Air",
     "flight_no": "GF144",
     "aircraft_type": "A32N",
@@ -3052,21 +3225,21 @@
     "notes": "-"
   },
   {
-    "id": "52357",
-    "airline": "Srilankan Airlines",
-    "flight_no": "UL319",
-    "aircraft_type": "A320",
-    "ut_arrival_time": 1796185200,
-    "airport_name": "Kuala Lumpur",
-    "country_name": "Malaysia",
+    "id": "53653",
+    "airline": "Qatar Airways",
+    "flight_no": "QR660",
+    "aircraft_type": "B789",
+    "ut_arrival_time": 1796184900,
+    "airport_name": "Doha",
+    "country_name": "Qatar",
     "airport_latlng": [
-      2.7456,
-      101.7098
+      25.2731,
+      51.608
     ],
-    "notes": "(ONLY ON 04 & 11 NOV)"
+    "notes": "(CNL ON 02 DEC)"
   },
   {
-    "id": "52358",
+    "id": "53654",
     "airline": "Malaysia Airlines",
     "flight_no": "MH497",
     "aircraft_type": "B737",
@@ -3080,7 +3253,7 @@
     "notes": "-"
   },
   {
-    "id": "52359",
+    "id": "53655",
     "airline": "Srilankan Airlines",
     "flight_no": "UL403",
     "aircraft_type": "A320",
@@ -3094,7 +3267,7 @@
     "notes": "-"
   },
   {
-    "id": "52360",
+    "id": "53656",
     "airline": "Fly Dubai",
     "flight_no": "FZ1025",
     "aircraft_type": "B737",
@@ -3108,7 +3281,7 @@
     "notes": "-"
   },
   {
-    "id": "52361",
+    "id": "53657",
     "airline": "Aeroflot",
     "flight_no": "SU288",
     "aircraft_type": "B77W",
@@ -3122,7 +3295,7 @@
     "notes": "-"
   },
   {
-    "id": "52362",
+    "id": "53658",
     "airline": "Air India",
     "flight_no": "AI283",
     "aircraft_type": "A321",
@@ -3136,7 +3309,7 @@
     "notes": "-"
   },
   {
-    "id": "52363",
+    "id": "53659",
     "airline": "Srilankan Airlines",
     "flight_no": "UL307",
     "aircraft_type": "A320",
@@ -3147,10 +3320,10 @@
       1.3644,
       103.9915
     ],
-    "notes": "(FM 04 NOV)"
+    "notes": "-"
   },
   {
-    "id": "52364",
+    "id": "53660",
     "airline": "Fits Air",
     "flight_no": "8D922",
     "aircraft_type": "A320",
@@ -3164,7 +3337,7 @@
     "notes": "-"
   },
   {
-    "id": "52365",
+    "id": "53661",
     "airline": "Srilankan Airlines",
     "flight_no": "UL122",
     "aircraft_type": "A332",
@@ -3178,7 +3351,7 @@
     "notes": "-"
   },
   {
-    "id": "52366",
+    "id": "53662",
     "airline": "Srilankan Airlines",
     "flight_no": "UL132",
     "aircraft_type": "A320",
@@ -3192,7 +3365,7 @@
     "notes": "-"
   },
   {
-    "id": "52367",
+    "id": "53663",
     "airline": "Srilankan Airlines",
     "flight_no": "UL102",
     "aircraft_type": "A333",
@@ -3206,7 +3379,21 @@
     "notes": "-"
   },
   {
-    "id": "52368",
+    "id": "53664",
+    "airline": "Fits Air",
+    "flight_no": "8D942",
+    "aircraft_type": "A320",
+    "ut_arrival_time": 1796191200,
+    "airport_name": "Chennai",
+    "country_name": "India",
+    "airport_latlng": [
+      12.9902,
+      80.1693
+    ],
+    "notes": "(CNL ON 02 & 09 DEC)"
+  },
+  {
+    "id": "53665",
     "airline": "Indigo Airlines",
     "flight_no": "6E1175",
     "aircraft_type": "A320",
@@ -3220,7 +3407,7 @@
     "notes": "-"
   },
   {
-    "id": "52369",
+    "id": "53666",
     "airline": "Srilankan Airlines",
     "flight_no": "UL178",
     "aircraft_type": "A320",
@@ -3231,13 +3418,13 @@
       17.2403,
       78.4294
     ],
-    "notes": "(FM 04 NOV)"
+    "notes": "-"
   },
   {
-    "id": "52370",
+    "id": "53667",
     "airline": "Srilankan Airlines",
     "flight_no": "UL609",
-    "aircraft_type": "A333",
+    "aircraft_type": "A332",
     "ut_arrival_time": 1796193600,
     "airport_name": "Melbourne",
     "country_name": "Australia",
@@ -3245,10 +3432,10 @@
       -37.669,
       144.841
     ],
-    "notes": "(FM 18 NOV)"
+    "notes": "-"
   },
   {
-    "id": "52371",
+    "id": "53668",
     "airline": "Indigo Airlines",
     "flight_no": "6E1167",
     "aircraft_type": "A321",
@@ -3262,7 +3449,7 @@
     "notes": "-"
   },
   {
-    "id": "52372",
+    "id": "53669",
     "airline": "Srilankan Airlines",
     "flight_no": "UL504",
     "aircraft_type": "A333",
@@ -3276,7 +3463,7 @@
     "notes": "-"
   },
   {
-    "id": "52373",
+    "id": "53670",
     "airline": "Srilankan Airlines",
     "flight_no": "UL182",
     "aircraft_type": "A32A",
@@ -3290,7 +3477,7 @@
     "notes": "-"
   },
   {
-    "id": "52374",
+    "id": "53671",
     "airline": "Srilankan Airlines",
     "flight_no": "UL190",
     "aircraft_type": "A332",
@@ -3301,10 +3488,10 @@
       23.8434,
       90.3978
     ],
-    "notes": "-"
+    "notes": "(CNL ON 02 & A320 ON 09 DEC)"
   },
   {
-    "id": "52375",
+    "id": "53672",
     "airline": "Srilankan Airlines",
     "flight_no": "UL315",
     "aircraft_type": "A320",
@@ -3318,7 +3505,7 @@
     "notes": "-"
   },
   {
-    "id": "52376",
+    "id": "53673",
     "airline": "Srilankan Airlines",
     "flight_no": "UL128",
     "aircraft_type": "A320",
@@ -3332,7 +3519,7 @@
     "notes": "-"
   },
   {
-    "id": "52377",
+    "id": "53674",
     "airline": "Srilankan Airlines",
     "flight_no": "UL140",
     "aircraft_type": "A320",
@@ -3343,12 +3530,12 @@
       9.8345,
       78.0934
     ],
-    "notes": "(FM 04 NOV)"
+    "notes": "-"
   },
   {
-    "id": "52378",
+    "id": "53675",
     "airline": "Srilankan Airlines",
-    "flight_no": "UL405",
+    "flight_no": "UL407",
     "aircraft_type": "A32B",
     "ut_arrival_time": 1796212200,
     "airport_name": "Bangkok",
@@ -3360,7 +3547,7 @@
     "notes": "-"
   },
   {
-    "id": "52379",
+    "id": "53676",
     "airline": "Srilankan Airlines",
     "flight_no": "UL168",
     "aircraft_type": "A320",
@@ -3374,10 +3561,10 @@
     "notes": "-"
   },
   {
-    "id": "52380",
+    "id": "53677",
     "airline": "Srilankan Airlines",
     "flight_no": "UL471",
-    "aircraft_type": "A332",
+    "aircraft_type": "A333",
     "ut_arrival_time": 1796212500,
     "airport_name": "Incheon",
     "country_name": "South Korea",
@@ -3388,7 +3575,7 @@
     "notes": "-"
   },
   {
-    "id": "52381",
+    "id": "53678",
     "airline": "Srilankan Airlines",
     "flight_no": "UL116",
     "aircraft_type": "A332",
@@ -3402,7 +3589,7 @@
     "notes": "-"
   },
   {
-    "id": "52382",
+    "id": "53679",
     "airline": "Srilankan Airlines",
     "flight_no": "UL365",
     "aircraft_type": "A32B",
@@ -3416,7 +3603,7 @@
     "notes": "-"
   },
   {
-    "id": "52383",
+    "id": "53680",
     "airline": "Air India",
     "flight_no": "AI281",
     "aircraft_type": "A321",
@@ -3430,7 +3617,7 @@
     "notes": "-"
   },
   {
-    "id": "52384",
+    "id": "53681",
     "airline": "Emirates",
     "flight_no": "EK652",
     "aircraft_type": "B77W",
@@ -3444,7 +3631,7 @@
     "notes": "-"
   },
   {
-    "id": "52385",
+    "id": "53682",
     "airline": "Indigo Airlines",
     "flight_no": "6E1169",
     "aircraft_type": "A320",
@@ -3458,7 +3645,7 @@
     "notes": "-"
   },
   {
-    "id": "52386",
+    "id": "53683",
     "airline": "Emirates",
     "flight_no": "EK654",
     "aircraft_type": "A359",
@@ -3472,7 +3659,7 @@
     "notes": "-"
   },
   {
-    "id": "52387",
+    "id": "53684",
     "airline": "China Eastern",
     "flight_no": "MU6017",
     "aircraft_type": "A333",
@@ -3486,7 +3673,7 @@
     "notes": "-"
   },
   {
-    "id": "52388",
+    "id": "53685",
     "airline": "Qatar Airways",
     "flight_no": "QR654",
     "aircraft_type": "B789",
@@ -3500,7 +3687,7 @@
     "notes": "-"
   },
   {
-    "id": "52389",
+    "id": "53686",
     "airline": "Etihad Airways",
     "flight_no": "EY396",
     "aircraft_type": "A320",
@@ -3514,7 +3701,7 @@
     "notes": "-"
   },
   {
-    "id": "52390",
+    "id": "53687",
     "airline": "Air Arabia Abu Dhabi",
     "flight_no": "3L708",
     "aircraft_type": "A320",
@@ -3528,7 +3715,7 @@
     "notes": "-"
   },
   {
-    "id": "52391",
+    "id": "53688",
     "airline": "Batik Air",
     "flight_no": "OD297",
     "aircraft_type": "B738",
@@ -3542,7 +3729,7 @@
     "notes": "-"
   },
   {
-    "id": "52392",
+    "id": "53689",
     "airline": "Indigo Airlines",
     "flight_no": "6E1183",
     "aircraft_type": "A320",
@@ -3556,7 +3743,7 @@
     "notes": "-"
   },
   {
-    "id": "52393",
+    "id": "53690",
     "airline": "Air China",
     "flight_no": "CA425",
     "aircraft_type": "A320",
@@ -3570,10 +3757,10 @@
     "notes": "-"
   },
   {
-    "id": "52394",
+    "id": "53691",
     "airline": "Srilankan Airlines",
     "flight_no": "UL309",
-    "aircraft_type": "A333",
+    "aircraft_type": "A332",
     "ut_arrival_time": 1796226000,
     "airport_name": "Singapore",
     "country_name": "Singapore",
@@ -3584,7 +3771,7 @@
     "notes": "-"
   },
   {
-    "id": "52395",
+    "id": "53692",
     "airline": "Air Asia Berhad",
     "flight_no": "AK47",
     "aircraft_type": "A320",
@@ -3598,7 +3785,21 @@
     "notes": "-"
   },
   {
-    "id": "52396",
+    "id": "53693",
+    "airline": "Emirates",
+    "flight_no": "EK648",
+    "aircraft_type": "A359",
+    "ut_arrival_time": 1796228700,
+    "airport_name": "Dubai",
+    "country_name": "United Arab Emirates",
+    "airport_latlng": [
+      25.2532,
+      55.3657
+    ],
+    "notes": "-"
+  },
+  {
+    "id": "53694",
     "airline": "THAI AIR ASIA",
     "flight_no": "FD140",
     "aircraft_type": "A321",
@@ -3612,7 +3813,7 @@
     "notes": "-"
   },
   {
-    "id": "52397",
+    "id": "53695",
     "airline": "Fly Dubai",
     "flight_no": "FZ549",
     "aircraft_type": "B737",
@@ -3626,7 +3827,7 @@
     "notes": "-"
   },
   {
-    "id": "52398",
+    "id": "53696",
     "airline": "Indigo Airlines",
     "flight_no": "6E1173",
     "aircraft_type": "A320",
@@ -3640,7 +3841,7 @@
     "notes": "-"
   },
   {
-    "id": "52399",
+    "id": "53697",
     "airline": "Srilankan Airlines",
     "flight_no": "UL124",
     "aircraft_type": "A320",
@@ -3654,10 +3855,10 @@
     "notes": "-"
   },
   {
-    "id": "52400",
+    "id": "53698",
     "airline": "Srilankan Airlines",
     "flight_no": "UL196",
-    "aircraft_type": "A32A",
+    "aircraft_type": "A320",
     "ut_arrival_time": 1796229900,
     "airport_name": "Delhi",
     "country_name": "India",
@@ -3668,10 +3869,10 @@
     "notes": "-"
   },
   {
-    "id": "52401",
+    "id": "53699",
     "airline": "Srilankan Airlines",
     "flight_no": "UL605",
-    "aircraft_type": "A333",
+    "aircraft_type": "A332",
     "ut_arrival_time": 1796230800,
     "airport_name": "Melbourne",
     "country_name": "Australia",
@@ -3682,7 +3883,7 @@
     "notes": "-"
   },
   {
-    "id": "52402",
+    "id": "53700",
     "airline": "Srilankan Airlines",
     "flight_no": "UL104",
     "aircraft_type": "A320",
@@ -3696,7 +3897,7 @@
     "notes": "-"
   },
   {
-    "id": "52403",
+    "id": "53701",
     "airline": "Srilankan Airlines",
     "flight_no": "UL144",
     "aircraft_type": "A320",
@@ -3710,7 +3911,7 @@
     "notes": "-"
   },
   {
-    "id": "52404",
+    "id": "53702",
     "airline": "Cathay Pacific",
     "flight_no": "CX611",
     "aircraft_type": "A333",
@@ -3724,7 +3925,7 @@
     "notes": "-"
   },
   {
-    "id": "52405",
+    "id": "53703",
     "airline": "Singapore Airlines",
     "flight_no": "SQ468",
     "aircraft_type": "B787",
@@ -3738,7 +3939,7 @@
     "notes": "-"
   },
   {
-    "id": "52406",
+    "id": "53704",
     "airline": "Malaysia Airlines",
     "flight_no": "MH179",
     "aircraft_type": "B737",
@@ -3752,21 +3953,7 @@
     "notes": "-"
   },
   {
-    "id": "52407",
-    "airline": "Srilankan Airlines",
-    "flight_no": "UL232",
-    "aircraft_type": "A320",
-    "ut_arrival_time": 1796235600,
-    "airport_name": "Dubai",
-    "country_name": "United Arab Emirates",
-    "airport_latlng": [
-      25.2532,
-      55.3657
-    ],
-    "notes": "(FM 04 NOV)"
-  },
-  {
-    "id": "52408",
+    "id": "53705",
     "airline": "Thai Airways",
     "flight_no": "TG307",
     "aircraft_type": "A320",
@@ -3780,7 +3967,7 @@
     "notes": "-"
   },
   {
-    "id": "52409",
+    "id": "53706",
     "airline": "Fits Air",
     "flight_no": "8D822",
     "aircraft_type": "A320",
@@ -3791,10 +3978,10 @@
       25.2532,
       55.3657
     ],
-    "notes": "(ONLY ON 19 & 26 NOV)"
+    "notes": "(CNL ON 03 & 10 DEC)"
   },
   {
-    "id": "52410",
+    "id": "53707",
     "airline": "Vietnam Airlines",
     "flight_no": "VN671",
     "aircraft_type": "A321",
@@ -3808,7 +3995,7 @@
     "notes": "-"
   },
   {
-    "id": "52411",
+    "id": "53708",
     "airline": "Fly Dubai",
     "flight_no": "FZ569",
     "aircraft_type": "B737",
@@ -3822,7 +4009,7 @@
     "notes": "-"
   },
   {
-    "id": "52412",
+    "id": "53709",
     "airline": "Air Arabia",
     "flight_no": "G9587",
     "aircraft_type": "A320",
@@ -3836,7 +4023,7 @@
     "notes": "-"
   },
   {
-    "id": "52413",
+    "id": "53710",
     "airline": "Kuwait Airways",
     "flight_no": "KU363",
     "aircraft_type": "A32N",
@@ -3847,10 +4034,10 @@
       29.2266,
       47.9689
     ],
-    "notes": "(ONLY ON 29 OCT)"
+    "notes": "(ONLY ON 03 DEC)"
   },
   {
-    "id": "52414",
+    "id": "53711",
     "airline": "Qatar Airways",
     "flight_no": "QR658",
     "aircraft_type": "B788",
@@ -3864,7 +4051,7 @@
     "notes": "-"
   },
   {
-    "id": "52415",
+    "id": "53712",
     "airline": "Indigo Airlines",
     "flight_no": "6E1171",
     "aircraft_type": "A320",
@@ -3878,7 +4065,7 @@
     "notes": "-"
   },
   {
-    "id": "52416",
+    "id": "53713",
     "airline": "Qatar Airways",
     "flight_no": "QR662",
     "aircraft_type": "B788",
@@ -3892,7 +4079,7 @@
     "notes": "-"
   },
   {
-    "id": "52417",
+    "id": "53714",
     "airline": "Etihad Airways",
     "flight_no": "EY394",
     "aircraft_type": "A320",
@@ -3906,7 +4093,7 @@
     "notes": "-"
   },
   {
-    "id": "52418",
+    "id": "53715",
     "airline": "Fits Air",
     "flight_no": "8D932",
     "aircraft_type": "A320",
@@ -3920,7 +4107,7 @@
     "notes": "-"
   },
   {
-    "id": "52419",
+    "id": "53716",
     "airline": "Jazeera Airways",
     "flight_no": "J9551",
     "aircraft_type": "A320",
@@ -3934,7 +4121,7 @@
     "notes": "-"
   },
   {
-    "id": "52420",
+    "id": "53717",
     "airline": "Salam Air",
     "flight_no": "OV439",
     "aircraft_type": "A320",
@@ -3945,10 +4132,10 @@
       23.5933,
       58.2844
     ],
-    "notes": "(ETA 0525 ON 26 NOV)"
+    "notes": "-"
   },
   {
-    "id": "52421",
+    "id": "53718",
     "airline": "Air India",
     "flight_no": "AI277",
     "aircraft_type": "A321",
@@ -3962,7 +4149,7 @@
     "notes": "-"
   },
   {
-    "id": "52422",
+    "id": "53719",
     "airline": "Air Arabia",
     "flight_no": "G9502",
     "aircraft_type": "A320",
@@ -3976,10 +4163,10 @@
     "notes": "-"
   },
   {
-    "id": "52423",
+    "id": "53720",
     "airline": "Srilankan Airlines",
     "flight_no": "UL226",
-    "aircraft_type": "A332",
+    "aircraft_type": "A333",
     "ut_arrival_time": 1796254200,
     "airport_name": "Dubai",
     "country_name": "United Arab Emirates",
@@ -3990,7 +4177,7 @@
     "notes": "-"
   },
   {
-    "id": "52424",
+    "id": "53721",
     "airline": "Srilankan Airlines",
     "flight_no": "UL174",
     "aircraft_type": "A320",
@@ -4004,7 +4191,7 @@
     "notes": "-"
   },
   {
-    "id": "52425",
+    "id": "53722",
     "airline": "Srilankan Airlines",
     "flight_no": "UL564",
     "aircraft_type": "A333",
@@ -4015,10 +4202,10 @@
       49.0097,
       2.5479
     ],
-    "notes": "(ONLY ON 12 NOV)"
+    "notes": "(CNL ON 03 DEC)"
   },
   {
-    "id": "52426",
+    "id": "53723",
     "airline": "Srilankan Airlines",
     "flight_no": "UL142",
     "aircraft_type": "A320",
@@ -4032,10 +4219,10 @@
     "notes": "-"
   },
   {
-    "id": "52427",
+    "id": "53724",
     "airline": "Srilankan Airlines",
     "flight_no": "UL558",
-    "aircraft_type": "A333",
+    "aircraft_type": "A332",
     "ut_arrival_time": 1796256600,
     "airport_name": "Frankfurt Airport",
     "country_name": "Germany",
@@ -4043,24 +4230,24 @@
       50.0379,
       8.5622
     ],
-    "notes": "(ONLY ON 12 NOV)"
+    "notes": "(CNL ON 03 DEC)"
   },
   {
-    "id": "52428",
+    "id": "53725",
     "airline": "Srilankan Airlines",
     "flight_no": "UL501",
     "aircraft_type": "A333",
     "ut_arrival_time": 1796256900,
-    "airport_name": "Frankfurt",
+    "airport_name": "Frankfurt Airport",
     "country_name": "Germany",
     "airport_latlng": [
       50.0379,
       8.5622
     ],
-    "notes": "(CANCELLED ON 29 OCT & 12 NOV)"
+    "notes": "(ONLY ON 03 DEC)"
   },
   {
-    "id": "52429",
+    "id": "53726",
     "airline": "Srilankan Airlines",
     "flight_no": "UL218",
     "aircraft_type": "A32A",
@@ -4074,7 +4261,7 @@
     "notes": "-"
   },
   {
-    "id": "52430",
+    "id": "53727",
     "airline": "Turkish Airlines",
     "flight_no": "TK730",
     "aircraft_type": "A333",
@@ -4088,7 +4275,7 @@
     "notes": "-"
   },
   {
-    "id": "52431",
+    "id": "53728",
     "airline": "Srilankan Airlines",
     "flight_no": "UL254",
     "aircraft_type": "A32A",
@@ -4099,10 +4286,10 @@
       26.4715,
       49.7979
     ],
-    "notes": "(FM 05 NOV)"
+    "notes": "(CNL ON 03 DEC)"
   },
   {
-    "id": "52432",
+    "id": "53729",
     "airline": "Srilankan Airlines",
     "flight_no": "UL230",
     "aircraft_type": "A32B",
@@ -4116,10 +4303,10 @@
     "notes": "-"
   },
   {
-    "id": "52433",
+    "id": "53730",
     "airline": "Srilankan Airlines",
     "flight_no": "UL266",
-    "aircraft_type": "A332",
+    "aircraft_type": "A333",
     "ut_arrival_time": 1796259300,
     "airport_name": "Riyadh",
     "country_name": "Saudi Arabia",
@@ -4127,10 +4314,24 @@
       24.9577,
       46.6989
     ],
-    "notes": "(FM 05 NOV)"
+    "notes": "(CNL ON 03 DEC)"
   },
   {
-    "id": "52434",
+    "id": "53731",
+    "airline": "Kuwait Airways",
+    "flight_no": "KU361",
+    "aircraft_type": "A32N",
+    "ut_arrival_time": 1796262600,
+    "airport_name": "Kuwait",
+    "country_name": "Kuwait",
+    "airport_latlng": [
+      29.2266,
+      47.9689
+    ],
+    "notes": "(CNL ON 03 DEC)"
+  },
+  {
+    "id": "53732",
     "airline": "Turkish Airlines",
     "flight_no": "TK1130",
     "aircraft_type": "A320",
@@ -4144,7 +4345,7 @@
     "notes": "-"
   },
   {
-    "id": "52435",
+    "id": "53733",
     "airline": "Edelweiss Air",
     "flight_no": "WK64",
     "aircraft_type": "A343",
@@ -4158,7 +4359,7 @@
     "notes": "-"
   },
   {
-    "id": "52436",
+    "id": "53734",
     "airline": "Etihad Airways",
     "flight_no": "EY392",
     "aircraft_type": "A320",
@@ -4172,7 +4373,7 @@
     "notes": "-"
   },
   {
-    "id": "52437",
+    "id": "53735",
     "airline": "Indigo Airlines",
     "flight_no": "6E1185",
     "aircraft_type": "A320",
@@ -4186,7 +4387,7 @@
     "notes": "-"
   },
   {
-    "id": "52438",
+    "id": "53736",
     "airline": "Fly Dubai",
     "flight_no": "FZ579",
     "aircraft_type": "B737",
@@ -4200,7 +4401,7 @@
     "notes": "-"
   },
   {
-    "id": "52439",
+    "id": "53737",
     "airline": "Emirates",
     "flight_no": "EK650",
     "aircraft_type": "B77W",
@@ -4214,21 +4415,7 @@
     "notes": "-"
   },
   {
-    "id": "52440",
-    "airline": "Kuwait Airways",
-    "flight_no": "KU361",
-    "aircraft_type": "A32N",
-    "ut_arrival_time": 1796266200,
-    "airport_name": "Kuwait",
-    "country_name": "Kuwait",
-    "airport_latlng": [
-      29.2266,
-      47.9689
-    ],
-    "notes": "(ONLY ON NOV 05)"
-  },
-  {
-    "id": "52441",
+    "id": "53738",
     "airline": "British Airways",
     "flight_no": "BA2045",
     "aircraft_type": "B772",
@@ -4242,7 +4429,7 @@
     "notes": "-"
   },
   {
-    "id": "52442",
+    "id": "53739",
     "airline": "Qatar Airways",
     "flight_no": "QR664",
     "aircraft_type": "B789",
@@ -4256,7 +4443,7 @@
     "notes": "-"
   },
   {
-    "id": "52443",
+    "id": "53740",
     "airline": "Srilankan Airlines",
     "flight_no": "UL192",
     "aircraft_type": "A320",
@@ -4270,7 +4457,7 @@
     "notes": "-"
   },
   {
-    "id": "52444",
+    "id": "53741",
     "airline": "Air Asia Berhad",
     "flight_no": "AK45",
     "aircraft_type": "A320",
@@ -4281,10 +4468,10 @@
       2.7456,
       101.7098
     ],
-    "notes": "(FM 05 NOV)"
+    "notes": "(CNL ON 03 & 10 DEC)"
   },
   {
-    "id": "52445",
+    "id": "53742",
     "airline": "Gulf Air",
     "flight_no": "GF144",
     "aircraft_type": "A32N",
@@ -4298,7 +4485,21 @@
     "notes": "-"
   },
   {
-    "id": "52446",
+    "id": "53743",
+    "airline": "Qatar Airways",
+    "flight_no": "QR660",
+    "aircraft_type": "B789",
+    "ut_arrival_time": 1796271300,
+    "airport_name": "Doha",
+    "country_name": "Qatar",
+    "airport_latlng": [
+      25.2731,
+      51.608
+    ],
+    "notes": "(CNL ON 03 DEC)"
+  },
+  {
+    "id": "53744",
     "airline": "Srilankan Airlines",
     "flight_no": "UL319",
     "aircraft_type": "A320",
@@ -4309,13 +4510,13 @@
       2.7456,
       101.7098
     ],
-    "notes": "(CANCELLED ON 19 & 26 NOV)"
+    "notes": "(ONLY ON 10 DEC)"
   },
   {
-    "id": "52447",
+    "id": "53745",
     "airline": "Srilankan Airlines",
     "flight_no": "UL403",
-    "aircraft_type": "A32A",
+    "aircraft_type": "A320",
     "ut_arrival_time": 1796272800,
     "airport_name": "Bangkok",
     "country_name": "Thailand",
@@ -4326,7 +4527,7 @@
     "notes": "-"
   },
   {
-    "id": "52448",
+    "id": "53746",
     "airline": "Fly Dubai",
     "flight_no": "FZ1025",
     "aircraft_type": "B737",
@@ -4340,7 +4541,21 @@
     "notes": "-"
   },
   {
-    "id": "52449",
+    "id": "53747",
+    "airline": "Viet Jet",
+    "flight_no": "VJ1815",
+    "aircraft_type": "A320",
+    "ut_arrival_time": 1796275200,
+    "airport_name": "Ho Chi Minh Intl",
+    "country_name": "Vietnam",
+    "airport_latlng": [
+      10.8188,
+      106.652
+    ],
+    "notes": "(CNL ON 03 DEC)"
+  },
+  {
+    "id": "53748",
     "airline": "Air India",
     "flight_no": "AI283",
     "aircraft_type": "A321",
@@ -4354,21 +4569,7 @@
     "notes": "-"
   },
   {
-    "id": "52450",
-    "airline": "Srilankan Airlines",
-    "flight_no": "UL154",
-    "aircraft_type": "A332",
-    "ut_arrival_time": 1796275500,
-    "airport_name": "Lahore",
-    "country_name": "Pakistan",
-    "airport_latlng": [
-      31.5216,
-      74.4036
-    ],
-    "notes": "(A333 FM 05 NOV)"
-  },
-  {
-    "id": "52451",
+    "id": "53749",
     "airline": "Srilankan Airlines",
     "flight_no": "UL307",
     "aircraft_type": "A320",
@@ -4382,7 +4583,7 @@
     "notes": "-"
   },
   {
-    "id": "52452",
+    "id": "53750",
     "airline": "Fits Air",
     "flight_no": "8D922",
     "aircraft_type": "A320",
@@ -4396,10 +4597,10 @@
     "notes": "-"
   },
   {
-    "id": "52453",
+    "id": "53751",
     "airline": "Srilankan Airlines",
     "flight_no": "UL122",
-    "aircraft_type": "A332",
+    "aircraft_type": "A333",
     "ut_arrival_time": 1796276400,
     "airport_name": "Chennai",
     "country_name": "India",
@@ -4410,10 +4611,10 @@
     "notes": "-"
   },
   {
-    "id": "52454",
+    "id": "53752",
     "airline": "Srilankan Airlines",
     "flight_no": "UL132",
-    "aircraft_type": "A320",
+    "aircraft_type": "A32B",
     "ut_arrival_time": 1796276700,
     "airport_name": "Tiruchchirapalli",
     "country_name": "India",
@@ -4424,7 +4625,7 @@
     "notes": "-"
   },
   {
-    "id": "52455",
+    "id": "53753",
     "airline": "Srilankan Airlines",
     "flight_no": "UL162",
     "aircraft_type": "A320",
@@ -4435,10 +4636,10 @@
       8.4821,
       76.92
     ],
-    "notes": "(FM 05 NOV)"
+    "notes": "-"
   },
   {
-    "id": "52456",
+    "id": "53754",
     "airline": "Srilankan Airlines",
     "flight_no": "UL102",
     "aircraft_type": "A333",
@@ -4452,10 +4653,10 @@
     "notes": "-"
   },
   {
-    "id": "52457",
+    "id": "53755",
     "airline": "Srilankan Airlines",
     "flight_no": "UL1174",
-    "aircraft_type": "A32B",
+    "aircraft_type": "A320",
     "ut_arrival_time": 1796277300,
     "airport_name": "Bangalore",
     "country_name": "India",
@@ -4466,7 +4667,21 @@
     "notes": "-"
   },
   {
-    "id": "52458",
+    "id": "53756",
+    "airline": "Fits Air",
+    "flight_no": "8D942",
+    "aircraft_type": "A320",
+    "ut_arrival_time": 1796277600,
+    "airport_name": "Chennai",
+    "country_name": "India",
+    "airport_latlng": [
+      12.9902,
+      80.1693
+    ],
+    "notes": "(CNL ON 03 & 10 DEC)"
+  },
+  {
+    "id": "53757",
     "airline": "Indigo Airlines",
     "flight_no": "6E1175",
     "aircraft_type": "A320",
@@ -4480,7 +4695,7 @@
     "notes": "-"
   },
   {
-    "id": "52459",
+    "id": "53758",
     "airline": "Indigo Airlines",
     "flight_no": "6E1167",
     "aircraft_type": "A321",
@@ -4494,7 +4709,7 @@
     "notes": "-"
   },
   {
-    "id": "52460",
+    "id": "53759",
     "airline": "Srilankan Airlines",
     "flight_no": "UL504",
     "aircraft_type": "A333",
@@ -4508,7 +4723,7 @@
     "notes": "-"
   },
   {
-    "id": "52461",
+    "id": "53760",
     "airline": "Indigo Airlines",
     "flight_no": "6E1181",
     "aircraft_type": "A320",
@@ -4522,7 +4737,7 @@
     "notes": "-"
   },
   {
-    "id": "52462",
+    "id": "53761",
     "airline": "Air Arabia",
     "flight_no": "G9508",
     "aircraft_type": "A320",
@@ -4536,7 +4751,7 @@
     "notes": "-"
   },
   {
-    "id": "52463",
+    "id": "53762",
     "airline": "Etihad Airways",
     "flight_no": "EY390",
     "aircraft_type": "A320",
@@ -4550,11 +4765,11 @@
     "notes": "-"
   },
   {
-    "id": "52464",
+    "id": "53763",
     "airline": "Air India",
     "flight_no": "AI2276",
     "aircraft_type": "A321",
-    "ut_arrival_time": 1796290200,
+    "ut_arrival_time": 1796291100,
     "airport_name": "Mumbai",
     "country_name": "India",
     "airport_latlng": [
@@ -4564,7 +4779,7 @@
     "notes": "-"
   },
   {
-    "id": "52465",
+    "id": "53764",
     "airline": "Chongqing Airlines",
     "flight_no": "OQ2393",
     "aircraft_type": "A320",
@@ -4575,10 +4790,10 @@
       29.7193,
       106.6419
     ],
-    "notes": "-"
+    "notes": "(ONLY ON 03 & 17 DEC)"
   },
   {
-    "id": "52466",
+    "id": "53765",
     "airline": "Emirates",
     "flight_no": "EK654",
     "aircraft_type": "A359",
@@ -4592,7 +4807,7 @@
     "notes": "-"
   },
   {
-    "id": "52467",
+    "id": "53766",
     "airline": "Srilankan Airlines",
     "flight_no": "UL190",
     "aircraft_type": "A332",
@@ -4603,10 +4818,10 @@
       23.8434,
       90.3978
     ],
-    "notes": "-"
+    "notes": "(A32A ON 10 DEC)"
   },
   {
-    "id": "52468",
+    "id": "53767",
     "airline": "Srilankan Airlines",
     "flight_no": "UL315",
     "aircraft_type": "A320",
@@ -4617,13 +4832,13 @@
       2.7456,
       101.7098
     ],
-    "notes": "(FM 05 NOV)"
+    "notes": "-"
   },
   {
-    "id": "52469",
+    "id": "53768",
     "airline": "Srilankan Airlines",
-    "flight_no": "UL405",
-    "aircraft_type": "A332",
+    "flight_no": "UL407",
+    "aircraft_type": "A333",
     "ut_arrival_time": 1796293500,
     "airport_name": "Bangkok",
     "country_name": "Thailand",
@@ -4631,10 +4846,10 @@
       13.69,
       100.7501
     ],
-    "notes": "(A320 ON 29 OCT)"
+    "notes": "-"
   },
   {
-    "id": "52470",
+    "id": "53769",
     "airline": "Air India",
     "flight_no": "AI281",
     "aircraft_type": "A321",
@@ -4648,7 +4863,21 @@
     "notes": "-"
   },
   {
-    "id": "52471",
+    "id": "53770",
+    "airline": "Viet Jet",
+    "flight_no": "VJ1816",
+    "aircraft_type": "A320",
+    "ut_arrival_time": 1796294100,
+    "airport_name": "Male",
+    "country_name": "Maldives",
+    "airport_latlng": [
+      4.1917,
+      73.529
+    ],
+    "notes": "(CNL ON 03 DEC)"
+  },
+  {
+    "id": "53771",
     "airline": "Srilankan Airlines",
     "flight_no": "UL182",
     "aircraft_type": "A32A",
@@ -4662,7 +4891,7 @@
     "notes": "-"
   },
   {
-    "id": "52472",
+    "id": "53772",
     "airline": "Indigo Airlines",
     "flight_no": "6E1179",
     "aircraft_type": "A320",
@@ -4676,7 +4905,7 @@
     "notes": "-"
   },
   {
-    "id": "52473",
+    "id": "53773",
     "airline": "Fly Dubai",
     "flight_no": "FZ549",
     "aircraft_type": "B737",
@@ -4690,7 +4919,21 @@
     "notes": "-"
   },
   {
-    "id": "52474",
+    "id": "53774",
+    "airline": "Air Astana",
+    "flight_no": "KC167",
+    "aircraft_type": "A321",
+    "ut_arrival_time": 1796295000,
+    "airport_name": "Almaty International Airport",
+    "country_name": "Kazakhstan",
+    "airport_latlng": [
+      43.3521,
+      77.0405
+    ],
+    "notes": "(ONLY ON 24 & 31 DEC)"
+  },
+  {
+    "id": "53775",
     "airline": "Qatar Airways",
     "flight_no": "QR654",
     "aircraft_type": "B789",
@@ -4704,7 +4947,7 @@
     "notes": "-"
   },
   {
-    "id": "52475",
+    "id": "53776",
     "airline": "Srilankan Airlines",
     "flight_no": "UL140",
     "aircraft_type": "A320",
@@ -4715,13 +4958,41 @@
       9.8345,
       78.0934
     ],
+    "notes": "(CNL ON 03 DEC)"
+  },
+  {
+    "id": "53777",
+    "airline": "Srilankan Airlines",
+    "flight_no": "UL120",
+    "aircraft_type": "A320",
+    "ut_arrival_time": 1796297400,
+    "airport_name": "Gan Intl",
+    "country_name": "Maldives",
+    "airport_latlng": [
+      -0.6942,
+      73.1556
+    ],
+    "notes": "(ONLY ON 17 & 24 DEC )"
+  },
+  {
+    "id": "53778",
+    "airline": "Srilankan Airlines",
+    "flight_no": "UL154",
+    "aircraft_type": "A332",
+    "ut_arrival_time": 1796297400,
+    "airport_name": "Lahore",
+    "country_name": "Pakistan",
+    "airport_latlng": [
+      31.5216,
+      74.4036
+    ],
     "notes": "-"
   },
   {
-    "id": "52476",
+    "id": "53779",
     "airline": "Srilankan Airlines",
     "flight_no": "UL134",
-    "aircraft_type": "A32B",
+    "aircraft_type": "A320",
     "ut_arrival_time": 1796298000,
     "airport_name": "Tiruchchirapalli",
     "country_name": "India",
@@ -4729,10 +5000,10 @@
       10.7654,
       78.7097
     ],
-    "notes": "(FM 05 NOV)"
+    "notes": "(CNL ON 17 DEC)"
   },
   {
-    "id": "52477",
+    "id": "53780",
     "airline": "Srilankan Airlines",
     "flight_no": "UL128",
     "aircraft_type": "A320",
@@ -4743,10 +5014,10 @@
       12.9902,
       80.1693
     ],
-    "notes": "-"
+    "notes": "(CNL ON 17 DEC)"
   },
   {
-    "id": "52478",
+    "id": "53781",
     "airline": "Srilankan Airlines",
     "flight_no": "UL168",
     "aircraft_type": "A320",
@@ -4760,10 +5031,10 @@
     "notes": "-"
   },
   {
-    "id": "52479",
+    "id": "53782",
     "airline": "Srilankan Airlines",
     "flight_no": "UL116",
-    "aircraft_type": "A333",
+    "aircraft_type": "A332",
     "ut_arrival_time": 1796299200,
     "airport_name": "Male",
     "country_name": "Maldives",
@@ -4771,10 +5042,10 @@
       4.1917,
       73.529
     ],
-    "notes": "-"
+    "notes": "(A32B ON 03 DEC)"
   },
   {
-    "id": "52480",
+    "id": "53783",
     "airline": "Srilankan Airlines",
     "flight_no": "UL365",
     "aircraft_type": "A32B",
@@ -4785,13 +5056,13 @@
       -6.1256,
       106.6559
     ],
-    "notes": "(FM 12 NOV)"
+    "notes": "(CNL ON 31 DEC)"
   },
   {
-    "id": "52481",
+    "id": "53784",
     "airline": "Srilankan Airlines",
     "flight_no": "UL455",
-    "aircraft_type": "A333",
+    "aircraft_type": "A332",
     "ut_arrival_time": 1796299200,
     "airport_name": "Narita",
     "country_name": "Japan",
@@ -4802,8 +5073,8 @@
     "notes": "-"
   },
   {
-    "id": "52482",
-    "airline": "Jetstar Airways",
+    "id": "53785",
+    "airline": "Jet Star Asia",
     "flight_no": "JQ5",
     "aircraft_type": "B788",
     "ut_arrival_time": 1796300400,
@@ -4816,7 +5087,7 @@
     "notes": "-"
   },
   {
-    "id": "52483",
+    "id": "53786",
     "airline": "Emirates",
     "flight_no": "EK652",
     "aircraft_type": "B77W",
@@ -4830,7 +5101,7 @@
     "notes": "-"
   },
   {
-    "id": "52484",
+    "id": "53787",
     "airline": "Indigo Airlines",
     "flight_no": "6E1169",
     "aircraft_type": "A320",
@@ -4844,7 +5115,7 @@
     "notes": "-"
   },
   {
-    "id": "52485",
+    "id": "53788",
     "airline": "China Eastern",
     "flight_no": "MU6017",
     "aircraft_type": "A333",
@@ -4855,10 +5126,10 @@
       31.1443,
       121.8083
     ],
-    "notes": "(CANCELLED  ON 05 NOV)"
+    "notes": "-"
   },
   {
-    "id": "52486",
+    "id": "53789",
     "airline": "Etihad Airways",
     "flight_no": "EY396",
     "aircraft_type": "A320",
@@ -4872,7 +5143,7 @@
     "notes": "-"
   },
   {
-    "id": "52487",
+    "id": "53790",
     "airline": "Air Arabia Abu Dhabi",
     "flight_no": "3L708",
     "aircraft_type": "A320",
@@ -4886,7 +5157,7 @@
     "notes": "-"
   },
   {
-    "id": "52488",
+    "id": "53791",
     "airline": "Indigo Airlines",
     "flight_no": "6E1183",
     "aircraft_type": "A320",
@@ -4900,7 +5171,7 @@
     "notes": "-"
   },
   {
-    "id": "52489",
+    "id": "53792",
     "airline": "Chongqing Airlines",
     "flight_no": "OQ2394",
     "aircraft_type": "A320",
@@ -4911,10 +5182,10 @@
       4.1917,
       73.529
     ],
-    "notes": "-"
+    "notes": "(ONLY ON 03 & 17 DEC)"
   },
   {
-    "id": "52490",
+    "id": "53793",
     "airline": "Air China",
     "flight_no": "CA425",
     "aircraft_type": "A320",
@@ -4925,10 +5196,10 @@
       30.3089,
       104.4419
     ],
-    "notes": "-"
+    "notes": "(CNL ON 03 DEC)"
   },
   {
-    "id": "52491",
+    "id": "53794",
     "airline": "Srilankan Airlines",
     "flight_no": "UL309",
     "aircraft_type": "A333",
@@ -4942,7 +5213,7 @@
     "notes": "-"
   },
   {
-    "id": "52492",
+    "id": "53795",
     "airline": "Srilankan Airlines",
     "flight_no": "UL184",
     "aircraft_type": "A320",
@@ -4956,7 +5227,7 @@
     "notes": "-"
   },
   {
-    "id": "52493",
+    "id": "53796",
     "airline": "China Eastern",
     "flight_no": "MU713",
     "aircraft_type": "B737",
@@ -4970,7 +5241,7 @@
     "notes": "-"
   },
   {
-    "id": "52494",
+    "id": "53797",
     "airline": "Air Asia Berhad",
     "flight_no": "AK47",
     "aircraft_type": "A320",
@@ -4984,7 +5255,21 @@
     "notes": "-"
   },
   {
-    "id": "52495",
+    "id": "53798",
+    "airline": "Emirates",
+    "flight_no": "EK648",
+    "aircraft_type": "A359",
+    "ut_arrival_time": 1796315100,
+    "airport_name": "Dubai",
+    "country_name": "United Arab Emirates",
+    "airport_latlng": [
+      25.2532,
+      55.3657
+    ],
+    "notes": "-"
+  },
+  {
+    "id": "53799",
     "airline": "THAI AIR ASIA",
     "flight_no": "FD140",
     "aircraft_type": "A321",
@@ -4998,7 +5283,7 @@
     "notes": "-"
   },
   {
-    "id": "52496",
+    "id": "53800",
     "airline": "Viet Jet",
     "flight_no": "VJ1875",
     "aircraft_type": "A320",
@@ -5009,10 +5294,10 @@
       10.8188,
       106.652
     ],
-    "notes": "-"
+    "notes": "(ONLY ON 03 DEC)"
   },
   {
-    "id": "52497",
+    "id": "53801",
     "airline": "Indigo Airlines",
     "flight_no": "6E1173",
     "aircraft_type": "A320",
@@ -5026,7 +5311,7 @@
     "notes": "-"
   },
   {
-    "id": "52498",
+    "id": "53802",
     "airline": "Srilankan Airlines",
     "flight_no": "UL124",
     "aircraft_type": "A320",
@@ -5040,7 +5325,7 @@
     "notes": "-"
   },
   {
-    "id": "52499",
+    "id": "53803",
     "airline": "Srilankan Airlines",
     "flight_no": "UL196",
     "aircraft_type": "A320",
@@ -5051,10 +5336,10 @@
       28.5562,
       77.1
     ],
-    "notes": "(FM 05 NOV)"
+    "notes": "-"
   },
   {
-    "id": "52500",
+    "id": "53804",
     "airline": "Srilankan Airlines",
     "flight_no": "UL605",
     "aircraft_type": "A333",
@@ -5068,7 +5353,7 @@
     "notes": "-"
   },
   {
-    "id": "52501",
+    "id": "53805",
     "airline": "Srilankan Airlines",
     "flight_no": "UL176",
     "aircraft_type": "A320",
@@ -5082,7 +5367,7 @@
     "notes": "-"
   },
   {
-    "id": "52502",
+    "id": "53806",
     "airline": "Srilankan Airlines",
     "flight_no": "UL104",
     "aircraft_type": "A332",
@@ -5096,7 +5381,7 @@
     "notes": "-"
   },
   {
-    "id": "52503",
+    "id": "53807",
     "airline": "Srilankan Airlines",
     "flight_no": "UL144",
     "aircraft_type": "A320",
@@ -5110,7 +5395,7 @@
     "notes": "-"
   },
   {
-    "id": "52504",
+    "id": "53808",
     "airline": "Cathay Pacific",
     "flight_no": "CX611",
     "aircraft_type": "A333",
@@ -5124,7 +5409,7 @@
     "notes": "-"
   },
   {
-    "id": "52505",
+    "id": "53809",
     "airline": "Singapore Airlines",
     "flight_no": "SQ468",
     "aircraft_type": "B787",
@@ -5138,7 +5423,7 @@
     "notes": "-"
   },
   {
-    "id": "52506",
+    "id": "53810",
     "airline": "Malaysia Airlines",
     "flight_no": "MH179",
     "aircraft_type": "B737",
@@ -5152,7 +5437,7 @@
     "notes": "-"
   },
   {
-    "id": "52507",
+    "id": "53811",
     "airline": "Thai Airways",
     "flight_no": "TG307",
     "aircraft_type": "A320",
@@ -5166,7 +5451,21 @@
     "notes": "-"
   },
   {
-    "id": "52508",
+    "id": "53812",
+    "airline": "Fits Air",
+    "flight_no": "8D822",
+    "aircraft_type": "A320",
+    "ut_arrival_time": 1796322900,
+    "airport_name": "Dubai",
+    "country_name": "United Arab Emirates",
+    "airport_latlng": [
+      25.2532,
+      55.3657
+    ],
+    "notes": "(CNL ON 04 & 11 DEC)"
+  },
+  {
+    "id": "53813",
     "airline": "Fly Dubai",
     "flight_no": "FZ569",
     "aircraft_type": "B737",
@@ -5180,7 +5479,7 @@
     "notes": "-"
   },
   {
-    "id": "52509",
+    "id": "53814",
     "airline": "Air Arabia",
     "flight_no": "G9587",
     "aircraft_type": "A320",
@@ -5194,7 +5493,7 @@
     "notes": "-"
   },
   {
-    "id": "52510",
+    "id": "53815",
     "airline": "Kuwait Airways",
     "flight_no": "KU363",
     "aircraft_type": "A32N",
@@ -5208,7 +5507,7 @@
     "notes": "-"
   },
   {
-    "id": "52511",
+    "id": "53816",
     "airline": "Qatar Airways",
     "flight_no": "QR658",
     "aircraft_type": "B788",
@@ -5222,7 +5521,7 @@
     "notes": "-"
   },
   {
-    "id": "52512",
+    "id": "53817",
     "airline": "Indigo Airlines",
     "flight_no": "6E1171",
     "aircraft_type": "A320",
@@ -5236,7 +5535,7 @@
     "notes": "-"
   },
   {
-    "id": "52513",
+    "id": "53818",
     "airline": "Qatar Airways",
     "flight_no": "QR662",
     "aircraft_type": "B788",
@@ -5250,7 +5549,7 @@
     "notes": "-"
   },
   {
-    "id": "52514",
+    "id": "53819",
     "airline": "Etihad Airways",
     "flight_no": "EY394",
     "aircraft_type": "A320",
@@ -5264,7 +5563,7 @@
     "notes": "-"
   },
   {
-    "id": "52515",
+    "id": "53820",
     "airline": "Fits Air",
     "flight_no": "8D932",
     "aircraft_type": "A320",
@@ -5278,7 +5577,7 @@
     "notes": "-"
   },
   {
-    "id": "52516",
+    "id": "53821",
     "airline": "Jazeera Airways",
     "flight_no": "J9551",
     "aircraft_type": "A320",
@@ -5292,7 +5591,7 @@
     "notes": "-"
   },
   {
-    "id": "52517",
+    "id": "53822",
     "airline": "Salam Air",
     "flight_no": "OV437",
     "aircraft_type": "A320",
@@ -5306,7 +5605,7 @@
     "notes": "-"
   },
   {
-    "id": "52518",
+    "id": "53823",
     "airline": "Air Seychelles",
     "flight_no": "HM262",
     "aircraft_type": "A320",
@@ -5317,10 +5616,21 @@
       -4.674,
       55.5218
     ],
+    "notes": "(CNL ON 25 DEC)"
+  },
+  {
+    "id": "53824",
+    "airline": "Enter Air",
+    "flight_no": "E47607",
+    "aircraft_type": "B738",
+    "ut_arrival_time": 1796337000,
+    "airport_name": "Heydar Aliyev Intl Airport",
+    "country_name": "Unknown",
+    "airport_latlng": null,
     "notes": "-"
   },
   {
-    "id": "52519",
+    "id": "53825",
     "airline": "Air India",
     "flight_no": "AI277",
     "aircraft_type": "A321",
@@ -5334,7 +5644,7 @@
     "notes": "-"
   },
   {
-    "id": "52520",
+    "id": "53826",
     "airline": "Air Arabia",
     "flight_no": "G9502",
     "aircraft_type": "A320",
@@ -5348,7 +5658,7 @@
     "notes": "-"
   },
   {
-    "id": "52521",
+    "id": "53827",
     "airline": "Srilankan Airlines",
     "flight_no": "UL226",
     "aircraft_type": "A332",
@@ -5362,10 +5672,10 @@
     "notes": "-"
   },
   {
-    "id": "52522",
+    "id": "53828",
     "airline": "Srilankan Airlines",
     "flight_no": "UL881",
-    "aircraft_type": "A32A",
+    "aircraft_type": "A32B",
     "ut_arrival_time": 1796340900,
     "airport_name": "Guangzhou Baiyun",
     "country_name": "China",
@@ -5376,7 +5686,7 @@
     "notes": "-"
   },
   {
-    "id": "52523",
+    "id": "53829",
     "airline": "Srilankan Airlines",
     "flight_no": "UL142",
     "aircraft_type": "A333",
@@ -5390,7 +5700,7 @@
     "notes": "-"
   },
   {
-    "id": "52524",
+    "id": "53830",
     "airline": "Srilankan Airlines",
     "flight_no": "UL218",
     "aircraft_type": "A320",
@@ -5404,7 +5714,7 @@
     "notes": "-"
   },
   {
-    "id": "52525",
+    "id": "53831",
     "airline": "Turkish Airlines",
     "flight_no": "TK730",
     "aircraft_type": "A333",
@@ -5418,10 +5728,10 @@
     "notes": "-"
   },
   {
-    "id": "52526",
+    "id": "53832",
     "airline": "Srilankan Airlines",
     "flight_no": "UL254",
-    "aircraft_type": "A32A",
+    "aircraft_type": "A32B",
     "ut_arrival_time": 1796344500,
     "airport_name": "Dammam",
     "country_name": "Saudi Arabia",
@@ -5429,10 +5739,10 @@
       26.4715,
       49.7979
     ],
-    "notes": "(FM 06 NOV)"
+    "notes": "(CNL ON 04 DEC)"
   },
   {
-    "id": "52527",
+    "id": "53833",
     "airline": "Srilankan Airlines",
     "flight_no": "UL230",
     "aircraft_type": "A32B",
@@ -5446,7 +5756,7 @@
     "notes": "-"
   },
   {
-    "id": "52528",
+    "id": "53834",
     "airline": "Srilankan Airlines",
     "flight_no": "UL266",
     "aircraft_type": "A332",
@@ -5457,10 +5767,21 @@
       24.9577,
       46.6989
     ],
-    "notes": "(FM 06 NOV)"
+    "notes": "(CNL ON 04 DEC)"
   },
   {
-    "id": "52529",
+    "id": "53835",
+    "airline": "Enter Air",
+    "flight_no": "E41913",
+    "aircraft_type": "B738",
+    "ut_arrival_time": 1796350500,
+    "airport_name": "Heydar Aliyev Intl Airport",
+    "country_name": "Unknown",
+    "airport_latlng": null,
+    "notes": "-"
+  },
+  {
+    "id": "53836",
     "airline": "Etihad Airways",
     "flight_no": "EY392",
     "aircraft_type": "A320",
@@ -5474,7 +5795,7 @@
     "notes": "-"
   },
   {
-    "id": "52530",
+    "id": "53837",
     "airline": "Indigo Airlines",
     "flight_no": "6E1185",
     "aircraft_type": "A320",
@@ -5488,7 +5809,7 @@
     "notes": "-"
   },
   {
-    "id": "52531",
+    "id": "53838",
     "airline": "Fly Dubai",
     "flight_no": "FZ579",
     "aircraft_type": "B737",
@@ -5502,7 +5823,7 @@
     "notes": "-"
   },
   {
-    "id": "52532",
+    "id": "53839",
     "airline": "Emirates",
     "flight_no": "EK650",
     "aircraft_type": "B77W",
@@ -5516,7 +5837,7 @@
     "notes": "-"
   },
   {
-    "id": "52533",
+    "id": "53840",
     "airline": "Qatar Airways",
     "flight_no": "QR664",
     "aircraft_type": "B789",
@@ -5530,7 +5851,7 @@
     "notes": "-"
   },
   {
-    "id": "52534",
+    "id": "53841",
     "airline": "Srilankan Airlines",
     "flight_no": "UL192",
     "aircraft_type": "A320",
@@ -5544,21 +5865,7 @@
     "notes": "-"
   },
   {
-    "id": "52535",
-    "airline": "Jazeera Airways",
-    "flight_no": "J9553",
-    "aircraft_type": "A32N",
-    "ut_arrival_time": 1796355300,
-    "airport_name": "Kuwait",
-    "country_name": "Kuwait",
-    "airport_latlng": [
-      29.2266,
-      47.9689
-    ],
-    "notes": "(CANCELLED  ON 30 OCT)"
-  },
-  {
-    "id": "52536",
+    "id": "53842",
     "airline": "Air Asia Berhad",
     "flight_no": "AK45",
     "aircraft_type": "A320",
@@ -5569,10 +5876,10 @@
       2.7456,
       101.7098
     ],
-    "notes": "(FM 06 NOV)"
+    "notes": "(ONLY ON 04 & 11 DEC)"
   },
   {
-    "id": "52537",
+    "id": "53843",
     "airline": "Gulf Air",
     "flight_no": "GF144",
     "aircraft_type": "A32N",
@@ -5586,7 +5893,21 @@
     "notes": "-"
   },
   {
-    "id": "52538",
+    "id": "53844",
+    "airline": "Qatar Airways",
+    "flight_no": "QR660",
+    "aircraft_type": "B789",
+    "ut_arrival_time": 1796357700,
+    "airport_name": "Doha",
+    "country_name": "Qatar",
+    "airport_latlng": [
+      25.2731,
+      51.608
+    ],
+    "notes": "(CNL ON 04 DEC)"
+  },
+  {
+    "id": "53845",
     "airline": "Srilankan Airlines",
     "flight_no": "UL319",
     "aircraft_type": "A320",
@@ -5597,10 +5918,10 @@
       2.7456,
       101.7098
     ],
-    "notes": "(FM 06 NOV)"
+    "notes": "-"
   },
   {
-    "id": "52539",
+    "id": "53846",
     "airline": "Malaysia Airlines",
     "flight_no": "MH497",
     "aircraft_type": "B737",
@@ -5614,7 +5935,7 @@
     "notes": "-"
   },
   {
-    "id": "52540",
+    "id": "53847",
     "airline": "Srilankan Airlines",
     "flight_no": "UL403",
     "aircraft_type": "A320",
@@ -5628,7 +5949,7 @@
     "notes": "-"
   },
   {
-    "id": "52541",
+    "id": "53848",
     "airline": "Fly Dubai",
     "flight_no": "FZ1025",
     "aircraft_type": "B737",
@@ -5642,7 +5963,7 @@
     "notes": "-"
   },
   {
-    "id": "52542",
+    "id": "53849",
     "airline": "Aeroflot",
     "flight_no": "SU288",
     "aircraft_type": "B77W",
@@ -5656,7 +5977,18 @@
     "notes": "-"
   },
   {
-    "id": "52543",
+    "id": "53850",
+    "airline": "Enter Air",
+    "flight_no": "E41561",
+    "aircraft_type": "B738",
+    "ut_arrival_time": 1796360400,
+    "airport_name": "Heydar Aliyev Intl Airport",
+    "country_name": "Unknown",
+    "airport_latlng": null,
+    "notes": "-"
+  },
+  {
+    "id": "53851",
     "airline": "Air India",
     "flight_no": "AI283",
     "aircraft_type": "A321",
@@ -5670,21 +6002,7 @@
     "notes": "-"
   },
   {
-    "id": "52544",
-    "airline": "Srilankan Airlines",
-    "flight_no": "UL307",
-    "aircraft_type": "A320",
-    "ut_arrival_time": 1796362200,
-    "airport_name": "Singapore",
-    "country_name": "Singapore",
-    "airport_latlng": [
-      1.3644,
-      103.9915
-    ],
-    "notes": "(CANCELLED ON 27 NOV)"
-  },
-  {
-    "id": "52545",
+    "id": "53852",
     "airline": "Fits Air",
     "flight_no": "8D922",
     "aircraft_type": "A320",
@@ -5698,7 +6016,7 @@
     "notes": "-"
   },
   {
-    "id": "52546",
+    "id": "53853",
     "airline": "Srilankan Airlines",
     "flight_no": "UL122",
     "aircraft_type": "A333",
@@ -5712,7 +6030,7 @@
     "notes": "-"
   },
   {
-    "id": "52547",
+    "id": "53854",
     "airline": "Srilankan Airlines",
     "flight_no": "UL138",
     "aircraft_type": "A320",
@@ -5726,10 +6044,10 @@
     "notes": "-"
   },
   {
-    "id": "52548",
+    "id": "53855",
     "airline": "Srilankan Airlines",
     "flight_no": "UL162",
-    "aircraft_type": "A32A",
+    "aircraft_type": "A32B",
     "ut_arrival_time": 1796363100,
     "airport_name": "Trivandrum",
     "country_name": "India",
@@ -5740,7 +6058,7 @@
     "notes": "-"
   },
   {
-    "id": "52549",
+    "id": "53856",
     "airline": "Srilankan Airlines",
     "flight_no": "UL102",
     "aircraft_type": "A332",
@@ -5754,10 +6072,10 @@
     "notes": "-"
   },
   {
-    "id": "52550",
+    "id": "53857",
     "airline": "Srilankan Airlines",
     "flight_no": "UL1174",
-    "aircraft_type": "A32A",
+    "aircraft_type": "A32B",
     "ut_arrival_time": 1796363700,
     "airport_name": "Bangalore",
     "country_name": "India",
@@ -5768,7 +6086,7 @@
     "notes": "-"
   },
   {
-    "id": "52551",
+    "id": "53858",
     "airline": "Indigo Airlines",
     "flight_no": "6E1175",
     "aircraft_type": "A320",
@@ -5782,7 +6100,7 @@
     "notes": "-"
   },
   {
-    "id": "52552",
+    "id": "53859",
     "airline": "Srilankan Airlines",
     "flight_no": "UL609",
     "aircraft_type": "A333",
@@ -5793,10 +6111,10 @@
       -37.669,
       144.841
     ],
-    "notes": "(FM 20 NOV)"
+    "notes": "-"
   },
   {
-    "id": "52553",
+    "id": "53860",
     "airline": "Fits Air",
     "flight_no": "8D964",
     "aircraft_type": "A320",
@@ -5810,7 +6128,7 @@
     "notes": "-"
   },
   {
-    "id": "52554",
+    "id": "53861",
     "airline": "Indigo Airlines",
     "flight_no": "6E1167",
     "aircraft_type": "A321",
@@ -5824,7 +6142,7 @@
     "notes": "-"
   },
   {
-    "id": "52555",
+    "id": "53862",
     "airline": "Srilankan Airlines",
     "flight_no": "UL504",
     "aircraft_type": "A333",
@@ -5838,7 +6156,7 @@
     "notes": "-"
   },
   {
-    "id": "52556",
+    "id": "53863",
     "airline": "Indigo Airlines",
     "flight_no": "6E1181",
     "aircraft_type": "A320",
@@ -5852,7 +6170,7 @@
     "notes": "-"
   },
   {
-    "id": "52557",
+    "id": "53864",
     "airline": "Air Arabia",
     "flight_no": "G9508",
     "aircraft_type": "A320",
@@ -5866,7 +6184,7 @@
     "notes": "-"
   },
   {
-    "id": "52558",
+    "id": "53865",
     "airline": "Etihad Airways",
     "flight_no": "EY390",
     "aircraft_type": "A320",
@@ -5880,11 +6198,11 @@
     "notes": "-"
   },
   {
-    "id": "52559",
+    "id": "53866",
     "airline": "Air India",
     "flight_no": "AI2276",
     "aircraft_type": "A321",
-    "ut_arrival_time": 1796376600,
+    "ut_arrival_time": 1796377500,
     "airport_name": "Mumbai",
     "country_name": "India",
     "airport_latlng": [
@@ -5894,7 +6212,7 @@
     "notes": "-"
   },
   {
-    "id": "52560",
+    "id": "53867",
     "airline": "Srilankan Airlines",
     "flight_no": "UL178",
     "aircraft_type": "A320",
@@ -5908,9 +6226,23 @@
     "notes": "-"
   },
   {
-    "id": "52561",
+    "id": "53868",
+    "airline": "Fits Air",
+    "flight_no": "8D944",
+    "aircraft_type": "A320",
+    "ut_arrival_time": 1796378400,
+    "airport_name": "Chennai",
+    "country_name": "India",
+    "airport_latlng": [
+      12.9902,
+      80.1693
+    ],
+    "notes": "(CNL ON 04 & 11 DEC)"
+  },
+  {
+    "id": "53869",
     "airline": "Srilankan Airlines",
-    "flight_no": "UL405",
+    "flight_no": "UL407",
     "aircraft_type": "A320",
     "ut_arrival_time": 1796379600,
     "airport_name": "Bangkok",
@@ -5922,7 +6254,7 @@
     "notes": "-"
   },
   {
-    "id": "52562",
+    "id": "53870",
     "airline": "Emirates",
     "flight_no": "EK654",
     "aircraft_type": "A359",
@@ -5936,7 +6268,7 @@
     "notes": "-"
   },
   {
-    "id": "52563",
+    "id": "53871",
     "airline": "Srilankan Airlines",
     "flight_no": "UL190",
     "aircraft_type": "A332",
@@ -5950,10 +6282,10 @@
     "notes": "-"
   },
   {
-    "id": "52564",
+    "id": "53872",
     "airline": "Srilankan Airlines",
     "flight_no": "UL315",
-    "aircraft_type": "A320",
+    "aircraft_type": "A32A",
     "ut_arrival_time": 1796379900,
     "airport_name": "Kuala Lumpur",
     "country_name": "Malaysia",
@@ -5961,10 +6293,10 @@
       2.7456,
       101.7098
     ],
-    "notes": "(CANCELLED ON 13 NOV)"
+    "notes": "-"
   },
   {
-    "id": "52565",
+    "id": "53873",
     "airline": "Air India",
     "flight_no": "AI281",
     "aircraft_type": "A321",
@@ -5978,7 +6310,7 @@
     "notes": "-"
   },
   {
-    "id": "52566",
+    "id": "53874",
     "airline": "Indigo Airlines",
     "flight_no": "6E1179",
     "aircraft_type": "A320",
@@ -5992,7 +6324,7 @@
     "notes": "-"
   },
   {
-    "id": "52567",
+    "id": "53875",
     "airline": "Fly Dubai",
     "flight_no": "FZ549",
     "aircraft_type": "B737",
@@ -6006,7 +6338,7 @@
     "notes": "-"
   },
   {
-    "id": "52568",
+    "id": "53876",
     "airline": "Qatar Airways",
     "flight_no": "QR654",
     "aircraft_type": "B789",
@@ -6020,10 +6352,10 @@
     "notes": "-"
   },
   {
-    "id": "52569",
+    "id": "53877",
     "airline": "Srilankan Airlines",
     "flight_no": "UL134",
-    "aircraft_type": "A32B",
+    "aircraft_type": "A320",
     "ut_arrival_time": 1796384400,
     "airport_name": "Tiruchchirapalli",
     "country_name": "India",
@@ -6034,10 +6366,10 @@
     "notes": "-"
   },
   {
-    "id": "52570",
+    "id": "53878",
     "airline": "Srilankan Airlines",
     "flight_no": "UL128",
-    "aircraft_type": "A320",
+    "aircraft_type": "A32B",
     "ut_arrival_time": 1796384700,
     "airport_name": "Chennai",
     "country_name": "India",
@@ -6048,10 +6380,10 @@
     "notes": "-"
   },
   {
-    "id": "52571",
+    "id": "53879",
     "airline": "Srilankan Airlines",
     "flight_no": "UL168",
-    "aircraft_type": "A32A",
+    "aircraft_type": "A32B",
     "ut_arrival_time": 1796385300,
     "airport_name": "Cochin",
     "country_name": "India",
@@ -6059,13 +6391,13 @@
       10.152,
       76.3874
     ],
-    "notes": "(CANCELLED ON 06 NOV)"
+    "notes": "-"
   },
   {
-    "id": "52572",
+    "id": "53880",
     "airline": "Srilankan Airlines",
     "flight_no": "UL116",
-    "aircraft_type": "A32A",
+    "aircraft_type": "A320",
     "ut_arrival_time": 1796385600,
     "airport_name": "Male",
     "country_name": "Maldives",
@@ -6073,13 +6405,13 @@
       4.1917,
       73.529
     ],
-    "notes": "-"
+    "notes": "(A333 ON 04 DEC)"
   },
   {
-    "id": "52573",
+    "id": "53881",
     "airline": "Srilankan Airlines",
     "flight_no": "UL365",
-    "aircraft_type": "A32B",
+    "aircraft_type": "A320",
     "ut_arrival_time": 1796385600,
     "airport_name": "Jakarta",
     "country_name": "Indonesia",
@@ -6090,7 +6422,7 @@
     "notes": "-"
   },
   {
-    "id": "52574",
+    "id": "53882",
     "airline": "Emirates",
     "flight_no": "EK652",
     "aircraft_type": "B77W",
@@ -6104,7 +6436,7 @@
     "notes": "-"
   },
   {
-    "id": "52575",
+    "id": "53883",
     "airline": "Indigo Airlines",
     "flight_no": "6E1169",
     "aircraft_type": "A320",
@@ -6118,7 +6450,7 @@
     "notes": "-"
   },
   {
-    "id": "52576",
+    "id": "53884",
     "airline": "China Eastern",
     "flight_no": "MU6017",
     "aircraft_type": "A333",
@@ -6132,7 +6464,7 @@
     "notes": "-"
   },
   {
-    "id": "52577",
+    "id": "53885",
     "airline": "Etihad Airways",
     "flight_no": "EY396",
     "aircraft_type": "A320",
@@ -6146,7 +6478,7 @@
     "notes": "-"
   },
   {
-    "id": "52578",
+    "id": "53886",
     "airline": "Batik Air",
     "flight_no": "OD297",
     "aircraft_type": "B738",
@@ -6157,10 +6489,10 @@
       2.7456,
       101.7098
     ],
-    "notes": "-"
+    "notes": "(CNL ON 04 DEC)"
   },
   {
-    "id": "52579",
+    "id": "53887",
     "airline": "Indigo Airlines",
     "flight_no": "6E1183",
     "aircraft_type": "A320",
@@ -6174,7 +6506,7 @@
     "notes": "-"
   },
   {
-    "id": "52580",
+    "id": "53888",
     "airline": "Air China",
     "flight_no": "CA425",
     "aircraft_type": "A320",
@@ -6188,7 +6520,7 @@
     "notes": "-"
   },
   {
-    "id": "52581",
+    "id": "53889",
     "airline": "Srilankan Airlines",
     "flight_no": "UL309",
     "aircraft_type": "A320",
@@ -6199,10 +6531,10 @@
       1.3644,
       103.9915
     ],
-    "notes": "(FM 06 NOV)"
+    "notes": "-"
   },
   {
-    "id": "52582",
+    "id": "53890",
     "airline": "Air Asia Berhad",
     "flight_no": "AK47",
     "aircraft_type": "A320",
@@ -6216,7 +6548,21 @@
     "notes": "-"
   },
   {
-    "id": "52583",
+    "id": "53891",
+    "airline": "Emirates",
+    "flight_no": "EK648",
+    "aircraft_type": "A359",
+    "ut_arrival_time": 1796401500,
+    "airport_name": "Dubai",
+    "country_name": "United Arab Emirates",
+    "airport_latlng": [
+      25.2532,
+      55.3657
+    ],
+    "notes": "-"
+  },
+  {
+    "id": "53892",
     "airline": "THAI AIR ASIA",
     "flight_no": "FD140",
     "aircraft_type": "A321",
@@ -6230,7 +6576,7 @@
     "notes": "-"
   },
   {
-    "id": "52584",
+    "id": "53893",
     "airline": "Indigo Airlines",
     "flight_no": "6E1173",
     "aircraft_type": "A320",
@@ -6244,7 +6590,7 @@
     "notes": "-"
   },
   {
-    "id": "52585",
+    "id": "53894",
     "airline": "Srilankan Airlines",
     "flight_no": "UL124",
     "aircraft_type": "A320",
@@ -6258,10 +6604,10 @@
     "notes": "-"
   },
   {
-    "id": "52586",
+    "id": "53895",
     "airline": "Srilankan Airlines",
     "flight_no": "UL196",
-    "aircraft_type": "A32A",
+    "aircraft_type": "A320",
     "ut_arrival_time": 1796402700,
     "airport_name": "Delhi",
     "country_name": "India",
@@ -6272,10 +6618,10 @@
     "notes": "-"
   },
   {
-    "id": "52587",
+    "id": "53896",
     "airline": "Srilankan Airlines",
     "flight_no": "UL605",
-    "aircraft_type": "A333",
+    "aircraft_type": "A332",
     "ut_arrival_time": 1796403600,
     "airport_name": "Melbourne",
     "country_name": "Australia",
@@ -6286,7 +6632,7 @@
     "notes": "-"
   },
   {
-    "id": "52588",
+    "id": "53897",
     "airline": "Srilankan Airlines",
     "flight_no": "UL104",
     "aircraft_type": "A320",
@@ -6300,7 +6646,7 @@
     "notes": "-"
   },
   {
-    "id": "52589",
+    "id": "53898",
     "airline": "Srilankan Airlines",
     "flight_no": "UL172",
     "aircraft_type": "A320",
@@ -6314,7 +6660,7 @@
     "notes": "-"
   },
   {
-    "id": "52590",
+    "id": "53899",
     "airline": "Srilankan Airlines",
     "flight_no": "UL607",
     "aircraft_type": "A333",
@@ -6328,7 +6674,7 @@
     "notes": "-"
   },
   {
-    "id": "52591",
+    "id": "53900",
     "airline": "Srilankan Airlines",
     "flight_no": "UL144",
     "aircraft_type": "A320",
@@ -6342,7 +6688,7 @@
     "notes": "-"
   },
   {
-    "id": "52592",
+    "id": "53901",
     "airline": "Cathay Pacific",
     "flight_no": "CX611",
     "aircraft_type": "A333",
@@ -6356,7 +6702,7 @@
     "notes": "-"
   },
   {
-    "id": "52593",
+    "id": "53902",
     "airline": "Singapore Airlines",
     "flight_no": "SQ468",
     "aircraft_type": "B787",
@@ -6370,7 +6716,7 @@
     "notes": "-"
   },
   {
-    "id": "52594",
+    "id": "53903",
     "airline": "Malaysia Airlines",
     "flight_no": "MH179",
     "aircraft_type": "B737",
@@ -6384,21 +6730,7 @@
     "notes": "-"
   },
   {
-    "id": "52595",
-    "airline": "Srilankan Airlines",
-    "flight_no": "UL232",
-    "aircraft_type": "A320",
-    "ut_arrival_time": 1796408400,
-    "airport_name": "Dubai",
-    "country_name": "United Arab Emirates",
-    "airport_latlng": [
-      25.2532,
-      55.3657
-    ],
-    "notes": "(FM 06 NOV)"
-  },
-  {
-    "id": "52596",
+    "id": "53904",
     "airline": "Thai Airways",
     "flight_no": "TG307",
     "aircraft_type": "A320",
@@ -6412,7 +6744,7 @@
     "notes": "-"
   },
   {
-    "id": "52597",
+    "id": "53905",
     "airline": "Fits Air",
     "flight_no": "8D822",
     "aircraft_type": "A320",
@@ -6423,24 +6755,10 @@
       25.2532,
       55.3657
     ],
-    "notes": "(ONLY ON 21 & 28 NOV)"
+    "notes": "(CNL ON 05 DEC)"
   },
   {
-    "id": "52598",
-    "airline": "Indigo Airlines",
-    "flight_no": "6E1171",
-    "aircraft_type": "A320",
-    "ut_arrival_time": 1796410200,
-    "airport_name": "Chennai",
-    "country_name": "India",
-    "airport_latlng": [
-      12.9902,
-      80.1693
-    ],
-    "notes": "-"
-  },
-  {
-    "id": "52599",
+    "id": "53906",
     "airline": "Vietnam Airlines",
     "flight_no": "VN671",
     "aircraft_type": "A321",
@@ -6454,7 +6772,7 @@
     "notes": "-"
   },
   {
-    "id": "52600",
+    "id": "53907",
     "airline": "Fly Dubai",
     "flight_no": "FZ569",
     "aircraft_type": "B737",
@@ -6468,7 +6786,7 @@
     "notes": "-"
   },
   {
-    "id": "52601",
+    "id": "53908",
     "airline": "Air Arabia",
     "flight_no": "G9587",
     "aircraft_type": "A320",
@@ -6482,7 +6800,21 @@
     "notes": "-"
   },
   {
-    "id": "52602",
+    "id": "53909",
+    "airline": "Kuwait Airways",
+    "flight_no": "KU363",
+    "aircraft_type": "A32N",
+    "ut_arrival_time": 1796415300,
+    "airport_name": "Kuwait",
+    "country_name": "Kuwait",
+    "airport_latlng": [
+      29.2266,
+      47.9689
+    ],
+    "notes": "(ONLY ON 05 DEC)"
+  },
+  {
+    "id": "53910",
     "airline": "Qatar Airways",
     "flight_no": "QR658",
     "aircraft_type": "B788",
@@ -6496,7 +6828,21 @@
     "notes": "-"
   },
   {
-    "id": "52603",
+    "id": "53911",
+    "airline": "Indigo Airlines",
+    "flight_no": "6E1171",
+    "aircraft_type": "A320",
+    "ut_arrival_time": 1796416200,
+    "airport_name": "Chennai",
+    "country_name": "India",
+    "airport_latlng": [
+      12.9902,
+      80.1693
+    ],
+    "notes": "-"
+  },
+  {
+    "id": "53912",
     "airline": "Qatar Airways",
     "flight_no": "QR662",
     "aircraft_type": "B788",
@@ -6510,7 +6856,7 @@
     "notes": "-"
   },
   {
-    "id": "52604",
+    "id": "53913",
     "airline": "Etihad Airways",
     "flight_no": "EY394",
     "aircraft_type": "A320",
@@ -6524,7 +6870,7 @@
     "notes": "-"
   },
   {
-    "id": "52605",
+    "id": "53914",
     "airline": "Fits Air",
     "flight_no": "8D932",
     "aircraft_type": "A320",
@@ -6538,7 +6884,7 @@
     "notes": "-"
   },
   {
-    "id": "52606",
+    "id": "53915",
     "airline": "Jazeera Airways",
     "flight_no": "J9551",
     "aircraft_type": "A320",
@@ -6552,7 +6898,7 @@
     "notes": "-"
   },
   {
-    "id": "52607",
+    "id": "53916",
     "airline": "Salam Air",
     "flight_no": "OV437",
     "aircraft_type": "A320",
@@ -6566,7 +6912,7 @@
     "notes": "-"
   },
   {
-    "id": "52608",
+    "id": "53917",
     "airline": "Air India",
     "flight_no": "AI277",
     "aircraft_type": "A321",
@@ -6580,7 +6926,7 @@
     "notes": "-"
   },
   {
-    "id": "52609",
+    "id": "53918",
     "airline": "Air Arabia",
     "flight_no": "G9502",
     "aircraft_type": "A320",
@@ -6594,7 +6940,7 @@
     "notes": "-"
   },
   {
-    "id": "52610",
+    "id": "53919",
     "airline": "Srilankan Airlines",
     "flight_no": "UL226",
     "aircraft_type": "A332",
@@ -6608,7 +6954,7 @@
     "notes": "-"
   },
   {
-    "id": "52611",
+    "id": "53920",
     "airline": "Srilankan Airlines",
     "flight_no": "UL174",
     "aircraft_type": "A320",
@@ -6622,7 +6968,21 @@
     "notes": "-"
   },
   {
-    "id": "52612",
+    "id": "53921",
+    "airline": "Srilankan Airlines",
+    "flight_no": "UL564",
+    "aircraft_type": "A333",
+    "ut_arrival_time": 1796428500,
+    "airport_name": "Paris Charles de Gaulle Airport",
+    "country_name": "France",
+    "airport_latlng": [
+      49.0097,
+      2.5479
+    ],
+    "notes": "-"
+  },
+  {
+    "id": "53922",
     "airline": "Srilankan Airlines",
     "flight_no": "UL142",
     "aircraft_type": "A320",
@@ -6636,12 +6996,12 @@
     "notes": "-"
   },
   {
-    "id": "52613",
+    "id": "53923",
     "airline": "Srilankan Airlines",
-    "flight_no": "UL501",
+    "flight_no": "UL558",
     "aircraft_type": "A333",
-    "ut_arrival_time": 1796429700,
-    "airport_name": "Frankfurt",
+    "ut_arrival_time": 1796429400,
+    "airport_name": "Frankfurt Airport",
     "country_name": "Germany",
     "airport_latlng": [
       50.0379,
@@ -6650,7 +7010,7 @@
     "notes": "-"
   },
   {
-    "id": "52614",
+    "id": "53924",
     "airline": "Srilankan Airlines",
     "flight_no": "UL218",
     "aircraft_type": "A32A",
@@ -6664,7 +7024,7 @@
     "notes": "-"
   },
   {
-    "id": "52615",
+    "id": "53925",
     "airline": "Turkish Airlines",
     "flight_no": "TK730",
     "aircraft_type": "A333",
@@ -6678,7 +7038,7 @@
     "notes": "-"
   },
   {
-    "id": "52616",
+    "id": "53926",
     "airline": "Srilankan Airlines",
     "flight_no": "UL254",
     "aircraft_type": "A32B",
@@ -6689,10 +7049,10 @@
       26.4715,
       49.7979
     ],
-    "notes": "(FM 07 NOV)"
+    "notes": "(CNL ON 05 DEC)"
   },
   {
-    "id": "52617",
+    "id": "53927",
     "airline": "Srilankan Airlines",
     "flight_no": "UL230",
     "aircraft_type": "A32B",
@@ -6706,7 +7066,7 @@
     "notes": "-"
   },
   {
-    "id": "52618",
+    "id": "53928",
     "airline": "Srilankan Airlines",
     "flight_no": "UL266",
     "aircraft_type": "A332",
@@ -6717,10 +7077,24 @@
       24.9577,
       46.6989
     ],
-    "notes": "(FM 07 NOV)"
+    "notes": "-"
   },
   {
-    "id": "52619",
+    "id": "53929",
+    "airline": "Kuwait Airways",
+    "flight_no": "KU361",
+    "aircraft_type": "A32N",
+    "ut_arrival_time": 1796435400,
+    "airport_name": "Kuwait",
+    "country_name": "Kuwait",
+    "airport_latlng": [
+      29.2266,
+      47.9689
+    ],
+    "notes": "(CNL ON 05 DEC)"
+  },
+  {
+    "id": "53930",
     "airline": "Etihad Airways",
     "flight_no": "EY392",
     "aircraft_type": "A320",
@@ -6734,7 +7108,7 @@
     "notes": "-"
   },
   {
-    "id": "52620",
+    "id": "53931",
     "airline": "Indigo Airlines",
     "flight_no": "6E1185",
     "aircraft_type": "A320",
@@ -6748,7 +7122,7 @@
     "notes": "-"
   },
   {
-    "id": "52621",
+    "id": "53932",
     "airline": "Fly Dubai",
     "flight_no": "FZ579",
     "aircraft_type": "B737",
@@ -6762,21 +7136,7 @@
     "notes": "-"
   },
   {
-    "id": "52622",
-    "airline": "Emirates",
-    "flight_no": "EK650",
-    "aircraft_type": "B77W",
-    "ut_arrival_time": 1796439000,
-    "airport_name": "Dubai",
-    "country_name": "United Arab Emirates",
-    "airport_latlng": [
-      25.2532,
-      55.3657
-    ],
-    "notes": "-"
-  },
-  {
-    "id": "52623",
+    "id": "53933",
     "airline": "Edelweiss Air",
     "flight_no": "WK64",
     "aircraft_type": "A343",
@@ -6790,7 +7150,21 @@
     "notes": "-"
   },
   {
-    "id": "52624",
+    "id": "53934",
+    "airline": "Emirates",
+    "flight_no": "EK650",
+    "aircraft_type": "B77W",
+    "ut_arrival_time": 1796439000,
+    "airport_name": "Dubai",
+    "country_name": "United Arab Emirates",
+    "airport_latlng": [
+      25.2532,
+      55.3657
+    ],
+    "notes": "-"
+  },
+  {
+    "id": "53935",
     "airline": "British Airways",
     "flight_no": "BA2045",
     "aircraft_type": "B772",
@@ -6804,7 +7178,7 @@
     "notes": "-"
   },
   {
-    "id": "52625",
+    "id": "53936",
     "airline": "Qatar Airways",
     "flight_no": "QR664",
     "aircraft_type": "B789",
@@ -6818,10 +7192,10 @@
     "notes": "-"
   },
   {
-    "id": "52626",
+    "id": "53937",
     "airline": "Srilankan Airlines",
     "flight_no": "UL192",
-    "aircraft_type": "A32A",
+    "aircraft_type": "A320",
     "ut_arrival_time": 1796440800,
     "airport_name": "Delhi",
     "country_name": "India",
@@ -6832,7 +7206,7 @@
     "notes": "-"
   },
   {
-    "id": "52627",
+    "id": "53938",
     "airline": "Air Asia Berhad",
     "flight_no": "AK45",
     "aircraft_type": "A320",
@@ -6843,10 +7217,10 @@
       2.7456,
       101.7098
     ],
-    "notes": "(FM 07 NOV)"
+    "notes": "(ONLY ON 19 & 26 DEC)"
   },
   {
-    "id": "52628",
+    "id": "53939",
     "airline": "Gulf Air",
     "flight_no": "GF144",
     "aircraft_type": "A32N",
@@ -6860,7 +7234,21 @@
     "notes": "-"
   },
   {
-    "id": "52629",
+    "id": "53940",
+    "airline": "Qatar Airways",
+    "flight_no": "QR660",
+    "aircraft_type": "B789",
+    "ut_arrival_time": 1796444100,
+    "airport_name": "Doha",
+    "country_name": "Qatar",
+    "airport_latlng": [
+      25.2731,
+      51.608
+    ],
+    "notes": "(CNL ON 05 DEC)"
+  },
+  {
+    "id": "53941",
     "airline": "Srilankan Airlines",
     "flight_no": "UL319",
     "aircraft_type": "A320",
@@ -6871,10 +7259,10 @@
       2.7456,
       101.7098
     ],
-    "notes": "(FM 07 NOV)"
+    "notes": "-"
   },
   {
-    "id": "52630",
+    "id": "53942",
     "airline": "Srilankan Airlines",
     "flight_no": "UL403",
     "aircraft_type": "A320",
@@ -6888,7 +7276,7 @@
     "notes": "-"
   },
   {
-    "id": "52631",
+    "id": "53943",
     "airline": "Fly Dubai",
     "flight_no": "FZ1025",
     "aircraft_type": "B737",
@@ -6902,10 +7290,24 @@
     "notes": "-"
   },
   {
-    "id": "52632",
+    "id": "53944",
+    "airline": "Gulf Air",
+    "flight_no": "GF146",
+    "aircraft_type": "A32N",
+    "ut_arrival_time": 1796445900,
+    "airport_name": "Male",
+    "country_name": "Maldives",
+    "airport_latlng": [
+      4.1917,
+      73.529
+    ],
+    "notes": "(ONLY ON 19 & 26 DEC)"
+  },
+  {
+    "id": "53945",
     "airline": "Srilankan Airlines",
     "flight_no": "UL152",
-    "aircraft_type": "A320",
+    "aircraft_type": "A32A",
     "ut_arrival_time": 1796447400,
     "airport_name": "Karachi",
     "country_name": "Pakistan",
@@ -6916,7 +7318,21 @@
     "notes": "-"
   },
   {
-    "id": "52633",
+    "id": "53946",
+    "airline": "Viet Jet",
+    "flight_no": "VJ1815",
+    "aircraft_type": "A320",
+    "ut_arrival_time": 1796448000,
+    "airport_name": "Ho Chi Minh Intl",
+    "country_name": "Vietnam",
+    "airport_latlng": [
+      10.8188,
+      106.652
+    ],
+    "notes": "-"
+  },
+  {
+    "id": "53947",
     "airline": "Air India",
     "flight_no": "AI283",
     "aircraft_type": "A321",
@@ -6930,7 +7346,7 @@
     "notes": "-"
   },
   {
-    "id": "52634",
+    "id": "53948",
     "airline": "Srilankan Airlines",
     "flight_no": "UL307",
     "aircraft_type": "A320",
@@ -6944,7 +7360,7 @@
     "notes": "-"
   },
   {
-    "id": "52635",
+    "id": "53949",
     "airline": "Fits Air",
     "flight_no": "8D922",
     "aircraft_type": "A320",
@@ -6958,7 +7374,7 @@
     "notes": "-"
   },
   {
-    "id": "52636",
+    "id": "53950",
     "airline": "Srilankan Airlines",
     "flight_no": "UL122",
     "aircraft_type": "A333",
@@ -6972,7 +7388,7 @@
     "notes": "-"
   },
   {
-    "id": "52637",
+    "id": "53951",
     "airline": "Srilankan Airlines",
     "flight_no": "UL132",
     "aircraft_type": "A32B",
@@ -6986,7 +7402,21 @@
     "notes": "-"
   },
   {
-    "id": "52638",
+    "id": "53952",
+    "airline": "Indigo Airlines",
+    "flight_no": "6E1175",
+    "aircraft_type": "A320",
+    "ut_arrival_time": 1796449800,
+    "airport_name": "Chennai",
+    "country_name": "India",
+    "airport_latlng": [
+      12.9902,
+      80.1693
+    ],
+    "notes": "-"
+  },
+  {
+    "id": "53953",
     "airline": "Srilankan Airlines",
     "flight_no": "UL102",
     "aircraft_type": "A332",
@@ -7000,7 +7430,7 @@
     "notes": "-"
   },
   {
-    "id": "52639",
+    "id": "53954",
     "airline": "Srilankan Airlines",
     "flight_no": "UL166",
     "aircraft_type": "A320",
@@ -7014,7 +7444,7 @@
     "notes": "-"
   },
   {
-    "id": "52640",
+    "id": "53955",
     "airline": "Srilankan Airlines",
     "flight_no": "UL1174",
     "aircraft_type": "A320",
@@ -7028,9 +7458,9 @@
     "notes": "-"
   },
   {
-    "id": "52641",
-    "airline": "Indigo Airlines",
-    "flight_no": "6E1175",
+    "id": "53956",
+    "airline": "Fits Air",
+    "flight_no": "8D942",
     "aircraft_type": "A320",
     "ut_arrival_time": 1796450400,
     "airport_name": "Chennai",
@@ -7039,10 +7469,10 @@
       12.9902,
       80.1693
     ],
-    "notes": "-"
+    "notes": "(CNL ON 05 & 12 DEC)"
   },
   {
-    "id": "52642",
+    "id": "53957",
     "airline": "Indigo Airlines",
     "flight_no": "6E1167",
     "aircraft_type": "A321",
@@ -7056,7 +7486,7 @@
     "notes": "-"
   },
   {
-    "id": "52643",
+    "id": "53958",
     "airline": "Srilankan Airlines",
     "flight_no": "UL504",
     "aircraft_type": "A333",
@@ -7070,7 +7500,7 @@
     "notes": "-"
   },
   {
-    "id": "52644",
+    "id": "53959",
     "airline": "Indigo Airlines",
     "flight_no": "6E1181",
     "aircraft_type": "A320",
@@ -7084,7 +7514,7 @@
     "notes": "-"
   },
   {
-    "id": "52645",
+    "id": "53960",
     "airline": "Air Arabia",
     "flight_no": "G9508",
     "aircraft_type": "A320",
@@ -7098,7 +7528,7 @@
     "notes": "-"
   },
   {
-    "id": "52646",
+    "id": "53961",
     "airline": "Etihad Airways",
     "flight_no": "EY390",
     "aircraft_type": "A320",
@@ -7112,11 +7542,11 @@
     "notes": "-"
   },
   {
-    "id": "52647",
+    "id": "53962",
     "airline": "Air India",
     "flight_no": "AI2276",
     "aircraft_type": "A321",
-    "ut_arrival_time": 1796463000,
+    "ut_arrival_time": 1796463900,
     "airport_name": "Mumbai",
     "country_name": "India",
     "airport_latlng": [
@@ -7126,7 +7556,7 @@
     "notes": "-"
   },
   {
-    "id": "52648",
+    "id": "53963",
     "airline": "Chongqing Airlines",
     "flight_no": "OQ2393",
     "aircraft_type": "A320",
@@ -7137,10 +7567,10 @@
       29.7193,
       106.6419
     ],
-    "notes": "-"
+    "notes": "(ONLY ON 12 DEC)"
   },
   {
-    "id": "52649",
+    "id": "53964",
     "airline": "Emirates",
     "flight_no": "EK654",
     "aircraft_type": "A359",
@@ -7154,7 +7584,7 @@
     "notes": "-"
   },
   {
-    "id": "52650",
+    "id": "53965",
     "airline": "Srilankan Airlines",
     "flight_no": "UL190",
     "aircraft_type": "A332",
@@ -7168,24 +7598,10 @@
     "notes": "-"
   },
   {
-    "id": "52651",
+    "id": "53966",
     "airline": "Srilankan Airlines",
-    "flight_no": "UL315",
+    "flight_no": "UL407",
     "aircraft_type": "A32B",
-    "ut_arrival_time": 1796466300,
-    "airport_name": "Kuala Lumpur",
-    "country_name": "Malaysia",
-    "airport_latlng": [
-      2.7456,
-      101.7098
-    ],
-    "notes": "(ONLY ON 31 OCT)"
-  },
-  {
-    "id": "52652",
-    "airline": "Srilankan Airlines",
-    "flight_no": "UL405",
-    "aircraft_type": "A32A",
     "ut_arrival_time": 1796466300,
     "airport_name": "Bangkok",
     "country_name": "Thailand",
@@ -7196,7 +7612,7 @@
     "notes": "-"
   },
   {
-    "id": "52653",
+    "id": "53967",
     "airline": "Air India",
     "flight_no": "AI281",
     "aircraft_type": "A321",
@@ -7210,7 +7626,21 @@
     "notes": "-"
   },
   {
-    "id": "52654",
+    "id": "53968",
+    "airline": "Viet Jet",
+    "flight_no": "VJ1816",
+    "aircraft_type": "A320",
+    "ut_arrival_time": 1796466900,
+    "airport_name": "Male",
+    "country_name": "Maldives",
+    "airport_latlng": [
+      4.1917,
+      73.529
+    ],
+    "notes": "-"
+  },
+  {
+    "id": "53969",
     "airline": "Indigo Airlines",
     "flight_no": "6E1179",
     "aircraft_type": "A320",
@@ -7224,7 +7654,7 @@
     "notes": "-"
   },
   {
-    "id": "52655",
+    "id": "53970",
     "airline": "Fly Dubai",
     "flight_no": "FZ549",
     "aircraft_type": "B737",
@@ -7238,7 +7668,7 @@
     "notes": "-"
   },
   {
-    "id": "52656",
+    "id": "53971",
     "airline": "Qatar Airways",
     "flight_no": "QR654",
     "aircraft_type": "B789",
@@ -7252,10 +7682,10 @@
     "notes": "-"
   },
   {
-    "id": "52657",
+    "id": "53972",
     "airline": "Srilankan Airlines",
     "flight_no": "UL140",
-    "aircraft_type": "A32B",
+    "aircraft_type": "A320",
     "ut_arrival_time": 1796468700,
     "airport_name": "Madurai",
     "country_name": "India",
@@ -7266,7 +7696,7 @@
     "notes": "-"
   },
   {
-    "id": "52658",
+    "id": "53973",
     "airline": "Srilankan Airlines",
     "flight_no": "UL120",
     "aircraft_type": "A320",
@@ -7280,7 +7710,7 @@
     "notes": "-"
   },
   {
-    "id": "52659",
+    "id": "53974",
     "airline": "Srilankan Airlines",
     "flight_no": "UL128",
     "aircraft_type": "A320",
@@ -7294,10 +7724,10 @@
     "notes": "-"
   },
   {
-    "id": "52660",
+    "id": "53975",
     "airline": "Srilankan Airlines",
     "flight_no": "UL116",
-    "aircraft_type": "A333",
+    "aircraft_type": "A332",
     "ut_arrival_time": 1796472000,
     "airport_name": "Male",
     "country_name": "Maldives",
@@ -7308,10 +7738,10 @@
     "notes": "-"
   },
   {
-    "id": "52661",
+    "id": "53976",
     "airline": "Srilankan Airlines",
     "flight_no": "UL365",
-    "aircraft_type": "A32B",
+    "aircraft_type": "A320",
     "ut_arrival_time": 1796472000,
     "airport_name": "Jakarta",
     "country_name": "Indonesia",
@@ -7319,13 +7749,13 @@
       -6.1256,
       106.6559
     ],
-    "notes": "-"
+    "notes": "(CNL ON 05 DEC)"
   },
   {
-    "id": "52662",
+    "id": "53977",
     "airline": "Srilankan Airlines",
     "flight_no": "UL455",
-    "aircraft_type": "A332",
+    "aircraft_type": "A333",
     "ut_arrival_time": 1796472000,
     "airport_name": "Narita",
     "country_name": "Japan",
@@ -7336,8 +7766,8 @@
     "notes": "-"
   },
   {
-    "id": "52663",
-    "airline": "Jetstar Airways",
+    "id": "53978",
+    "airline": "Jet Star Asia",
     "flight_no": "JQ5",
     "aircraft_type": "B788",
     "ut_arrival_time": 1796473200,
@@ -7350,7 +7780,7 @@
     "notes": "-"
   },
   {
-    "id": "52664",
+    "id": "53979",
     "airline": "Fits Air",
     "flight_no": "8D924",
     "aircraft_type": "A320",
@@ -7364,7 +7794,7 @@
     "notes": "-"
   },
   {
-    "id": "52665",
+    "id": "53980",
     "airline": "Emirates",
     "flight_no": "EK652",
     "aircraft_type": "B77W",
@@ -7378,7 +7808,7 @@
     "notes": "-"
   },
   {
-    "id": "52666",
+    "id": "53981",
     "airline": "Indigo Airlines",
     "flight_no": "6E1169",
     "aircraft_type": "A320",
@@ -7392,7 +7822,7 @@
     "notes": "-"
   },
   {
-    "id": "52667",
+    "id": "53982",
     "airline": "China Eastern",
     "flight_no": "MU6017",
     "aircraft_type": "A333",
@@ -7406,7 +7836,7 @@
     "notes": "-"
   },
   {
-    "id": "52668",
+    "id": "53983",
     "airline": "Etihad Airways",
     "flight_no": "EY396",
     "aircraft_type": "A320",
@@ -7420,7 +7850,7 @@
     "notes": "-"
   },
   {
-    "id": "52669",
+    "id": "53984",
     "airline": "Air Arabia Abu Dhabi",
     "flight_no": "3L708",
     "aircraft_type": "A320",
@@ -7434,7 +7864,7 @@
     "notes": "-"
   },
   {
-    "id": "52670",
+    "id": "53985",
     "airline": "Batik Air",
     "flight_no": "OD297",
     "aircraft_type": "B738",
@@ -7448,7 +7878,7 @@
     "notes": "-"
   },
   {
-    "id": "52671",
+    "id": "53986",
     "airline": "Indigo Airlines",
     "flight_no": "6E1183",
     "aircraft_type": "A320",
@@ -7462,7 +7892,7 @@
     "notes": "-"
   },
   {
-    "id": "52672",
+    "id": "53987",
     "airline": "Chongqing Airlines",
     "flight_no": "OQ2394",
     "aircraft_type": "A320",
@@ -7473,10 +7903,10 @@
       4.1917,
       73.529
     ],
-    "notes": "-"
+    "notes": "(ONLY ON 12 DEC)"
   },
   {
-    "id": "52673",
+    "id": "53988",
     "airline": "Air China",
     "flight_no": "CA425",
     "aircraft_type": "A320",
@@ -7490,10 +7920,10 @@
     "notes": "-"
   },
   {
-    "id": "52674",
+    "id": "53989",
     "airline": "Srilankan Airlines",
     "flight_no": "UL309",
-    "aircraft_type": "A332",
+    "aircraft_type": "A333",
     "ut_arrival_time": 1796485200,
     "airport_name": "Singapore",
     "country_name": "Singapore",
@@ -7504,7 +7934,7 @@
     "notes": "-"
   },
   {
-    "id": "52675",
+    "id": "53990",
     "airline": "China Eastern",
     "flight_no": "MU713",
     "aircraft_type": "B737",
@@ -7518,7 +7948,7 @@
     "notes": "-"
   },
   {
-    "id": "52676",
+    "id": "53991",
     "airline": "Air Asia Berhad",
     "flight_no": "AK47",
     "aircraft_type": "A320",
@@ -7532,7 +7962,21 @@
     "notes": "-"
   },
   {
-    "id": "52677",
+    "id": "53992",
+    "airline": "Emirates",
+    "flight_no": "EK648",
+    "aircraft_type": "A359",
+    "ut_arrival_time": 1796487900,
+    "airport_name": "Dubai",
+    "country_name": "United Arab Emirates",
+    "airport_latlng": [
+      25.2532,
+      55.3657
+    ],
+    "notes": "-"
+  },
+  {
+    "id": "53993",
     "airline": "THAI AIR ASIA",
     "flight_no": "FD140",
     "aircraft_type": "A321",
@@ -7546,21 +7990,7 @@
     "notes": "-"
   },
   {
-    "id": "52678",
-    "airline": "Viet Jet",
-    "flight_no": "VJ1875",
-    "aircraft_type": "A320",
-    "ut_arrival_time": 1796488500,
-    "airport_name": "Ho Chi Minh Intl",
-    "country_name": "Vietnam",
-    "airport_latlng": [
-      10.8188,
-      106.652
-    ],
-    "notes": "-"
-  },
-  {
-    "id": "52679",
+    "id": "53994",
     "airline": "Indigo Airlines",
     "flight_no": "6E1173",
     "aircraft_type": "A320",
@@ -7574,7 +8004,7 @@
     "notes": "-"
   },
   {
-    "id": "52680",
+    "id": "53995",
     "airline": "Srilankan Airlines",
     "flight_no": "UL124",
     "aircraft_type": "A320",
@@ -7588,7 +8018,7 @@
     "notes": "-"
   },
   {
-    "id": "52681",
+    "id": "53996",
     "airline": "Srilankan Airlines",
     "flight_no": "UL196",
     "aircraft_type": "A320",
@@ -7602,10 +8032,10 @@
     "notes": "-"
   },
   {
-    "id": "52682",
+    "id": "53997",
     "airline": "Srilankan Airlines",
     "flight_no": "UL605",
-    "aircraft_type": "A333",
+    "aircraft_type": "A332",
     "ut_arrival_time": 1796490000,
     "airport_name": "Melbourne",
     "country_name": "Australia",
@@ -7616,7 +8046,7 @@
     "notes": "-"
   },
   {
-    "id": "52683",
+    "id": "53998",
     "airline": "Srilankan Airlines",
     "flight_no": "UL104",
     "aircraft_type": "A320",
@@ -7627,10 +8057,10 @@
       4.1917,
       73.529
     ],
-    "notes": "(A333 ON 31 OCT)"
+    "notes": "-"
   },
   {
-    "id": "52684",
+    "id": "53999",
     "airline": "Srilankan Airlines",
     "flight_no": "UL607",
     "aircraft_type": "A333",
@@ -7644,7 +8074,7 @@
     "notes": "-"
   },
   {
-    "id": "52685",
+    "id": "54000",
     "airline": "Srilankan Airlines",
     "flight_no": "UL144",
     "aircraft_type": "A320",
@@ -7658,7 +8088,7 @@
     "notes": "-"
   },
   {
-    "id": "52686",
+    "id": "54001",
     "airline": "Cathay Pacific",
     "flight_no": "CX611",
     "aircraft_type": "A333",
@@ -7672,7 +8102,7 @@
     "notes": "-"
   },
   {
-    "id": "52687",
+    "id": "54002",
     "airline": "Singapore Airlines",
     "flight_no": "SQ468",
     "aircraft_type": "B787",
@@ -7686,7 +8116,7 @@
     "notes": "-"
   },
   {
-    "id": "52688",
+    "id": "54003",
     "airline": "Malaysia Airlines",
     "flight_no": "MH179",
     "aircraft_type": "B737",
@@ -7700,7 +8130,7 @@
     "notes": "-"
   },
   {
-    "id": "52689",
+    "id": "54004",
     "airline": "Thai Airways",
     "flight_no": "TG307",
     "aircraft_type": "A320",
@@ -7714,7 +8144,7 @@
     "notes": "-"
   },
   {
-    "id": "52690",
+    "id": "54005",
     "airline": "Fits Air",
     "flight_no": "8D822",
     "aircraft_type": "A320",
@@ -7725,24 +8155,10 @@
       25.2532,
       55.3657
     ],
-    "notes": "(ONLY ON 29 NOV)"
+    "notes": "(CNL ON 06 & 13 DEC)"
   },
   {
-    "id": "52691",
-    "airline": "Indigo Airlines",
-    "flight_no": "6E1171",
-    "aircraft_type": "A320",
-    "ut_arrival_time": 1796496600,
-    "airport_name": "Chennai",
-    "country_name": "India",
-    "airport_latlng": [
-      12.9902,
-      80.1693
-    ],
-    "notes": "-"
-  },
-  {
-    "id": "52692",
+    "id": "54006",
     "airline": "Fly Dubai",
     "flight_no": "FZ569",
     "aircraft_type": "B737",
@@ -7753,10 +8169,10 @@
       25.2532,
       55.3657
     ],
-    "notes": "(ETA 0105 ON 25 OCT)"
+    "notes": "-"
   },
   {
-    "id": "52693",
+    "id": "54007",
     "airline": "Air Arabia",
     "flight_no": "G9587",
     "aircraft_type": "A320",
@@ -7770,7 +8186,7 @@
     "notes": "-"
   },
   {
-    "id": "52694",
+    "id": "54008",
     "airline": "Kuwait Airways",
     "flight_no": "KU363",
     "aircraft_type": "A32N",
@@ -7781,10 +8197,10 @@
       29.2266,
       47.9689
     ],
-    "notes": "(CANCELLED ON 25 OCT)"
+    "notes": "-"
   },
   {
-    "id": "52695",
+    "id": "54009",
     "airline": "Qatar Airways",
     "flight_no": "QR658",
     "aircraft_type": "B788",
@@ -7798,7 +8214,21 @@
     "notes": "-"
   },
   {
-    "id": "52696",
+    "id": "54010",
+    "airline": "Indigo Airlines",
+    "flight_no": "6E1171",
+    "aircraft_type": "A320",
+    "ut_arrival_time": 1796502600,
+    "airport_name": "Chennai",
+    "country_name": "India",
+    "airport_latlng": [
+      12.9902,
+      80.1693
+    ],
+    "notes": "-"
+  },
+  {
+    "id": "54011",
     "airline": "Qatar Airways",
     "flight_no": "QR662",
     "aircraft_type": "B788",
@@ -7812,7 +8242,7 @@
     "notes": "-"
   },
   {
-    "id": "52697",
+    "id": "54012",
     "airline": "Etihad Airways",
     "flight_no": "EY394",
     "aircraft_type": "A320",
@@ -7826,7 +8256,7 @@
     "notes": "-"
   },
   {
-    "id": "52698",
+    "id": "54013",
     "airline": "Fits Air",
     "flight_no": "8D932",
     "aircraft_type": "A320",
@@ -7840,7 +8270,7 @@
     "notes": "-"
   },
   {
-    "id": "52699",
+    "id": "54014",
     "airline": "Jazeera Airways",
     "flight_no": "J9551",
     "aircraft_type": "A320",
@@ -7854,7 +8284,7 @@
     "notes": "-"
   },
   {
-    "id": "52700",
+    "id": "54015",
     "airline": "Salam Air",
     "flight_no": "OV437",
     "aircraft_type": "A320",
@@ -7868,7 +8298,7 @@
     "notes": "-"
   },
   {
-    "id": "52701",
+    "id": "54016",
     "airline": "Air India",
     "flight_no": "AI277",
     "aircraft_type": "A321",
@@ -7882,7 +8312,7 @@
     "notes": "-"
   },
   {
-    "id": "52702",
+    "id": "54017",
     "airline": "Air Arabia",
     "flight_no": "G9502",
     "aircraft_type": "A320",
@@ -7896,7 +8326,7 @@
     "notes": "-"
   },
   {
-    "id": "52703",
+    "id": "54018",
     "airline": "Srilankan Airlines",
     "flight_no": "UL506",
     "aircraft_type": "A333",
@@ -7907,13 +8337,13 @@
       51.47,
       -0.4543
     ],
-    "notes": "(FM 01 NOV)"
+    "notes": "-"
   },
   {
-    "id": "52704",
+    "id": "54019",
     "airline": "Srilankan Airlines",
     "flight_no": "UL226",
-    "aircraft_type": "A333",
+    "aircraft_type": "A332",
     "ut_arrival_time": 1796513400,
     "airport_name": "Dubai",
     "country_name": "United Arab Emirates",
@@ -7924,7 +8354,7 @@
     "notes": "-"
   },
   {
-    "id": "52705",
+    "id": "54020",
     "airline": "Srilankan Airlines",
     "flight_no": "UL881",
     "aircraft_type": "A32A",
@@ -7935,10 +8365,10 @@
       23.3924,
       113.2988
     ],
-    "notes": "(FM 01 NOV)"
+    "notes": "-"
   },
   {
-    "id": "52706",
+    "id": "54021",
     "airline": "Srilankan Airlines",
     "flight_no": "UL142",
     "aircraft_type": "A320",
@@ -7952,7 +8382,7 @@
     "notes": "-"
   },
   {
-    "id": "52707",
+    "id": "54022",
     "airline": "Srilankan Airlines",
     "flight_no": "UL218",
     "aircraft_type": "A320",
@@ -7963,10 +8393,10 @@
       25.2731,
       51.608
     ],
-    "notes": "(CANCELLED ON 15 NOV)"
+    "notes": "-"
   },
   {
-    "id": "52708",
+    "id": "54023",
     "airline": "Turkish Airlines",
     "flight_no": "TK730",
     "aircraft_type": "A333",
@@ -7980,10 +8410,10 @@
     "notes": "-"
   },
   {
-    "id": "52709",
+    "id": "54024",
     "airline": "Srilankan Airlines",
     "flight_no": "UL254",
-    "aircraft_type": "A32B",
+    "aircraft_type": "A32A",
     "ut_arrival_time": 1796517300,
     "airport_name": "Dammam",
     "country_name": "Saudi Arabia",
@@ -7991,24 +8421,10 @@
       26.4715,
       49.7979
     ],
-    "notes": "(FM 08 NOV)"
+    "notes": "(CNL ON 06 DEC)"
   },
   {
-    "id": "52710",
-    "airline": "Srilankan Airlines",
-    "flight_no": "UL885",
-    "aircraft_type": "A32A",
-    "ut_arrival_time": 1796517600,
-    "airport_name": "Guangzhou Baiyun",
-    "country_name": "China",
-    "airport_latlng": [
-      23.3924,
-      113.2988
-    ],
-    "notes": "(ONLY ON 25 OCT)"
-  },
-  {
-    "id": "52711",
+    "id": "54025",
     "airline": "Srilankan Airlines",
     "flight_no": "UL230",
     "aircraft_type": "A32B",
@@ -8022,10 +8438,10 @@
     "notes": "-"
   },
   {
-    "id": "52712",
+    "id": "54026",
     "airline": "Srilankan Airlines",
     "flight_no": "UL266",
-    "aircraft_type": "A32A",
+    "aircraft_type": "A32B",
     "ut_arrival_time": 1796518500,
     "airport_name": "Riyadh",
     "country_name": "Saudi Arabia",
@@ -8033,10 +8449,10 @@
       24.9577,
       46.6989
     ],
-    "notes": "(FM 08 NOV)"
+    "notes": "(CNL ON 06 DEC)"
   },
   {
-    "id": "52713",
+    "id": "54027",
     "airline": "Turkish Airlines",
     "flight_no": "TK1130",
     "aircraft_type": "A320",
@@ -8050,7 +8466,7 @@
     "notes": "-"
   },
   {
-    "id": "52714",
+    "id": "54028",
     "airline": "Etihad Airways",
     "flight_no": "EY392",
     "aircraft_type": "A320",
@@ -8064,7 +8480,7 @@
     "notes": "-"
   },
   {
-    "id": "52715",
+    "id": "54029",
     "airline": "Indigo Airlines",
     "flight_no": "6E1185",
     "aircraft_type": "A320",
@@ -8078,7 +8494,7 @@
     "notes": "-"
   },
   {
-    "id": "52716",
+    "id": "54030",
     "airline": "Fly Dubai",
     "flight_no": "FZ579",
     "aircraft_type": "B737",
@@ -8092,7 +8508,7 @@
     "notes": "-"
   },
   {
-    "id": "52717",
+    "id": "54031",
     "airline": "Emirates",
     "flight_no": "EK650",
     "aircraft_type": "B77W",
@@ -8106,7 +8522,7 @@
     "notes": "-"
   },
   {
-    "id": "52718",
+    "id": "54032",
     "airline": "Qatar Airways",
     "flight_no": "QR664",
     "aircraft_type": "B789",
@@ -8120,7 +8536,7 @@
     "notes": "-"
   },
   {
-    "id": "52719",
+    "id": "54033",
     "airline": "Srilankan Airlines",
     "flight_no": "UL192",
     "aircraft_type": "A320",
@@ -8134,21 +8550,7 @@
     "notes": "-"
   },
   {
-    "id": "52720",
-    "airline": "Jazeera Airways",
-    "flight_no": "J9553",
-    "aircraft_type": "A32N",
-    "ut_arrival_time": 1796528100,
-    "airport_name": "Kuwait",
-    "country_name": "Kuwait",
-    "airport_latlng": [
-      29.2266,
-      47.9689
-    ],
-    "notes": "(CANCELLED ON 25 OCT)"
-  },
-  {
-    "id": "52721",
+    "id": "54034",
     "airline": "Air Asia Berhad",
     "flight_no": "AK45",
     "aircraft_type": "A320",
@@ -8159,10 +8561,10 @@
       2.7456,
       101.7098
     ],
-    "notes": "(FM 01 NOV)"
+    "notes": "(ONLY ON 06 & 13 DEC)"
   },
   {
-    "id": "52722",
+    "id": "54035",
     "airline": "Gulf Air",
     "flight_no": "GF144",
     "aircraft_type": "A32N",
@@ -8176,7 +8578,21 @@
     "notes": "-"
   },
   {
-    "id": "52723",
+    "id": "54036",
+    "airline": "Qatar Airways",
+    "flight_no": "QR660",
+    "aircraft_type": "B789",
+    "ut_arrival_time": 1796530500,
+    "airport_name": "Doha",
+    "country_name": "Qatar",
+    "airport_latlng": [
+      25.2731,
+      51.608
+    ],
+    "notes": "(CNL ON 06 DEC)"
+  },
+  {
+    "id": "54037",
     "airline": "Srilankan Airlines",
     "flight_no": "UL319",
     "aircraft_type": "A320",
@@ -8190,7 +8606,7 @@
     "notes": "-"
   },
   {
-    "id": "52724",
+    "id": "54038",
     "airline": "Malaysia Airlines",
     "flight_no": "MH497",
     "aircraft_type": "B737",
@@ -8204,7 +8620,7 @@
     "notes": "-"
   },
   {
-    "id": "52725",
+    "id": "54039",
     "airline": "Srilankan Airlines",
     "flight_no": "UL403",
     "aircraft_type": "A320",
@@ -8215,10 +8631,10 @@
       13.69,
       100.7501
     ],
-    "notes": "(CANCELLED ON 01 NOV)"
+    "notes": "-"
   },
   {
-    "id": "52726",
+    "id": "54040",
     "airline": "Fly Dubai",
     "flight_no": "FZ1025",
     "aircraft_type": "B737",
@@ -8232,7 +8648,21 @@
     "notes": "-"
   },
   {
-    "id": "52727",
+    "id": "54041",
+    "airline": "Gulf Air",
+    "flight_no": "GF146",
+    "aircraft_type": "A32N",
+    "ut_arrival_time": 1796532300,
+    "airport_name": "Male",
+    "country_name": "Maldives",
+    "airport_latlng": [
+      4.1917,
+      73.529
+    ],
+    "notes": "(ONLY ON 20 & 27 DEC)"
+  },
+  {
+    "id": "54042",
     "airline": "Aeroflot",
     "flight_no": "SU288",
     "aircraft_type": "B77W",
@@ -8246,7 +8676,7 @@
     "notes": "-"
   },
   {
-    "id": "52728",
+    "id": "54043",
     "airline": "Air India",
     "flight_no": "AI283",
     "aircraft_type": "A321",
@@ -8260,7 +8690,7 @@
     "notes": "-"
   },
   {
-    "id": "52729",
+    "id": "54044",
     "airline": "Srilankan Airlines",
     "flight_no": "UL307",
     "aircraft_type": "A320",
@@ -8274,7 +8704,7 @@
     "notes": "-"
   },
   {
-    "id": "52730",
+    "id": "54045",
     "airline": "Fits Air",
     "flight_no": "8D922",
     "aircraft_type": "A320",
@@ -8288,10 +8718,10 @@
     "notes": "-"
   },
   {
-    "id": "52731",
+    "id": "54046",
     "airline": "Srilankan Airlines",
     "flight_no": "UL122",
-    "aircraft_type": "A333",
+    "aircraft_type": "A332",
     "ut_arrival_time": 1796535600,
     "airport_name": "Chennai",
     "country_name": "India",
@@ -8302,7 +8732,7 @@
     "notes": "-"
   },
   {
-    "id": "52732",
+    "id": "54047",
     "airline": "Srilankan Airlines",
     "flight_no": "UL132",
     "aircraft_type": "A320",
@@ -8316,10 +8746,10 @@
     "notes": "-"
   },
   {
-    "id": "52733",
+    "id": "54048",
     "airline": "Srilankan Airlines",
     "flight_no": "UL102",
-    "aircraft_type": "A32B",
+    "aircraft_type": "A333",
     "ut_arrival_time": 1796536200,
     "airport_name": "Male",
     "country_name": "Maldives",
@@ -8330,7 +8760,7 @@
     "notes": "-"
   },
   {
-    "id": "52734",
+    "id": "54049",
     "airline": "Srilankan Airlines",
     "flight_no": "UL166",
     "aircraft_type": "A320",
@@ -8344,7 +8774,7 @@
     "notes": "-"
   },
   {
-    "id": "52735",
+    "id": "54050",
     "airline": "Indigo Airlines",
     "flight_no": "6E1175",
     "aircraft_type": "A320",
@@ -8358,7 +8788,7 @@
     "notes": "-"
   },
   {
-    "id": "52736",
+    "id": "54051",
     "airline": "Indigo Airlines",
     "flight_no": "6E1167",
     "aircraft_type": "A321",
@@ -8372,7 +8802,7 @@
     "notes": "-"
   },
   {
-    "id": "52737",
+    "id": "54052",
     "airline": "Srilankan Airlines",
     "flight_no": "UL504",
     "aircraft_type": "A333",
@@ -8386,7 +8816,7 @@
     "notes": "-"
   },
   {
-    "id": "52738",
+    "id": "54053",
     "airline": "Indigo Airlines",
     "flight_no": "6E1181",
     "aircraft_type": "A320",
@@ -8400,7 +8830,7 @@
     "notes": "-"
   },
   {
-    "id": "52739",
+    "id": "54054",
     "airline": "Air Arabia",
     "flight_no": "G9508",
     "aircraft_type": "A320",
@@ -8414,7 +8844,7 @@
     "notes": "-"
   },
   {
-    "id": "52740",
+    "id": "54055",
     "airline": "Etihad Airways",
     "flight_no": "EY390",
     "aircraft_type": "A320",
@@ -8428,11 +8858,11 @@
     "notes": "-"
   },
   {
-    "id": "52741",
+    "id": "54056",
     "airline": "Air India",
     "flight_no": "AI2276",
     "aircraft_type": "A321",
-    "ut_arrival_time": 1796549400,
+    "ut_arrival_time": 1796550300,
     "airport_name": "Mumbai",
     "country_name": "India",
     "airport_latlng": [
@@ -8442,10 +8872,10 @@
     "notes": "-"
   },
   {
-    "id": "52742",
+    "id": "54057",
     "airline": "Srilankan Airlines",
     "flight_no": "UL178",
-    "aircraft_type": "A320",
+    "aircraft_type": "A32B",
     "ut_arrival_time": 1796550900,
     "airport_name": "Hyderabad Intl",
     "country_name": "India",
@@ -8456,7 +8886,21 @@
     "notes": "-"
   },
   {
-    "id": "52743",
+    "id": "54058",
+    "airline": "Fits Air",
+    "flight_no": "8D944",
+    "aircraft_type": "A320",
+    "ut_arrival_time": 1796551200,
+    "airport_name": "Chennai",
+    "country_name": "India",
+    "airport_latlng": [
+      12.9902,
+      80.1693
+    ],
+    "notes": "(CNL ON 06 & 13 DEC)"
+  },
+  {
+    "id": "54059",
     "airline": "Emirates",
     "flight_no": "EK654",
     "aircraft_type": "A359",
@@ -8470,24 +8914,10 @@
     "notes": "-"
   },
   {
-    "id": "52744",
-    "airline": "Srilankan Airlines",
-    "flight_no": "UL190",
-    "aircraft_type": "A320",
-    "ut_arrival_time": 1796552700,
-    "airport_name": "Dhaka",
-    "country_name": "Bangladesh",
-    "airport_latlng": [
-      23.8434,
-      90.3978
-    ],
-    "notes": "(FM 01 NOV)"
-  },
-  {
-    "id": "52745",
+    "id": "54060",
     "airline": "Srilankan Airlines",
     "flight_no": "UL315",
-    "aircraft_type": "A320",
+    "aircraft_type": "A32A",
     "ut_arrival_time": 1796552700,
     "airport_name": "Kuala Lumpur",
     "country_name": "Malaysia",
@@ -8495,13 +8925,13 @@
       2.7456,
       101.7098
     ],
-    "notes": "(CANCELLED ON 08 NOV)"
+    "notes": "-"
   },
   {
-    "id": "52746",
+    "id": "54061",
     "airline": "Srilankan Airlines",
-    "flight_no": "UL405",
-    "aircraft_type": "A32B",
+    "flight_no": "UL407",
+    "aircraft_type": "A320",
     "ut_arrival_time": 1796552700,
     "airport_name": "Bangkok",
     "country_name": "Thailand",
@@ -8512,7 +8942,7 @@
     "notes": "-"
   },
   {
-    "id": "52747",
+    "id": "54062",
     "airline": "Air India",
     "flight_no": "AI281",
     "aircraft_type": "A321",
@@ -8526,7 +8956,7 @@
     "notes": "-"
   },
   {
-    "id": "52748",
+    "id": "54063",
     "airline": "Srilankan Airlines",
     "flight_no": "UL182",
     "aircraft_type": "A32A",
@@ -8540,7 +8970,7 @@
     "notes": "-"
   },
   {
-    "id": "52749",
+    "id": "54064",
     "airline": "Indigo Airlines",
     "flight_no": "6E1179",
     "aircraft_type": "A320",
@@ -8554,7 +8984,7 @@
     "notes": "-"
   },
   {
-    "id": "52750",
+    "id": "54065",
     "airline": "Fly Dubai",
     "flight_no": "FZ549",
     "aircraft_type": "B737",
@@ -8568,7 +8998,21 @@
     "notes": "-"
   },
   {
-    "id": "52751",
+    "id": "54066",
+    "airline": "Air Astana",
+    "flight_no": "KC167",
+    "aircraft_type": "A321",
+    "ut_arrival_time": 1796554200,
+    "airport_name": "Almaty International Airport",
+    "country_name": "Kazakhstan",
+    "airport_latlng": [
+      43.3521,
+      77.0405
+    ],
+    "notes": "(ONLY ON 27 DEC)"
+  },
+  {
+    "id": "54067",
     "airline": "Qatar Airways",
     "flight_no": "QR654",
     "aircraft_type": "B789",
@@ -8582,10 +9026,10 @@
     "notes": "-"
   },
   {
-    "id": "52752",
+    "id": "54068",
     "airline": "Srilankan Airlines",
     "flight_no": "UL140",
-    "aircraft_type": "A32B",
+    "aircraft_type": "A320",
     "ut_arrival_time": 1796555100,
     "airport_name": "Madurai",
     "country_name": "India",
@@ -8596,7 +9040,7 @@
     "notes": "-"
   },
   {
-    "id": "52753",
+    "id": "54069",
     "airline": "Srilankan Airlines",
     "flight_no": "UL128",
     "aircraft_type": "A320",
@@ -8607,10 +9051,10 @@
       12.9902,
       80.1693
     ],
-    "notes": "(CANCELLED ON 08 NOV)"
+    "notes": "-"
   },
   {
-    "id": "52754",
+    "id": "54070",
     "airline": "Srilankan Airlines",
     "flight_no": "UL116",
     "aircraft_type": "A320",
@@ -8624,10 +9068,10 @@
     "notes": "-"
   },
   {
-    "id": "52755",
+    "id": "54071",
     "airline": "Srilankan Airlines",
     "flight_no": "UL365",
-    "aircraft_type": "A32A",
+    "aircraft_type": "A32B",
     "ut_arrival_time": 1796558400,
     "airport_name": "Jakarta",
     "country_name": "Indonesia",
@@ -8635,10 +9079,10 @@
       -6.1256,
       106.6559
     ],
-    "notes": "(CANCELLED ON 15 NOV)"
+    "notes": "(CNL ON 06 & 20 DEC)"
   },
   {
-    "id": "52756",
+    "id": "54072",
     "airline": "Srilankan Airlines",
     "flight_no": "UL455",
     "aircraft_type": "A332",
@@ -8652,7 +9096,7 @@
     "notes": "-"
   },
   {
-    "id": "52757",
+    "id": "54073",
     "airline": "Emirates",
     "flight_no": "EK652",
     "aircraft_type": "B77W",
@@ -8666,7 +9110,7 @@
     "notes": "-"
   },
   {
-    "id": "52758",
+    "id": "54074",
     "airline": "Indigo Airlines",
     "flight_no": "6E1169",
     "aircraft_type": "A320",
@@ -8680,7 +9124,7 @@
     "notes": "-"
   },
   {
-    "id": "52759",
+    "id": "54075",
     "airline": "China Eastern",
     "flight_no": "MU6017",
     "aircraft_type": "A333",
@@ -8694,7 +9138,7 @@
     "notes": "-"
   },
   {
-    "id": "52760",
+    "id": "54076",
     "airline": "Etihad Airways",
     "flight_no": "EY396",
     "aircraft_type": "A320",
@@ -8708,7 +9152,7 @@
     "notes": "-"
   },
   {
-    "id": "52761",
+    "id": "54077",
     "airline": "Air Arabia Abu Dhabi",
     "flight_no": "3L708",
     "aircraft_type": "A320",
@@ -8722,7 +9166,7 @@
     "notes": "-"
   },
   {
-    "id": "52762",
+    "id": "54078",
     "airline": "Indigo Airlines",
     "flight_no": "6E1183",
     "aircraft_type": "A320",
@@ -8736,7 +9180,7 @@
     "notes": "-"
   },
   {
-    "id": "52763",
+    "id": "54079",
     "airline": "Air China",
     "flight_no": "CA425",
     "aircraft_type": "A320",
@@ -8750,10 +9194,10 @@
     "notes": "-"
   },
   {
-    "id": "52764",
+    "id": "54080",
     "airline": "Srilankan Airlines",
     "flight_no": "UL309",
-    "aircraft_type": "A333",
+    "aircraft_type": "A332",
     "ut_arrival_time": 1796571600,
     "airport_name": "Singapore",
     "country_name": "Singapore",
@@ -8764,21 +9208,7 @@
     "notes": "-"
   },
   {
-    "id": "52765",
-    "airline": "China Eastern",
-    "flight_no": "MU713",
-    "aircraft_type": "B737",
-    "ut_arrival_time": 1796573100,
-    "airport_name": "Kunming",
-    "country_name": "China",
-    "airport_latlng": [
-      25.1019,
-      102.9292
-    ],
-    "notes": "-"
-  },
-  {
-    "id": "52766",
+    "id": "54081",
     "airline": "Air Asia Berhad",
     "flight_no": "AK47",
     "aircraft_type": "A320",
@@ -8792,7 +9222,21 @@
     "notes": "-"
   },
   {
-    "id": "52767",
+    "id": "54082",
+    "airline": "Emirates",
+    "flight_no": "EK648",
+    "aircraft_type": "A359",
+    "ut_arrival_time": 1796574300,
+    "airport_name": "Dubai",
+    "country_name": "United Arab Emirates",
+    "airport_latlng": [
+      25.2532,
+      55.3657
+    ],
+    "notes": "-"
+  },
+  {
+    "id": "54083",
     "airline": "THAI AIR ASIA",
     "flight_no": "FD140",
     "aircraft_type": "A321",
@@ -8806,7 +9250,21 @@
     "notes": "-"
   },
   {
-    "id": "52768",
+    "id": "54084",
+    "airline": "Viet Jet",
+    "flight_no": "VJ1875",
+    "aircraft_type": "A320",
+    "ut_arrival_time": 1796574900,
+    "airport_name": "Ho Chi Minh Intl",
+    "country_name": "Vietnam",
+    "airport_latlng": [
+      10.8188,
+      106.652
+    ],
+    "notes": "-"
+  },
+  {
+    "id": "54085",
     "airline": "Indigo Airlines",
     "flight_no": "6E1173",
     "aircraft_type": "A320",
@@ -8820,7 +9278,7 @@
     "notes": "-"
   },
   {
-    "id": "52769",
+    "id": "54086",
     "airline": "Srilankan Airlines",
     "flight_no": "UL124",
     "aircraft_type": "A320",
@@ -8834,10 +9292,10 @@
     "notes": "-"
   },
   {
-    "id": "52770",
+    "id": "54087",
     "airline": "Srilankan Airlines",
     "flight_no": "UL186",
-    "aircraft_type": "A32B",
+    "aircraft_type": "A320",
     "ut_arrival_time": 1796575500,
     "airport_name": "Lahore",
     "country_name": "Pakistan",
@@ -8848,7 +9306,7 @@
     "notes": "-"
   },
   {
-    "id": "52771",
+    "id": "54088",
     "airline": "Srilankan Airlines",
     "flight_no": "UL196",
     "aircraft_type": "A320",
@@ -8862,10 +9320,10 @@
     "notes": "-"
   },
   {
-    "id": "52772",
+    "id": "54089",
     "airline": "Srilankan Airlines",
     "flight_no": "UL605",
-    "aircraft_type": "A332",
+    "aircraft_type": "A333",
     "ut_arrival_time": 1796576400,
     "airport_name": "Melbourne",
     "country_name": "Australia",
@@ -8876,7 +9334,7 @@
     "notes": "-"
   },
   {
-    "id": "52773",
+    "id": "54090",
     "airline": "Srilankan Airlines",
     "flight_no": "UL104",
     "aircraft_type": "A320",
@@ -8890,7 +9348,7 @@
     "notes": "-"
   },
   {
-    "id": "52774",
+    "id": "54091",
     "airline": "Srilankan Airlines",
     "flight_no": "UL172",
     "aircraft_type": "A320",
@@ -8904,7 +9362,7 @@
     "notes": "-"
   },
   {
-    "id": "52775",
+    "id": "54092",
     "airline": "Srilankan Airlines",
     "flight_no": "UL607",
     "aircraft_type": "A333",
@@ -8918,7 +9376,7 @@
     "notes": "-"
   },
   {
-    "id": "52776",
+    "id": "54093",
     "airline": "Srilankan Airlines",
     "flight_no": "UL144",
     "aircraft_type": "A320",
@@ -8932,7 +9390,7 @@
     "notes": "-"
   },
   {
-    "id": "52777",
+    "id": "54094",
     "airline": "Cathay Pacific",
     "flight_no": "CX611",
     "aircraft_type": "A333",
@@ -8946,7 +9404,7 @@
     "notes": "-"
   },
   {
-    "id": "52778",
+    "id": "54095",
     "airline": "Singapore Airlines",
     "flight_no": "SQ468",
     "aircraft_type": "B787",
@@ -8960,7 +9418,7 @@
     "notes": "-"
   },
   {
-    "id": "52779",
+    "id": "54096",
     "airline": "Malaysia Airlines",
     "flight_no": "MH179",
     "aircraft_type": "B737",
@@ -8972,19 +9430,5 @@
       101.7098
     ],
     "notes": "-"
-  },
-  {
-    "id": "52780",
-    "airline": "Srilankan Airlines",
-    "flight_no": "UL232",
-    "aircraft_type": "A32A",
-    "ut_arrival_time": 1796581200,
-    "airport_name": "Dubai",
-    "country_name": "United Arab Emirates",
-    "airport_latlng": [
-      25.2532,
-      55.3657
-    ],
-    "notes": "(FM 08 NOV)"
   }
 ]

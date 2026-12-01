@@ -1,5 +1,5 @@
 {
-  "id": "52692",
+  "id": "54006",
   "airline": "Fly Dubai",
   "flight_no": "FZ569",
   "aircraft_type": "B737",
@@ -10,5 +10,5 @@
     25.2532,
     55.3657
   ],
-  "notes": "(ETA 0105 ON 25 OCT)"
+  "notes": "-"
 }

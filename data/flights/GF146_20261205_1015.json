@@ -1,0 +1,14 @@
+{
+  "id": "53944",
+  "airline": "Gulf Air",
+  "flight_no": "GF146",
+  "aircraft_type": "A32N",
+  "ut_arrival_time": 1796445900,
+  "airport_name": "Male",
+  "country_name": "Maldives",
+  "airport_latlng": [
+    4.1917,
+    73.529
+  ],
+  "notes": "(ONLY ON 19 & 26 DEC)"
+}

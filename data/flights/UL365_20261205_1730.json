@@ -1,8 +1,8 @@
 {
-  "id": "52661",
+  "id": "53976",
   "airline": "Srilankan Airlines",
   "flight_no": "UL365",
-  "aircraft_type": "A32B",
+  "aircraft_type": "A320",
   "ut_arrival_time": 1796472000,
   "airport_name": "Jakarta",
   "country_name": "Indonesia",
@@ -10,5 +10,5 @@
     -6.1256,
     106.6559
   ],
-  "notes": "-"
+  "notes": "(CNL ON 05 DEC)"
 }

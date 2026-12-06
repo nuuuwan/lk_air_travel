@@ -1,0 +1,14 @@
+{
+  "id": "53667",
+  "airline": "Srilankan Airlines",
+  "flight_no": "UL609",
+  "aircraft_type": "A332",
+  "ut_arrival_time": 1796798400,
+  "airport_name": "Melbourne",
+  "country_name": "Australia",
+  "airport_latlng": [
+    -37.669,
+    144.841
+  ],
+  "notes": "-"
+}

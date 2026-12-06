@@ -1,0 +1,14 @@
+{
+  "id": "53774",
+  "airline": "Air Astana",
+  "flight_no": "KC167",
+  "aircraft_type": "A321",
+  "ut_arrival_time": 1796899800,
+  "airport_name": "Almaty International Airport",
+  "country_name": "Kazakhstan",
+  "airport_latlng": [
+    43.3521,
+    77.0405
+  ],
+  "notes": "(ONLY ON 24 & 31 DEC)"
+}

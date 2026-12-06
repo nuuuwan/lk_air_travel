@@ -1,0 +1,14 @@
+{
+  "id": "53570",
+  "airline": "Fits Air",
+  "flight_no": "8D942",
+  "aircraft_type": "A320",
+  "ut_arrival_time": 1796709600,
+  "airport_name": "Chennai",
+  "country_name": "India",
+  "airport_latlng": [
+    12.9902,
+    80.1693
+  ],
+  "notes": "(CNL ON 01 & 08 DEC)"
+}

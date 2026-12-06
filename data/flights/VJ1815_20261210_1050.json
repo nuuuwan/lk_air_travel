@@ -1,0 +1,14 @@
+{
+  "id": "53747",
+  "airline": "Viet Jet",
+  "flight_no": "VJ1815",
+  "aircraft_type": "A320",
+  "ut_arrival_time": 1796880000,
+  "airport_name": "Ho Chi Minh Intl",
+  "country_name": "Vietnam",
+  "airport_latlng": [
+    10.8188,
+    106.652
+  ],
+  "notes": "(CNL ON 03 DEC)"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "53951",
+  "airline": "Srilankan Airlines",
+  "flight_no": "UL132",
+  "aircraft_type": "A32B",
+  "ut_arrival_time": 1797054300,
+  "airport_name": "Tiruchchirapalli",
+  "country_name": "India",
+  "airport_latlng": [
+    10.7654,
+    78.7097
+  ],
+  "notes": "-"
+}

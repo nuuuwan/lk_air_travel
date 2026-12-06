@@ -1,0 +1,14 @@
+{
+  "id": "53779",
+  "airline": "Srilankan Airlines",
+  "flight_no": "UL134",
+  "aircraft_type": "A320",
+  "ut_arrival_time": 1796902800,
+  "airport_name": "Tiruchchirapalli",
+  "country_name": "India",
+  "airport_latlng": [
+    10.7654,
+    78.7097
+  ],
+  "notes": "(CNL ON 17 DEC)"
+}

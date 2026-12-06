@@ -1,0 +1,14 @@
+{
+  "id": "54061",
+  "airline": "Srilankan Airlines",
+  "flight_no": "UL407",
+  "aircraft_type": "A320",
+  "ut_arrival_time": 1797157500,
+  "airport_name": "Bangkok",
+  "country_name": "Thailand",
+  "airport_latlng": [
+    13.69,
+    100.7501
+  ],
+  "notes": "-"
+}

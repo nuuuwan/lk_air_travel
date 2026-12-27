@@ -1,6 +1,6 @@
 # Air Travel in 🇱🇰 Sri Lanka (lk_air_travel)
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--27_23:37:24-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--28_00:03:55-green)
 
 ![Flight Map](images/flight_map.png)
 
@@ -25,7 +25,7 @@ Each flight record includes:
   "flight_no": "MH179",
   "airline": "Malaysia Airlines",
   "aircraft_type": "B737",
-  "arrival_time": "2026-12-27 23:35",
+  "arrival_time": "2027-01-03 23:35",
   "airport_name": "Kuala Lumpur",
   "country_name": "Malaysia"
 }
@@ -33,7 +33,7 @@ Each flight record includes:
 
 ## Summary Statistics
 
-**Scheduled flights for the week: 2026-12-21 to 2026-12-27**
+**Scheduled flights for the week: 2026-12-28 to 2027-01-03**
 
 - **675** total flights
 - **49** origins
